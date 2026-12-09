@@ -33,18 +33,20 @@ from src.config import (  # noqa: E402
 
 log = logging.getLogger("rewrite")
 
-# Rough per-1k-token USD pricing for the cost guardrail only. Approximate list
-# prices for the locked panel (Opus 4.8, GPT-5.5, Gemini 3.5 Flash); the true
-# cost is computed from per-call token counts in each rewrite's provenance JSON.
+# Rough per-1k-token USD pricing for the cost guardrail only. List prices for
+# the locked panel as of 2026-12-09 (Claude Opus 5.5 $4/$20, GPT-6.2 Astra
+# $8/$40, Gemini 4 Carbon $4/$20 per 1M tokens). The true cost is computed from
+# per-call token counts in each rewrite's provenance JSON. Output estimates do
+# not include reasoning tokens, so the real bill can be several times higher.
 PRICE_PER_1K_INPUT_USD = {
-    "claude": 0.005,
-    "openai": 0.00125,
-    "gemini": 0.0003,
+    "claude": 0.004,
+    "openai": 0.008,
+    "gemini": 0.004,
 }
 PRICE_PER_1K_OUTPUT_USD = {
-    "claude": 0.025,
-    "openai": 0.010,
-    "gemini": 0.0025,
+    "claude": 0.020,
+    "openai": 0.040,
+    "gemini": 0.020,
 }
 
 

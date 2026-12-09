@@ -13,6 +13,7 @@ is being called.
 
 from __future__ import annotations
 
+import json
 import logging
 import time
 from dataclasses import dataclass
@@ -62,10 +63,12 @@ class AnthropicRewriter:
         self.provider = "anthropic"
         self.model = spec["model"]
         self.max_tokens = spec.get("max_tokens", 8192)
-        # Opus 4.7/4.8 removed sampling params: sending `temperature` 400s.
+        # Opus 4.7 and later removed sampling params: sending `temperature` 400s.
         # Omit `temperature` from the config to run on those models.
         self.temperature = spec.get("temperature")
-        self.reasoning_effort = None
+        # Opus 5.5 cannot disable thinking; depth is set with output_config.effort
+        # (default `medium`). Recorded as `reasoning_effort` in provenance.
+        self.reasoning_effort = spec.get("effort")
         self._client = Anthropic(api_key=get_api_key("anthropic"))
 
     def rewrite(self, prompt: str) -> dict[str, Any]:
@@ -76,6 +79,11 @@ class AnthropicRewriter:
         )
         if self.temperature is not None:
             kwargs["temperature"] = self.temperature
+        if self.reasoning_effort:
+            kwargs["output_config"] = {"effort": self.reasoning_effort}
+        # No server-side refusal fallback: a fallback would silently answer with a
+        # different model and contaminate the model comparison. A refusal comes
+        # back as stop_reason == "refusal" and is surfaced, not retried.
         resp = self._client.messages.create(**kwargs)
         body = "".join(block.text for block in resp.content if getattr(block, "type", "") == "text")
         return {
@@ -199,6 +207,24 @@ def fill_prompt(prompt_template: str, original_text: str) -> str:
     return prompt_template.replace("{ORIGINAL_TEXT}", original_text)
 
 
+def _is_stale(prov_path: Path, model: str) -> bool:
+    """True when an existing rewrite was produced by a different model snapshot.
+
+    Rewrites are cached by `<page>__<model_id>`, and model_id ("claude", "openai",
+    "gemini") does not change when the snapshot does. Without this check, a run
+    after a model update would silently keep the old model's rewrites.
+    """
+    try:
+        prov = json.loads(prov_path.read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return True
+    stale = prov.get("model_requested") != model
+    if stale:
+        log.info("existing rewrite %s is from %s, config asks for %s; regenerating",
+                 prov_path.name, prov.get("model_requested"), model)
+    return stale
+
+
 def generate_one(
     rewriter: Rewriter,
     page_id: str,
@@ -212,7 +238,7 @@ def generate_one(
     rewrite_path = rewrites_dir / f"{page_id}__{rewriter.model_id}.txt"
     prov_path = rewrites_dir / f"{page_id}__{rewriter.model_id}.provenance.json"
 
-    if rewrite_path.exists() and prov_path.exists() and not force:
+    if rewrite_path.exists() and prov_path.exists() and not force and not _is_stale(prov_path, rewriter.model):
         text = rewrite_path.read_text(encoding="utf-8")
         return RewriteResult(
             page_id=page_id,
@@ -249,7 +275,7 @@ def generate_one(
         raise RuntimeError(f"Rewriter failed after {max_retries} attempts: {last_err}")
 
     text = out["text"]
-    refusal = looks_like_refusal(text)
+    refusal = looks_like_refusal(text) or out.get("finish_reason") == "refusal"
 
     rewrite_path.write_text(text, encoding="utf-8")
     write_provenance(

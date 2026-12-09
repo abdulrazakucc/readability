@@ -2,30 +2,43 @@
 # Lock these with a git commit before generating any rewrites.
 # Updating a model snapshot starts a new study — log the change and rerun the full arm.
 #
+# 2026-12-09 — panel updated to each vendor's current flagship (branch
+# `updated-llm-versions`; see docs/stats_deviations.md and
+# docs/model_update_rerun.md). The previous panel, used for the blinded human
+# review, was: claude-opus-4-8, gpt-5.5-2026-04-23, gemini-3.1-pro-preview.
+# It stays on `main` and in git history.
+#
 # Note on sampling parameters (logged in docs/stats_deviations.md 2026-06-08):
 #   The current flagship models are reasoning models that no longer expose a
-#   sampling temperature. Claude Opus 4.8 and GPT-5.x return HTTP 400 if a
+#   sampling temperature. Claude Opus 5.5 and GPT-6.x return HTTP 400 if a
 #   `temperature` is sent, so `temperature` is intentionally omitted for those.
 #   Determinism is no longer tunable via temperature on these models.
+#
+# Reasoning depth is set to the lowest level each API accepts for a reasoning
+# model, matching the previous run's choice for OpenAI (rewriting is not a hard
+# reasoning task). Claude Opus 5.5 cannot run with thinking disabled, and its
+# effort defaults to `medium`, so `effort: low` is set explicitly.
 
 models:
   - id: claude
     provider: anthropic
-    model: claude-opus-4-8
-    max_tokens: 8192
-    # temperature omitted: Opus 4.8 removed sampling params (400 if sent).
+    model: claude-opus-5-5
+    max_tokens: 16000              # thinking + visible output share this budget
+    effort: low                    # sent as output_config.effort
+    # temperature omitted: Opus 5.5 removed sampling params (400 if sent).
 
   - id: openai
     provider: openai
-    model: gpt-5.5-2026-04-23
+    model: gpt-6.2-astra           # OpenAI publishes no dated snapshot for this model;
+                                   # the ID the API returns is recorded in each rewrite's
+                                   # provenance (`model_returned`).
     max_completion_tokens: 16000   # reasoning + visible output share this budget
-    reasoning_effort: low          # rewriting is not a hard reasoning task; keeps cost down
-    # temperature omitted: gpt-5.x reasoning models require the default.
+    reasoning_effort: low          # `none` is rejected by this model
+    # temperature omitted: gpt-6.x reasoning models require the default.
 
   - id: gemini
     provider: google
-    model: gemini-3.1-pro-preview  # flagship-tier parity with Opus 4.8 / GPT-5.5.
-    temperature: 0                 # Requires billing enabled on the Google key.
-    max_tokens: 32768              # 3.1 Pro is a thinking model; reasoning + output share
-                                   # this budget, so it is set high to avoid truncating the
-                                   # rewrites of the longest pages. See docs/stats_deviations.md.
+    model: gemini-4-carbon         # Google's strongest reasoning model; stable release.
+    temperature: 0                 # Kept from the previous run for protocol continuity.
+    max_tokens: 32768              # thinking model: reasoning + output share this budget,
+                                   # kept high to avoid truncating the longest pages.

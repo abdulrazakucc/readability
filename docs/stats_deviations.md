@@ -16,6 +16,13 @@ Reviewers will ask. Volunteer.
 
 ## Entries
 
+### 2026-12-09: Rewrite panel updated to current model versions (branch `updated-llm-versions`)
+- What changed: The locked panel in `config/models.yaml` moved from `claude-opus-4-8` / `gpt-5.5-2026-04-23` / `gemini-3.1-pro-preview` to `claude-opus-5-5` / `gpt-6.2-astra` / `gemini-4-carbon`, each vendor's current successor in the same product line. Per the locking rule this starts a new run of the rewrite arm: all 78 rewrites and the LLM-judge panel (which uses the same three models) are regenerated. Prompt, pages, cleaning and scoring are unchanged. Claude Opus 5.5 cannot run with thinking disabled and defaults to effort `medium`, so `effort: low` is set explicitly, matching OpenAI's `reasoning_effort: low`; Claude's `max_tokens` rose from 8192 to 16000 because thinking shares that budget. Rewrite and judge caches now regenerate any output whose provenance names a different model snapshot, so old outputs cannot be reused by mistake. No server-side refusal fallback is enabled, so every rewrite comes from the model named in config.
+- Why: The models in the manuscript's comparison have been superseded; the comparison is updated to the versions patients now meet.
+- Not repeated: the blinded human review (Aim 3 primary). Its ratings describe the June 2026 rewrites only and must not be joined to the new rewrites; `07` / `08` are run with `--accuracy none` on this branch. See `docs/model_update_rerun.md`.
+- Affected outputs: `config/models.yaml`, `data/rewrites/*`, `data/scores/rewrites.csv`, `deltas.csv`, `accuracy_llm*.csv`, `judge_cache/`, `reports/aim2_*`, `reports/aim3_llm_*`, Aim 2 and LLM-judge figures. Results to be logged here after the run.
+- Decided by: Project lead.
+
 ### 2026-08-10: Post-review corrections to the locked statistics implementation
 - What changed: An external implementation review identified defects and missing prespecified analyses. All were corrected in Python; the locked `src/stats.py` was edited, hence this entry.
   1. **Signed rank-biserial effect size.** The Wilcoxon effect size was `W / [n(n+1)/2]`, which is unsigned and cannot reach ±1. Gemini's GFI, SMOG and ARI each had every paired difference negative yet reported an effect size of 0.0. Replaced with `(W+ − W−)/(W+ + W−)` on ranks of |difference|, zero differences dropped to match scipy's default. Primary FKGL rows use paired t-tests with Cohen d_z and are unaffected.
