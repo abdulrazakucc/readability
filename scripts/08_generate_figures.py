@@ -24,7 +24,13 @@ import seaborn as sns
 REPO_ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(REPO_ROOT))
 
-from src.config import FIGURE_DPI, FIGURES_DIR, SCORES_DIR, ensure_dirs  # noqa: E402
+from src.config import (  # noqa: E402
+    FIGURE_DPI,
+    FIGURES_DIR,
+    HUMAN_REVIEW_DELTAS_PATH,
+    SCORES_DIR,
+    ensure_dirs,
+)
 
 log = logging.getLogger("figures")
 
@@ -85,6 +91,8 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--originals", default=str(SCORES_DIR / "originals.csv"))
     parser.add_argument("--deltas", default=str(SCORES_DIR / "deltas.csv"))
     parser.add_argument("--accuracy", default=str(SCORES_DIR / "accuracy.csv"))
+    # Human accuracy belongs to the June 2026 panel (see src/config.py).
+    parser.add_argument("--human-deltas", default=str(HUMAN_REVIEW_DELTAS_PATH))
     args = parser.parse_args(argv)
     logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(message)s")
     ensure_dirs()
@@ -93,8 +101,8 @@ def main(argv: list[str] | None = None) -> int:
         aim1_figures(pd.read_csv(args.originals))
     if Path(args.deltas).exists():
         aim2_figures(pd.read_csv(args.deltas))
-    if Path(args.deltas).exists() and Path(args.accuracy).exists():
-        aim3_figures(pd.read_csv(args.deltas), pd.read_csv(args.accuracy))
+    if Path(args.human_deltas).exists() and Path(args.accuracy).exists():
+        aim3_figures(pd.read_csv(args.human_deltas), pd.read_csv(args.accuracy))
     return 0
 
 

@@ -20,10 +20,16 @@ import pandas as pd
 
 REPO_ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(REPO_ROOT))
-from src.config import FIGURE_DPI, FIGURES_DIR, SCORES_DIR, ensure_dirs  # noqa: E402
+from src.config import (  # noqa: E402
+    FIGURE_DPI,
+    FIGURES_DIR,
+    SCORES_DIR,
+    current_model_names,
+    ensure_dirs,
+)
 
 MODELS = ["claude", "openai", "gemini"]
-LABELS = {"claude": "Claude Opus 4.8", "openai": "GPT-5.5", "gemini": "Gemini 3.1 Pro"}
+LABELS = current_model_names()
 COLORS = {"claude": "#4C72B0", "openai": "#55A868", "gemini": "#C44E52"}
 
 
@@ -76,7 +82,7 @@ def main() -> int:
     ax.set_title("Readability reduction vs medical-accuracy fidelity\n(large X = model mean)")
     ax.legend(loc="lower left", frameon=False, fontsize=8)
     ax.grid(True, alpha=0.25)
-    ax.figure.text(0.5, -0.02, "Automated 3-LLM-judge screen; accuracy is preliminary pending blinded subspecialist review.",
+    ax.figure.text(0.5, -0.02, "Automated 3-LLM-judge screen; exploratory, not the primary human endpoint.",
                    ha="center", fontsize=7, style="italic")
     fig.tight_layout()
     fig.savefig(FIGURES_DIR / "aim3_llm_tradeoff.png", dpi=FIGURE_DPI, bbox_inches="tight")
@@ -85,14 +91,14 @@ def main() -> int:
     # --- Figure C: same trade-off, different encoding ---------------------
     # Paired dual-axis summary: per model, a bar for mean reading-level
     # reduction (left axis) and a marker+line for mean consensus accuracy
-    # (right axis). Models are ordered by how aggressively they simplify, so
-    # the diverging readability-up / accuracy-down pattern reads at a glance.
+    # (right axis). Models are ordered by how aggressively they simplify in the
+    # data (least to most), so any readability/accuracy pattern reads at a glance.
     summ = (d.groupby("model_id")
               .agg(red_mean=("fkgl_reduction", "mean"),
                    red_sd=("fkgl_reduction", "std"),
                    acc_mean=("accuracy_1_5", "mean"),
                    acc_sd=("accuracy_1_5", "std"))
-              .reindex(["openai", "claude", "gemini"]))  # least -> most simplified
+              .sort_values("red_mean"))  # least -> most simplified, from the data
     order = list(summ.index)
     xs = np.arange(len(order))
 
@@ -102,7 +108,7 @@ def main() -> int:
                    color=[COLORS[m] for m in order], alpha=0.55,
                    edgecolor="black", linewidth=0.6, zorder=2)
     ax1.set_ylabel("Reading-level reduction\n(FKGL grade levels removed, mean ± SD)", fontsize=10)
-    ax1.set_ylim(0, 8)
+    ax1.set_ylim(0, max(8.0, float((summ["red_mean"] + summ["red_sd"]).max()) + 0.5))
     ax1.set_xticks(xs)
     ax1.set_xticklabels([LABELS[m] for m in order])
     for b, v in zip(bars, summ["red_mean"], strict=True):
@@ -115,7 +121,7 @@ def main() -> int:
                  marker="D", markersize=9, markerfacecolor="white",
                  markeredgewidth=1.6, linewidth=1.8, capsize=4, zorder=5)
     ax2.set_ylabel("Consensus accuracy (1–5), mean ± SD", fontsize=10)
-    ax2.set_ylim(4.0, 5.15)
+    ax2.set_ylim(min(4.0, float((summ["acc_mean"] - summ["acc_sd"]).min()) - 0.1), 5.15)
     for xi, v in zip(xs, summ["acc_mean"], strict=True):
         ax2.annotate(f"{v:.2f}", (xi, v), textcoords="offset points",
                      xytext=(10, 6), fontsize=9, fontweight="bold")
@@ -126,8 +132,8 @@ def main() -> int:
     ax1.set_axisbelow(True)
     ax1.grid(axis="y", alpha=0.2)
     fig.text(0.5, -0.03,
-             "More simplification (left→right) tracks lower accuracy fidelity. "
-             "Automated 3-LLM-judge screen; pending blinded subspecialist review.",
+             "Models ordered by mean simplification (left to right). "
+             "Automated 3-LLM-judge screen; exploratory, not the primary human endpoint.",
              ha="center", fontsize=7, style="italic")
     fig.tight_layout()
     fig.savefig(FIGURES_DIR / "aim3_llm_tradeoff_alt.png", dpi=FIGURE_DPI, bbox_inches="tight")

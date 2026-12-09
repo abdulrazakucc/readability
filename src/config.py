@@ -28,6 +28,29 @@ REWRITES_DIR = DATA_DIR / "rewrites"
 SCORES_DIR = DATA_DIR / "scores"
 REVIEW_DIR = DATA_DIR / "review"
 
+# The blinded human review (Aim 3 primary) scored the rewrites of the June 2026
+# model panel (claude-opus-4-8, gpt-5.5-2026-04-23, gemini-3.1-pro-preview). The
+# rewrite arm was later rerun on newer models, which replaced data/rewrites and
+# data/scores/{rewrites,deltas}.csv. Anything joined to the human scores must use
+# the panel the humans actually read, frozen here. Never point a human-score join
+# at SCORES_DIR / "deltas.csv": model_id is unchanged across panels, so the join
+# would succeed silently and pair old ratings with new rewrites.
+HUMAN_REVIEW_PANEL_DIR = DATA_DIR / "archive" / "panel_2026_06"
+HUMAN_REVIEW_DELTAS_PATH = HUMAN_REVIEW_PANEL_DIR / "scores" / "deltas.csv"
+def current_model_names() -> dict[str, str]:
+    """model_id -> display name for the panel in config/models.yaml (the current run)."""
+    import yaml
+    with open(CONFIG_DIR / "models.yaml", encoding="utf-8") as f:
+        specs = yaml.safe_load(f)["models"]
+    return {m["id"]: m.get("display_name", m["model"]) for m in specs}
+
+
+HUMAN_REVIEW_MODEL_NAMES = {
+    "claude": "Claude Opus 4.8",
+    "openai": "GPT-5.5",
+    "gemini": "Gemini 3.1 Pro",
+}
+
 CONFIG_DIR = REPO_ROOT / "config"
 PROMPTS_DIR = REPO_ROOT / "prompts"
 REPORTS_DIR = REPO_ROOT / "reports"

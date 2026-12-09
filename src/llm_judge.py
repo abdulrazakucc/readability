@@ -25,7 +25,7 @@ from pathlib import Path
 from typing import Any
 
 from .ai_rewrite import build_rewriter
-from .provenance import utc_now_iso
+from .provenance import sha256_text, utc_now_iso
 
 log = logging.getLogger(__name__)
 
@@ -124,16 +124,17 @@ def score_one(
     """Score one rewrite with one judge. Cached to cache_dir/<page>__<model>__<judge>.json."""
     cache_path = cache_dir / f"{page_id}__{model_id}__{judge_id}.json"
     judge_model = getattr(judge, "model", None)
+    rewrite_sha = sha256_text(rewrite)
     if cache_path.exists() and not force:
         cached = json.loads(cache_path.read_text())
         # The cache key holds only ids ("claude", "openai", "gemini"), which do not
         # change when a model snapshot does. Reuse a cached judgment only when it
-        # was made by the judge model now configured. Records written before this
-        # field existed carry no judge_model and are treated as stale.
-        if cached.get("judge_model") == judge_model:
+        # was made by the judge model now configured, on the exact rewrite text now
+        # on disk. Records written before these fields existed are treated as stale.
+        if cached.get("judge_model") == judge_model and cached.get("rewrite_sha256") == rewrite_sha:
             return cached
-        log.info("cached judgment %s is from judge %s, config asks for %s; rescoring",
-                 cache_path.name, cached.get("judge_model"), judge_model)
+        log.info("cached judgment %s does not match judge %s on the current rewrite; rescoring",
+                 cache_path.name, judge_model)
 
     prompt = build_judge_prompt(original, rewrite)
     parsed = None
@@ -152,6 +153,7 @@ def score_one(
         "model_id": model_id,
         "judge_id": judge_id,
         "judge_model": judge_model,
+        "rewrite_sha256": rewrite_sha,
         "judge_prompt_version": JUDGE_PROMPT_VERSION,
         "scored_at_utc": utc_now_iso(),
         **{d: parsed[d] for d in _DIMS},

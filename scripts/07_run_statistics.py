@@ -17,7 +17,7 @@ import pandas as pd
 REPO_ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(REPO_ROOT))
 
-from src.config import REPORTS_DIR, SCORES_DIR, ensure_dirs  # noqa: E402
+from src.config import HUMAN_REVIEW_DELTAS_PATH, REPORTS_DIR, SCORES_DIR, ensure_dirs  # noqa: E402
 from src.stats import (  # noqa: E402
     SCORE_COLS,
     aim1_across_groups,
@@ -39,8 +39,10 @@ def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser()
     parser.add_argument("--originals", default=str(SCORES_DIR / "originals.csv"))
     parser.add_argument("--rewrites", default=str(SCORES_DIR / "rewrites.csv"))
-    parser.add_argument("--deltas", default=str(SCORES_DIR / "deltas.csv"))
     parser.add_argument("--accuracy", default=str(SCORES_DIR / "accuracy.csv"))
+    # Human accuracy scores belong to the June 2026 panel; join them only to that
+    # panel's deltas (see HUMAN_REVIEW_DELTAS_PATH in src/config.py).
+    parser.add_argument("--human-deltas", default=str(HUMAN_REVIEW_DELTAS_PATH))
     args = parser.parse_args(argv)
 
     logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(message)s")
@@ -48,8 +50,8 @@ def main(argv: list[str] | None = None) -> int:
 
     originals = pd.read_csv(args.originals) if Path(args.originals).exists() else None
     rewrites = pd.read_csv(args.rewrites) if Path(args.rewrites).exists() else None
-    deltas = pd.read_csv(args.deltas) if Path(args.deltas).exists() else None
     accuracy = pd.read_csv(args.accuracy) if Path(args.accuracy).exists() else None
+    human_deltas = pd.read_csv(args.human_deltas) if Path(args.human_deltas).exists() else None
 
     # --- Aim 1 ---
     if originals is not None and len(originals):
@@ -147,11 +149,16 @@ def main(argv: list[str] | None = None) -> int:
             pd.concat(posthoc, ignore_index=True).to_csv(
                 REPORTS_DIR / "aim2_posthoc_models.csv", index=False)
             log.info("Aim 2: wrote pairwise post-hoc for %d scores", len(posthoc))
+        else:
+            # No significant omnibus: no pairwise tests. Remove any earlier file so a
+            # previous run's post-hoc results cannot be read as this run's.
+            (REPORTS_DIR / "aim2_posthoc_models.csv").unlink(missing_ok=True)
 
     # --- Aim 3 ---
-    if deltas is not None and accuracy is not None and len(accuracy):
-        log.info("Aim 3: trade-off correlations + model comparison on clinical scores")
-        tradeoff = aim3_tradeoff_correlations(deltas, accuracy, primary_score="fkgl")
+    if human_deltas is not None and accuracy is not None and len(accuracy):
+        log.info("Aim 3: trade-off correlations + model comparison on clinical scores "
+                 "(June 2026 panel, the rewrites the reviewers scored)")
+        tradeoff = aim3_tradeoff_correlations(human_deltas, accuracy, primary_score="fkgl")
         tradeoff.to_csv(REPORTS_DIR / "aim3_tradeoff_correlations.csv", index=False)
 
         clin_desc = (

@@ -37,10 +37,21 @@ def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser()
     parser.add_argument("--models", default=str(CONFIG_DIR / "models.yaml"))
     parser.add_argument("--config", default=None)
+    parser.add_argument(
+        "--overwrite-reviewed-packet", action="store_true",
+        help="rebuild even though reviewers have already scored the existing packet")
     args = parser.parse_args(argv)
 
     logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(message)s")
     ensure_dirs()
+    # The packet on disk is the one the blinded reviewers scored (June 2026 panel).
+    # Rebuilding it from data/rewrites/ (now a later model panel) would silently
+    # replace the text the returned score sheets refer to.
+    if (REVIEW_DIR / "unblinding_key.csv").exists() and not args.overwrite_reviewed_packet:
+        log.error("%s already exists and has been scored by reviewers; refusing to rebuild. "
+                  "Pass --overwrite-reviewed-packet only for a new review round.",
+                  REVIEW_DIR / "unblinding_key.csv")
+        return 2
     cfg = load_config(args.config)
     seed = int(cfg.get("random_seed", default=42))
 

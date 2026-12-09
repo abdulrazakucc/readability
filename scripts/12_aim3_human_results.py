@@ -39,13 +39,20 @@ from src.agreement import (  # noqa: E402
     gwet_ac1,
     mean_pairwise_weighted_kappa,
 )
-from src.config import REPORTS_DIR, REVIEW_DIR, SCORES_DIR  # noqa: E402
+from src.config import (  # noqa: E402
+    HUMAN_REVIEW_DELTAS_PATH,
+    HUMAN_REVIEW_MODEL_NAMES,
+    REPORTS_DIR,
+    REVIEW_DIR,
+    SCORES_DIR,
+)
 from src.stats import pairwise_posthoc_models, spearman_bootstrap_ci  # noqa: E402
 
 SCORES_ROOT = REVIEW_DIR / "reviewer_responses"
 AXES = ["accuracy_1_5", "completeness_1_5", "added_errors_1_5"]
 MODEL_ORDER = ["claude", "openai", "gemini"]
-MODEL_LABEL = {"claude": "Claude Opus 4.8", "openai": "GPT-5.5", "gemini": "Gemini 3.1 Pro"}
+# Reviewers scored the June 2026 panel's rewrites.
+MODEL_LABEL = HUMAN_REVIEW_MODEL_NAMES
 
 
 # Four cohorts, because presentation and reviewer type vary independently.
@@ -313,7 +320,7 @@ def tradeoff(rw: pd.DataFrame) -> pd.DataFrame:
     Added errors are deliberately excluded from the primary trade-off; they are
     reported elsewhere as descriptive.
     """
-    deltas = pd.read_csv(SCORES_DIR / "deltas.csv")[["page_id", "model_id", "fkgl_delta"]]
+    deltas = pd.read_csv(HUMAN_REVIEW_DELTAS_PATH)[["page_id", "model_id", "fkgl_delta"]]
     pm = rw.merge(deltas, on=["page_id", "model_id"])
     pm["fkgl_reduction"] = -pm["fkgl_delta"]
     rows = []

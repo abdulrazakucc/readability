@@ -1,82 +1,48 @@
-**Chest CT Angiogram**
+A chest CT angiogram combines a CT scan with an injection of special dye. CT stands for computed tomography. This test is also called a chest CTA, lung CTA, or CT pulmonary angiogram. It creates pictures of the blood vessels in your chest and upper belly.
 
-**What is it?**
-A chest CT angiogram is a test that takes pictures of the blood vessels in your chest and upper belly. It uses a CT scanner (a special x-ray machine) and a special dye. 
+During the test, you lie on a narrow table. The table slides into the center of the CT machine. While you are inside, the machine's x-ray beam spins around you. A computer makes many separate pictures of your body, called slices. These pictures can be saved, viewed on a screen, or printed on film. The computer can also stack the slices together to make 3D models of your chest.
 
-**Other Names for this Test**
-CTA of the chest, CTA of the lungs, or CT pulmonary angiogram.
+You must lie still during the exam. Moving makes the pictures blurry. You may be told to hold your breath for short times. Complete scans usually take only a few minutes. The newest machines can scan your whole body, from head to toe, in less than 30 seconds.
 
-**How the Test is Done**
-You will lie on a narrow table. The table slides into the center of the CT scanner. The x-ray machine moves around you. 
+Some exams use a special dye called contrast before the test starts. Contrast helps certain areas show up better on x-rays. The dye is given through a vein (IV) in your hand or lower arm. If contrast is used, you may be asked not to eat or drink anything for 4 to 6 hours before the test.
 
-A computer takes many pictures of your body. These pictures are called slices. The computer puts the slices together to make a 3D model of your chest. 
+To stay safe and get ready for the test, talk with your health care provider beforehand:
+- Tell your provider if you have ever had a reaction to contrast dye. You may need to take medicine before the test so you can safely get the dye.
+- Tell your provider before getting the dye if you take the diabetes medicine metformin (Glucophage). You may need to take extra safety steps. Your provider may ask you not to use metformin for two days after the scan.
+- Talk to your provider if you have a history of kidney problems. The dye can make kidney problems worse in people whose kidneys do not work well.
+- Talk to your provider about the weight limit before the test if you weigh more than 300 pounds (135 kilograms). Too much weight can damage the scanner.
 
-You must hold very still. Moving makes the pictures blurry. You may need to hold your breath for a short time. 
+Before the scan starts, you will be asked to take off your jewelry and wear a hospital gown.
 
-The scan only takes a few minutes. Some new machines take less than 30 seconds.
+The x-rays from the CT scan do not hurt. Some people may feel uncomfortable lying on the hard table. If you get contrast dye through a vein, you may have a slight burning feeling, a metal taste in your mouth, or a warm rush through your body. These feelings are normal and usually go away within a few seconds.
 
-**How to Get Ready**
-You may need a special dye called contrast. This dye helps your blood vessels show up better on the x-rays. 
-* The dye is put into a vein in your hand or arm through an IV. If you get this dye, you may need to stop eating and drinking for 4 to 6 hours before the test.
-* Tell your doctor if you have ever had a bad reaction to contrast dye. You might need medicine before the test to keep you safe.
-* Tell your doctor if you take a diabetes medicine called metformin (Glucophage). You may need to take special steps.
+A chest CT angiogram may be done:
+- For signs of blood clots in the lungs, such as chest pain, fast breathing, or shortness of breath
+- After a chest injury
+- Before surgery on the lungs or chest
+- To look for a place to put a tube (catheter) for hemodialysis
+- For swelling of the face or upper arms that cannot be explained
+- To look for a possible birth defect in the main artery leaving the heart (aorta) or other blood vessels in the chest
+- To look for a wide spot in an artery (aneurysm)
+- To look for a tear in an artery (dissection)
+- To check certain blood vessels around the heart
 
-The dye can harm your kidneys if they do not work well. Tell your doctor if you have kidney problems. 
+Test results are normal if no problems are seen.
 
-The scanner has a weight limit. If you weigh more than 300 pounds (135 kilograms), tell your doctor before the test. 
+Abnormal results may show problems of the heart, lungs, or chest area, including:
+- A suspected blockage in the superior vena cava, which is the large vein that moves blood from the upper half of your body to your heart
+- Blood clots in the lungs
+- Problems with the blood vessels in the lungs or chest, such as aortic arch syndrome
+- A wide spot in the aorta in the chest area (thoracic aortic aneurysm)
+- A narrow part in the aorta
+- A tear in the wall of an artery (dissection)
+- Swelling in the blood vessel walls (vasculitis)
+- Problems with lung blood vessels, including narrow lung veins or abnormal links between lung arteries and veins (arteriovenous malformations)
 
-You will need to take off your jewelry and wear a hospital gown.
+Risks of CT scans include being exposed to radiation, having an allergic reaction to the contrast dye, and getting kidney damage from the dye.
 
-**How the Test Feels**
-The CT scan does not hurt. The table may feel hard and a little uncomfortable. 
+CT scans use more radiation than regular x-rays. Having many x-rays or CT scans over time may raise your risk for cancer. However, the risk from any one scan is small. Most modern scanners use ways to lower the amount of radiation. You and your provider should weigh this small risk against the benefits of finding out what is causing a health problem.
 
-If you get the dye through an IV, you might feel a:
-* Slight burn
-* Metal taste in your mouth
-* Warm or flushed feeling in your body
+Some people have allergies to contrast dye. Let your provider know if you have ever had an allergic reaction to injected dye. The most common type of IV dye contains iodine. If you have an iodine allergy, this dye may cause an upset stomach or throwing up, sneezing, itching, or hives. Rarely, the dye may cause a life-threatening allergic reaction. If you must be given this dye, your provider may give you antihistamines (such as Benadryl), steroids, or both before the test.
 
-This is normal and goes away in a few seconds.
-
-**Why the Test is Done**
-Your doctor may order this test to:
-* Check for blood clots in the lungs if you have chest pain or trouble breathing
-* Look at your chest after an injury
-* Plan for chest or lung surgery
-* Find a spot to place a tube for kidney dialysis
-* Find out why your face or arms are swollen
-* Look for blood vessel problems you were born with
-* Check for a bulging blood vessel (aneurysm)
-* Check for a torn blood vessel (dissection)
-* Look at the blood vessels around your heart
-
-**Normal Results**
-A normal result means no problems were found.
-
-**What Abnormal Results Mean**
-The test may show problems in your heart, lungs, or chest. These problems can include:
-* A block in the large vein that brings blood from your upper body to your heart
-* Blood clots in your lungs
-* Problems with the blood vessels in your chest or lungs
-* A bulging blood vessel in your chest (aneurysm)
-* A narrow spot in the main artery that leaves your heart (aorta)
-* A tear in a blood vessel wall
-* Swelling in the blood vessel walls
-* Narrow lung veins or abnormal connections between your blood vessels
-
-**Risks of the Test**
-Risks include:
-* Radiation exposure
-* An allergic reaction to the dye
-* Kidney damage from the dye
-
-CT scans use more radiation than regular x-rays. Having many scans over time can slightly raise your risk for cancer. But the risk from one scan is very small. The benefit of finding out what is wrong is usually greater than the risk. New machines use less radiation.
-
-Some people are allergic to the dye. Tell your doctor if you have ever had a bad reaction to it. 
-* The most common dye has iodine in it. If you are allergic to iodine, the dye might make you feel sick to your stomach or throw up. It might also cause sneezing, itching, or hives. 
-* If you must have this dye, your doctor can give you allergy medicine first.
-
-Your kidneys clean the iodine out of your body. If you have kidney disease or diabetes, you may need extra fluids after the test. This helps wash the dye out.
-
-In very rare cases, the dye can cause a severe allergic reaction that can be life-threatening. 
-
-Your doctor may ask you to stop taking your metformin medicine for two days after the test.
+Your kidneys help remove iodine from your body. People with kidney disease or diabetes may need extra fluids after the test to help flush the iodine out of the body.

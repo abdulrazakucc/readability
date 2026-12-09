@@ -35,14 +35,16 @@ sys.path.insert(0, str(REPO_ROOT))
 from src.config import (  # noqa: E402
     FIGURE_DPI,
     FIGURES_DIR,
+    HUMAN_REVIEW_DELTAS_PATH,
+    HUMAN_REVIEW_MODEL_NAMES,
     REPORTS_DIR,
     REVIEW_DIR,
-    SCORES_DIR,
     ensure_dirs,
 )
 
 MODELS = ["claude", "openai", "gemini"]
-LABELS = {"claude": "Claude Opus 4.8", "openai": "GPT-5.5", "gemini": "Gemini 3.1 Pro"}
+# Reviewers scored the June 2026 panel's rewrites.
+LABELS = HUMAN_REVIEW_MODEL_NAMES
 COLORS = {"claude": "#3B6EA8", "openai": "#4C9A6B", "gemini": "#C0504D"}
 INK = "#22303c"
 MUTED = "#5b6b78"
@@ -111,7 +113,7 @@ def fig_primary(bym: pd.DataFrame, raw: pd.DataFrame, cov: pd.DataFrame) -> None
     n_rev = int(cov.loc[cov.condition == "expert_labeled", "reviewers"].iloc[0])
     n_rat = int(cov.loc[cov.condition == "expert_labeled", "ratings"].iloc[0])
 
-    deltas = pd.read_csv(SCORES_DIR / "deltas.csv")[["page_id", "model_id", "fkgl_delta"]]
+    deltas = pd.read_csv(HUMAN_REVIEW_DELTAS_PATH)[["page_id", "model_id", "fkgl_delta"]]
     pm = (raw[raw.condition == "expert_labeled"]
           .groupby(["page_id", "model_id"])[AXES].mean().reset_index()
           .merge(deltas, on=["page_id", "model_id"]))

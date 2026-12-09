@@ -23,12 +23,14 @@ models:
   - id: claude
     provider: anthropic
     model: claude-opus-5-5
+    display_name: Claude Opus 5.5
     max_tokens: 16000              # thinking + visible output share this budget
     effort: low                    # sent as output_config.effort
     # temperature omitted: Opus 5.5 removed sampling params (400 if sent).
 
   - id: openai
     provider: openai
+    display_name: GPT-6.2 Astra
     model: gpt-6.2-astra           # OpenAI publishes no dated snapshot for this model;
                                    # the ID the API returns is recorded in each rewrite's
                                    # provenance (`model_returned`).
@@ -38,6 +40,7 @@ models:
 
   - id: gemini
     provider: google
+    display_name: Gemini 4 Carbon
     model: gemini-4-carbon         # Google's strongest reasoning model; stable release.
     temperature: 0                 # Kept from the previous run for protocol continuity.
     max_tokens: 32768              # thinking model: reasoning + output share this budget,

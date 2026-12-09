@@ -39,10 +39,24 @@ Not recomputed, and must not be mixed with the new results:
 - **Aim 3 primary, the blinded human review.** Reviewers scored the June 2026
   rewrites. Those scores (`data/scores/accuracy.csv`, `data/review/`,
   `reports/aim3_compiled_*`) describe the **previous** model versions. They
-  cannot be attached to the new rewrites: `07` and `08` join human accuracy on
+  cannot be attached to the new rewrites: human accuracy is joined on
   (`page_id`, `model_id`), and `model_id` is still `claude` / `openai` / `gemini`,
-  so a plain rerun would pair old human scores with new rewrites without error.
-  The commands below switch those joins off.
+  so a join against the new rewrites would succeed without error.
+
+## How the two panels are kept apart in code
+
+- The June 2026 panel's rewrites, scores and judge cache are frozen in
+  `data/archive/panel_2026_06/`; its reports and figures are in
+  `reports/archive/panel_2026_06/`.
+- `HUMAN_REVIEW_DELTAS_PATH` and `HUMAN_REVIEW_MODEL_NAMES` in `src/config.py`
+  point every human-score analysis (`07` Aim 3 block, `08` Aim 3 figure, `12`,
+  `13`, panel B of `19`) at that frozen panel. Rerunning `12` reproduces
+  `reports/aim3_compiled_*` byte for byte.
+- Current-panel display names come from `display_name` in `config/models.yaml`
+  (`current_model_names()`), so figures cannot carry stale model names.
+- `06` refuses to rebuild the review packet once `unblinding_key.csv` exists.
+- `07` and `10` delete their post-hoc file when the omnibus test is not
+  significant, so a previous run's pairwise results cannot survive a rerun.
 
 ## Steps for each provider (do these before running anything)
 
@@ -103,9 +117,9 @@ rewrite) costs a few times that. Budget about $50 across all three providers.
 # 3. Readability of the new rewrites (Aim 2)
 .venv/bin/python scripts/05_score_rewrites.py
 
-# 4. Statistics and figures, with the human-accuracy join switched OFF
-.venv/bin/python scripts/07_run_statistics.py --accuracy none
-.venv/bin/python scripts/08_generate_figures.py --accuracy none
+# 4. Statistics and figures (human-score joins use the frozen June panel)
+.venv/bin/python scripts/07_run_statistics.py
+.venv/bin/python scripts/08_generate_figures.py
 
 # 5. Automated LLM-judge panel on the new rewrites (Aim 3 secondary).
 #    Cached judgments from the old judge models are detected and rescored.
@@ -113,16 +127,18 @@ rewrite) costs a few times that. Budget about $50 across all three providers.
 .venv/bin/python scripts/09_llm_accuracy.py --aggregate
 .venv/bin/python scripts/10_aim3_llm_stats.py
 .venv/bin/python scripts/11_aim3_llm_figures.py
+
+# 6. Figure 2 (panels A and C current panel, panel B June panel) and displays
+.venv/bin/python scripts/19_model_comparison_figure.py
+.venv/bin/python scripts/21_build_submission_displays.py
 ```
 
 Do **not** run on this branch:
 
-- `06_build_review_packet.py`: it would rebuild `data/review/review_packet.csv`
-  from the new rewrites, so the packet would no longer match what reviewers scored.
-- `12` / `13`: the human results do not change; their outputs stay as on `main`.
-- `19_model_comparison_figure.py` as is: it puts the new readability results next
-  to the human accuracy scores in one figure, so it would show old-model human
-  scores beside new-model readability. Change it before using it.
+- `06_build_review_packet.py` (it now refuses): rebuilding would replace the
+  packet text the returned score sheets refer to.
+- `12` / `13` need not be rerun: the human results do not change. Rerunning them
+  is safe and reproduces the same outputs.
 
 ## Things to check after the run
 

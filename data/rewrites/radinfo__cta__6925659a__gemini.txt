@@ -1,27 +1,162 @@
-A coronary CTA is a special scan of your heart. It checks the blood vessels that bring blood to your heart. The test looks for plaque. Plaque is made of fat, cholesterol, and calcium. Over time, plaque can build up and block blood flow. For this test, you will get a special dye called contrast. It goes into a vein in your arm. The dye helps the doctor see your blood vessels clearly on the scan. The CT machine takes many pictures to make a 3D model of your heart.
+Last reviewed on March 11, 2024
 
-Doctors use this test to see if your heart's blood vessels are narrowed. They may order it if you have chest pain. It is also used if other heart tests are not clear. The scan can also find other problems in your chest, like a collapsed lung or a blood clot.
+Coronary CTA
 
-Tell your doctor if you might be pregnant. Also tell them about any illnesses, medical conditions, or allergies. Tell them about all the medicines you take. Let them know if you have heart disease, asthma, diabetes, kidney disease, or thyroid problems. If you are allergic to the special dye, tell your doctor early. You may need to take medicine starting 13 hours before the test to prevent an allergic reaction.
+Coronary computed tomography angiography (also called coronary CT angiography or CCTA) is a heart scan. It uses a special dye with iodine and a CT scanner to check the blood vessels (arteries) that bring blood to your heart. It shows if these arteries have become narrow. A computer can turn the scan pictures into 3D images. Your doctor can view them on a screen, print them on film or with a 3D printer, or save them as electronic files.
 
-Do not eat or drink for a few hours before the test. The day before and the day of the test, do not have caffeine. This includes coffee, tea, energy drinks, sodas, and diet pills. Caffeine speeds up your heart. Do not take Viagra or similar medicines. They do not mix well with the medicines used in this test. You may need to take a medicine called a beta-blocker the night before. This slows your heart rate for better pictures.
+Tell your doctor if there is any chance you are pregnant. Also share any recent illnesses, health conditions, medicines you take, and allergies. You will be told not to eat or drink anything for several hours before the scan. You must also avoid caffeine and Viagra (or similar medicines). If you know you are allergic to contrast dye, your doctor may give you medicine to lower the risk of an allergic reaction. You must take this medicine at set times starting 13 hours before your test. Leave jewelry at home and wear loose, comfortable clothes. You may be asked to wear a gown. If you are breastfeeding, ask your doctor what to do.
 
-Wear loose, comfortable clothes. Leave jewelry, glasses, hairpins, and metal objects at home. You may need to take off hearing aids, dental work, or bras with metal wires. You might wear a hospital gown. If you are breastfeeding, ask your doctor what to do. The dye is mostly safe, but you can pump breast milk ahead of time just in case. If your child is having this test, tell the doctor about their health and allergies. Sick children usually cannot have medicine to make them sleep for the test.
+- What is coronary CTA?
+- What are some common uses of the test?
+- How should I get ready?
+- What does the machine look like?
+- How does the test work?
+- How is the test done?
+- What will I feel during and after the test?
+- Who reads the results and how do I get them?
+- What are the benefits and risks?
+- What are the limits of coronary CTA?
 
-The CT scanner looks like a large donut with a short tunnel. You will lie on a narrow table that slides into the tunnel. The machine uses X-rays to take pictures. The special dye makes your blood vessels look bright white in the pictures. The person running the machine is called a technologist. They will be in the next room. They can see, hear, and talk to you through a speaker.
+What is coronary CTA?
 
-A nurse will clean three small spots on your chest. They will put small, sticky patches on these spots to check your heartbeat. Men may need a small amount of chest hair shaved so the patches stick. A nurse will put an IV line into a vein in your arm. The special dye goes through this IV. You may also get medicine to slow your heart rate. You might get another medicine called nitroglycerin. This can be a pill, a spray under your tongue, or a skin patch. It opens your blood vessels so they are easier to see.
+Coronary computed tomography angiography (CCTA) is a heart imaging test. It checks if plaque buildup has narrowed the coronary arteries, which are the blood vessels that feed your heart. Plaque is made of things like fat, cholesterol, and calcium that stick to the inside walls of your arteries. Plaque builds up over time. It can slow down blood flow or block it completely. During a CCTA scan, you get contrast dye with iodine through an IV line in your vein. This helps make the clearest pictures of your heart's blood vessels.
 
-You will lie on the table. You may need to hold your arms above your head. The table will move quickly through the scanner to find the right starting spot. Then it will move slowly to take the pictures. You must stay very still. The technologist will ask you to hold your breath for 5 to 15 seconds. If you move or breathe, the pictures will be blurry. Tell your doctor if you cannot hold your breath this long. The test takes about 15 minutes if your heart rate is slow. It may take longer if you need medicine to slow your heart.
+Computed tomography, usually called a CT or CAT scan, is a medical test that looks inside the body. Like regular x-rays, it takes many pictures of the inside of your body.
 
-The scan does not hurt. You will feel a quick pinch when the IV goes into your arm. When the dye goes in, you may feel warm or flushed. You might taste metal in your mouth. You might feel like you need to pee. These feelings are normal and go away quickly. The medicine used to slow your heart might make you dizzy if you stand up too fast. You should sit up slowly. The nitroglycerin might give you a mild headache, but it will go away soon.
+A CT scan makes pictures from different angles and can even make 3D images. Your doctor can look at these pictures on a computer screen, print them on film or a 3D printer, or put them on a CD or DVD.
 
-The machine may make buzzing and clicking sounds. This is normal. After the test, the nurse will take out the IV and put a small bandage on your arm. You can go back to your normal activities right away.
+CT pictures of organs, bones, soft tissue, and blood vessels show more detail than regular x-rays. This is especially true for soft tissues and blood vessels.
 
-A special doctor called a radiologist will look at your pictures. They will send a report to your doctor. If you are in the emergency room with chest pain, the doctor will get the results right away. You might need another test later to check on a problem.
+What are some common uses of the test?
 
-This test has many benefits. It does not require surgery or long tubes put into your heart. It is fast and gives very clear pictures of your blood vessels, bones, and soft tissues. No radiation stays in your body after the test.
+Many doctors recommend careful use of CCTA for patients who have:
+- a possible unusual shape or layout of their heart arteries.
+- a low or medium risk for heart artery disease. This includes patients who have chest pain along with normal or unclear lab tests and heart tracings (ECG).
+- unusual chest pain in the emergency room with a low to medium risk.
+- chest pain that is not a sudden emergency.
+- new or worse symptoms even after a normal stress test in the past.
+- unclear stress test results.
+- new heart failure with weak heart pumping, and a low or medium risk for heart artery disease.
+- a medium risk of heart artery disease before having heart surgery that is not on the heart arteries.
+- past heart bypass grafts (coronary artery bypass grafts).
 
-There are some risks. The special dye can cause kidney problems for people who already have kidney disease. Rarely, the dye can leak out of the vein and hurt the skin. Tell the technologist right away if your arm hurts during the test. There is a very small chance of getting cancer from the X-rays. But the benefit of finding a heart problem is much greater than this risk. Pregnant women should usually not have this test because X-rays can harm the baby. Allergic reactions to the dye are rare, but doctors are ready to treat you if it happens.
+For these patients, CCTA gives important facts about whether plaque is in the heart arteries and how much is there. Besides finding narrow heart arteries, it can find other causes of chest pain. These include a collapsed lung, a blood clot in the vessels going to the lungs, or problems with the main blood vessel (aorta). Your main doctor or heart doctor will talk with the imaging doctor (radiologist) who runs the test. Together, they will decide if CCTA is right for you.
 
-The CT scanner has a weight limit, usually 450 pounds. A very large person might not fit in the machine. The pictures might not be clear if a person is very overweight or has an irregular heartbeat. The test can also be hard to read in older patients who have a lot of hard plaque. Finally, this test only finds problems. It cannot fix them. If the doctor finds a blocked blood vessel, you cannot get it treated during this scan. You would need a different procedure to fix it.
+How should I get ready?
+
+Wear loose, comfortable clothes to your test. You may need to change into a gown.
+
+Metal objects can mess up the CT pictures. This includes jewelry, eyeglasses, dentures, and hairpins. Leave them at home or take them off before your scan. For some CT scans, you must take out hearing aids and removable dental work. Women will need to take off bras that have metal underwires. Take out any body piercings if you can.
+
+Your doctor may tell you not to eat or drink anything for a few hours before your scan if you will get contrast dye. Tell your doctor about all medicines you take and any allergies you have. If you have a known allergy to contrast dye, your doctor may prescribe medicine (usually a steroid) to lower the risk of a reaction. Call your doctor well before the day of your scan to avoid delays.
+
+Also tell your doctor about any recent illnesses or other health problems. Share if you have a history of heart disease, asthma, diabetes, kidney disease, or thyroid problems. Any of these conditions can raise the risk of a side effect.
+
+On the day before and the day of your scan, you may be asked to avoid:
+- diet pills and drinks with caffeine, like coffee, tea, energy drinks, or sodas. These can speed up your heart rate and make it hard for the scan to check for plaque.
+- Viagra or any similar medicine. They cannot be safely mixed with the medicines you will get during the test.
+
+On the night before the test, you may be asked to take a beta blocker medicine. This lowers your heart rate to help get the clearest pictures.
+
+If your child is having the scan, they may be asked not to eat or drink anything for several hours before the test. This is extra important if sleepy medicine (a sedative or anesthesia) will be used. Usually, children who were recently sick will not be given sleepy medicine. If your child was recently sick, or if you think they are getting sick, talk to your doctor about moving the CT scan to another day.
+
+Tell the doctor about any medicines your child takes and any allergies they have, especially to IV or drinkable contrast dye. Also share this allergy information with the CT worker (technologist) or nurse at the time of the scan. If your child has a known allergy to contrast dye, tell both the doctor and the CT worker before the scan.
+
+Also tell your doctor about any recent illnesses or health conditions your child has. Let them know if there is a history of heart disease, asthma, diabetes, kidney disease, or thyroid problems. Any of these conditions may affect whether your child is given contrast dye.
+
+Talk to your doctor if you have questions about your instructions.
+
+Women should always tell their doctor and the CT worker if there is any chance they may be pregnant. See the CT Safety During Pregnancy page for more facts.
+
+If you are breastfeeding at the time of the scan, ask your doctor what to do. It may help to pump breast milk ahead of time. You can save it to use until all the contrast dye leaves your body (about 24 hours after the test). However, the newest American College of Radiology (ACR) Manual on Contrast Media says studies show that a breastfeeding baby takes in a very tiny amount of dye. For more details, check the ACR Manual on Contrast Media and its sources.
+
+What does the machine look like?
+
+The CT scanner is usually a large machine shaped like a donut with a short tunnel in the middle. You will lie on a narrow table that slides in and out of this short tunnel. An x-ray tube and electronic x-ray sensors sit across from each other inside a ring called a gantry, which spins around you. The computer that makes the pictures is in a separate control room. The CT worker runs the scanner from there and can see you directly through a window. They can hear and talk to you using a speaker and microphone.
+
+A CCTA is very much like a normal CT scan. The only differences are the fast speed of the CT scanner and the use of a heart monitor to track your heart rate.
+
+How does the test work?
+
+During the scan, x-rays pass through your body and are picked up by special sensors in the scanner. Scanners with higher numbers of sensors (especially 64 or more) usually make clearer final pictures. Because of this, CCTA is often called multi-detector or multi-slice CT scanning. The facts gathered during the scan show the shape of the heart arteries, plaque, narrow spots in the vessels, and sometimes how well the heart pumps. The imaging doctor uses the computer to make 3D pictures and views from different angles to fully check your heart and heart arteries.
+
+These tests use contrast dye to clearly outline the blood vessels by making them show up bright white.
+
+How is the test done?
+
+A nurse will give you a gown to wear during the test.
+
+The CT worker will clean three small spots on your chest and put small, sticky pads (electrodes) on them. Men may need a small spot of hair shaved on their chest to help the pads stick. The pads hook up to an electrocardiograph (ECG) monitor. This machine tracks your heart's electrical activity during the test.
+
+A nurse or CT worker will put an IV line into a vein in your arm to give you contrast dye during the test. While you are in the CT scanner, you may be given a beta blocker medicine through the IV line or by mouth. This slows your heart rate to make the pictures clearer. You may also get nitroglycerin to widen your heart arteries and make them easier to see. It may be given as a pill, a spray under your tongue, or a patch on your skin.
+
+While lying on the scan table, you may be asked to raise your arms over your head for the whole test. This helps make the pictures clearer.
+
+Next, the table will move quickly through the scanner to find the right starting spot. Then, the table will move slowly through the machine for the real CT scan. Depending on the type of scan, the machine may make several passes.
+
+The CT worker may ask you to hold your breath during the scan. Any movement, including breathing and body shifts, can cause flaws on the pictures. This looks like the blur you see in a photo of a moving object.
+
+Tell your doctor if you have trouble holding your breath for 5 to 15 seconds. Breathing during the scan causes blurry pictures and can make the test results unclear.
+
+When the scan is done, the CT worker will ask you to wait while they check that the pictures are clear enough for the imaging doctor to read accurately.
+
+The doctor or nurse will take out your IV line before you go home.
+
+Counting setup time, the CCTA scan usually takes about 15 minutes if your heart rate is slow and steady. It may take longer if your starting heart rate is fast and you need a beta blocker to slow it down. If the beta blocker is given by mouth, it usually takes at least one hour to start working. If it is given through your IV, it may still take several doses and up to 20 minutes to slow your heart rate enough.
+
+What will I feel during and after the test?
+
+Other than the needle pinch when the IV line goes in, most CT scans are fast, easy, and painless.
+
+Even though the scan does not hurt, you may feel uncomfortable lying still for several minutes or having the IV put in. If you have a hard time staying still, feel very nervous or anxious, or are in pain, you may find a CT scan stressful. Under a doctor's direction, the CT worker or nurse may offer you medicine to help you get through the scan.
+
+If your test uses iodine contrast dye, your doctor will check you for long-term or sudden kidney disease. You will feel a pin prick when the nurse puts the needle into your vein for the IV contrast dye. You may feel warm or flushed as the dye goes in. You may also get a metallic taste in your mouth, which will go away. You might feel like you need to pee. These are just side effects of the dye shot, and they fade quickly.
+
+The medicine given to slow your heart rate can lower blood pressure. This causes some patients to feel dizzy if they stand up too fast. Because of this, you will often be asked to sit up slowly on the table before standing. This dizziness is mild and rare. If you are given medicines, your blood pressure may be checked before, during, and after the scan. The nitroglycerin medicine may also give you a headache. This is not dangerous and will wear off quickly.
+
+When you move into the CT scanner, you may see special lines of light shining onto your body. These lines help make sure you are in the right spot on the table. With modern CT scanners, you may hear soft buzzing, clicking, and whirring sounds. These happen as hidden parts inside the scanner spin around you to take pictures.
+
+You will be alone in the room during the CT scan, unless there is a special need. For example, sometimes a parent wearing a lead shield may stay in the room with their child. Even when you are alone, the CT worker can always see, hear, and talk with you through a built-in intercom.
+
+After the CT scan, the CT worker will take out your IV line. They will cover the tiny needle hole with a small bandage. You can go back to your normal activities right away.
+
+Who reads the results and how do I get them?
+
+A radiologist is a doctor with special training to oversee and read imaging tests. They will study your pictures and send an official report to the doctor who ordered your scan.
+
+If you are actively having chest pain, the radiologist will give your results to the emergency room doctor, and an early report will be shared right away.
+
+You may need a follow-up test. If so, your doctor will explain why. Sometimes a follow-up test checks a possible problem more closely with extra views or a special imaging method. It can also check if a problem has changed over time. Follow-up tests are often the best way to see if treatment is working or if an issue needs care.
+
+What are the benefits and risks?
+
+Benefits
+- CCTA is not invasive (it does not put tools deep inside your body). Another test, called cardiac catheterization with a coronary angiogram, is invasive. That test has more risks because a long thin tube (catheter) is placed into an artery in the groin or wrist and moved through blood vessels all the way to the heart. That invasive test also takes more time for recovery.
+- A big plus of CT is that it can show bone, soft tissue, and blood vessels all at the same time. This makes it good at finding other causes for your pain, such as an injury to the main blood vessel (aorta) or a blood clot in the lungs.
+- Unlike regular x-rays, CT scans give very detailed pictures of many types of tissue.
+- CT scans are fast and simple.
+- CT scans have been shown to be cost-effective for a wide range of health problems.
+- CT is less affected by patient movement than MRI.
+- Unlike MRI, having any kind of medical device implanted in your body will not stop you from having a CT scan.
+- No radiation stays in your body after a CT scan.
+- The x-rays used for CT scans should have no immediate side effects.
+
+Risks
+- In some people with weak kidneys, the contrast dye used in CT scans can make kidney function worse.
+- If contrast dye leaks out of the vein and spreads under the skin where the IV is placed, it can damage skin, blood vessels, or nerves, though this is unlikely. If you feel any pain in your arm near the IV while the dye is going in, tell the CT worker right away.
+- There is always a small chance of cancer from getting too much radiation. However, the benefit of getting an accurate answer is much greater than the risk of a CT scan.
+- The amount of radiation for this test varies. See the Radiation Dose page for more facts.
+- Women should always tell their doctor and the x-ray or CT worker if there is any chance they are pregnant. See the Radiation Safety page to learn more about pregnancy and x-rays.
+- Doctors do not usually recommend CT scans for pregnant women unless strongly needed for health reasons, because of possible risk to the unborn baby.
+- Makers of IV contrast dye state that mothers should not breastfeed their babies for 24 to 48 hours after getting contrast dye. However, the newest American College of Radiology (ACR) Manual on Contrast Media says studies show that a baby takes in a very tiny amount of dye during breastfeeding. For more details, check the ACR Manual on Contrast Media and its sources.
+- The risk of a serious allergic reaction to contrast dye with iodine is rare, and imaging departments are well prepared to treat them.
+
+What are the limits of coronary CTA?
+
+A very large person may not fit into the opening of a standard CT scanner. Or they may be over the weight limit for the moving table, which is usually 450 pounds.
+
+Patients who are extremely overweight or have uneven heart rhythms may not be good matches for this test because the pictures may not be clear.
+
+CCTA is only a test to find problems. Unlike CCTA, an invasive coronary angiogram can both find and treat a problem in a single visit. If a narrow spot or blockage is found during a CCTA, it cannot be fixed at the same time. Patients who have a high risk of heart artery disease and typical symptoms might get a coronary angiogram instead of CCTA because they are more likely to need treatment.
+
+CCTA can be hard to read if there are many spots of old, hardened (calcified) plaque, which can happen in older patients.

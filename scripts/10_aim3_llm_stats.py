@@ -138,6 +138,10 @@ def _judge_posthoc() -> None:
         pd.concat(out, ignore_index=True).to_csv(
             REPORTS_DIR / "aim3_llm_posthoc_models.csv", index=False)
         print("wrote reports/aim3_llm_posthoc_models.csv")
+    else:
+        # No significant omnibus: remove any earlier file so a previous run's
+        # pairwise results cannot be read as this run's.
+        (REPORTS_DIR / "aim3_llm_posthoc_models.csv").unlink(missing_ok=True)
 
 
 if __name__ == "__main__":

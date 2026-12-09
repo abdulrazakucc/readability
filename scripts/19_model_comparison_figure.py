@@ -8,9 +8,11 @@ contrast between them is the point:
   B  Subspecialist judgement -- models do NOT differ
   C  Automated judge panel   -- models differ, but ranked differently from A
 
-Read together this says: the readability gain is real and model-dependent, expert
-clinical assessment cannot separate the models, and the automated panel should not
-be used as a stand-in for expert review because it disagrees with it.
+Panels A and C come from the current model panel (config/models.yaml). Panel B is
+the blinded human review, which scored the June 2026 panel's rewrites; it is labeled
+with those model versions and is never recomputed against newer rewrites. Panel
+titles and the footnote are derived from the omnibus tests and the observed means,
+so they stay correct when the data change.
 
 Significance brackets are drawn only where a pairwise test was actually run, which
 happens only after a significant omnibus. Panel B therefore carries no brackets, and
@@ -35,12 +37,24 @@ from src.config import (  # noqa: E402
     DATA_DIR,
     FIGURE_DPI,
     FIGURES_DIR,
+    HUMAN_REVIEW_MODEL_NAMES,
     REPORTS_DIR,
+    current_model_names,
     ensure_dirs,
 )
 
 MODELS = ["claude", "openai", "gemini"]
-LABEL = {"claude": "Claude\nOpus 4.8", "openai": "GPT-5.5", "gemini": "Gemini\n3.1 Pro"}
+
+
+def _wrap(name: str) -> str:
+    """Two-line tick label: vendor on top, version below."""
+    head, _, tail = name.partition(" ")
+    return f"{head}\n{tail}" if tail else head
+
+
+LABEL = {m: _wrap(n) for m, n in current_model_names().items()}
+LABEL_HUMAN = {m: _wrap(n) for m, n in HUMAN_REVIEW_MODEL_NAMES.items()}
+NAME = current_model_names()
 COLOR = {"claude": "#3B6EA8", "openai": "#4C9A6B", "gemini": "#C0504D"}
 INK, MUTED, RULE = "#22303c", "#5b6b78", "#c9d4dd"
 
@@ -84,6 +98,10 @@ def main() -> int:
     phl_path = REPORTS_DIR / "aim3_llm_posthoc_models.csv"
     phl = pd.read_csv(phl_path) if phl_path.exists() else pd.DataFrame()
     phl = phl[phl.label == "accuracy_1_5"] if len(phl) else phl
+    om2 = pd.read_csv(REPORTS_DIR / "aim2_across_models.csv").set_index("score")
+    p_aim2 = float(om2.loc["fkgl", "p"])
+    oml = pd.read_csv(REPORTS_DIR / "aim3_llm_model_comparison.csv").set_index("axis")
+    p_llm = float(oml.loc["accuracy_1_5", "p"])
 
     def lookup(tbl, a, b):
         if not len(tbl):
@@ -109,7 +127,8 @@ def main() -> int:
     _brackets(ax, [(i, j, p) for i, j, p in pairs if p is not None], max(means) + 1.4, 0.85)
     ax.set_ylim(0, 12.2)
     ax.set_ylabel("Post-rewrite reading level (FKGL)")
-    ax.set_title("A   Reading level\nModels differ", loc="left", fontweight="bold", fontsize=12)
+    ax.set_title("A   Reading level\n" + ("Models differ" if p_aim2 < 0.05 else "Models do not differ"),
+                 loc="left", fontweight="bold", fontsize=12)
 
     # ---------------- Panel B: subspecialist judgement ----------------
     ax = axes[1]
@@ -121,14 +140,17 @@ def main() -> int:
         ax.text(i, 1.12, f"{v:.2f}", ha="center", fontsize=10, fontweight="bold", color="white")
     p_omni = float(amh.loc["accuracy_1_5", "p_value"])
     ax.plot([0, 0, 2, 2], [5.42, 5.55, 5.55, 5.42], lw=1.2, color=RULE, solid_capstyle="round")
+    assert p_omni >= 0.05, "panel B layout assumes a non-significant omnibus"
     ax.text(1, 5.60, f"Friedman {_p_text(p_omni)} (ns)", ha="center", fontsize=8.8, color=MUTED)
     ax.text(1, 6.02, "no pairwise tests run: the overall test was not significant",
             ha="center", fontsize=8.2, color=MUTED, style="italic")
     ax.set_ylim(1, 6.6)
     ax.set_yticks([1, 2, 3, 4, 5])
     ax.set_ylabel("Subspecialist accuracy (1–5), per rewrite")
-    ax.set_title("B   Expert clinical judgement\nModels do not differ",
+    ax.set_title("B   Expert clinical judgement\nModels do not differ (June 2026 versions)",
                  loc="left", fontweight="bold", fontsize=12)
+    ax.set_xticks(x)
+    ax.set_xticklabels([LABEL_HUMAN[m] for m in MODELS], fontsize=10)
 
     # ---------------- Panel C: automated judge panel ----------------
     ax = axes[2]
@@ -145,20 +167,27 @@ def main() -> int:
     ax.set_ylim(1, 6.35)
     ax.set_yticks([1, 2, 3, 4, 5])
     ax.set_ylabel("Automated judge accuracy (1–5)")
-    ax.set_title("C   Automated judge panel\nModels differ — but ranked differently",
+    ax.set_title("C   Automated judge panel\n" + ("Models differ" if p_llm < 0.05 else "Models do not differ"),
                  loc="left", fontweight="bold", fontsize=12)
 
-    for ax in axes:
+    for ax in (axes[0], axes[2]):
         ax.set_xticks(x)
         ax.set_xticklabels([LABEL[m] for m in MODELS], fontsize=10)
+
+    order = sorted(MODELS, key=lambda m: m_l[MODELS.index(m)], reverse=True)
+    if p_llm < 0.05:
+        c_note = (f"Panel C is an exploratory screening analysis; it ranks {NAME[order[0]]} highest "
+                  f"and {NAME[order[-1]]} lowest on accuracy.")
+    else:
+        c_note = "Panel C is an exploratory screening analysis; its overall test was not significant."
 
     fig.suptitle("Where the three models differ, and where they do not",
                  fontsize=15, fontweight="bold", y=1.015)
     fig.text(0.5, -0.045,
              "Bars show mean ± SD. Brackets are Holm-adjusted paired Wilcoxon tests, drawn only "
              "where a significant overall test permitted pairwise testing.\n"
-             "Panel C is an exploratory screening analysis: it ranks GPT-5.5 highest and Gemini "
-             "lowest, a ranking the blinded subspecialist review in panel B does not reproduce.",
+             "Panels A and C: current model versions. Panel B: blinded subspecialist review of the "
+             "June 2026 model versions' rewrites (not repeated).\n" + c_note,
              ha="center", fontsize=9, color=MUTED, style="italic")
     fig.tight_layout()
     out = FIGURES_DIR / "model_comparison_overview.png"

@@ -9,6 +9,7 @@ from types import SimpleNamespace
 
 from src.ai_rewrite import _is_stale, generate_one
 from src.llm_judge import score_one
+from src.provenance import sha256_text
 
 
 class _FakeRewriter:
@@ -94,8 +95,19 @@ def test_judge_cache_rescored_when_judge_model_changes(tmp_path):
 
 def test_judge_cache_reused_for_same_judge_model(tmp_path):
     (tmp_path / "p__claude__openai.json").write_text(
-        json.dumps({"judge_model": "gpt-6.2-astra", "accuracy": 4}))
+        json.dumps({"judge_model": "gpt-6.2-astra", "rewrite_sha256": sha256_text("rw"),
+                    "accuracy": 4}))
     judge, calls = _judge("gpt-6.2-astra")
     rec = score_one(judge, "openai", "p", "claude", "orig", "rw", tmp_path)
     assert calls == []
     assert rec["accuracy"] == 4
+
+
+def test_judge_cache_rescored_when_rewrite_text_changes(tmp_path):
+    (tmp_path / "p__claude__openai.json").write_text(
+        json.dumps({"judge_model": "gpt-6.2-astra", "rewrite_sha256": sha256_text("old rw"),
+                    "accuracy": 1}))
+    judge, calls = _judge("gpt-6.2-astra")
+    rec = score_one(judge, "openai", "p", "claude", "orig", "new rw", tmp_path)
+    assert len(calls) == 1
+    assert rec["rewrite_sha256"] == sha256_text("new rw")

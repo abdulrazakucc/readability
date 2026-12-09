@@ -1,49 +1,55 @@
-A CT scan uses X-rays to take detailed pictures of your heart and its blood vessels. A doctor looks at these pictures on a computer. The machine uses parts called detectors to take the pictures. More detectors make a clearer picture. The most common machine in the UK uses 64 detectors. 
+A CT scan uses X-rays to make detailed pictures of your heart and its blood vessels (arteries). Your doctor looks at these pictures on a computer screen. The machine uses sensors called detectors to pick up the pictures.
 
-There are two types of heart CT scans. One is a CT coronary angiogram. The other is a CT calcium score.
+More detectors make a clearer picture. A clearer picture helps your doctor find out what is wrong. The most common machine in the UK has 64 detectors.
+
+There are two types of CT scans for the heart. One is a CT coronary angiogram. The other is a CT calcium score.
 
 CT coronary angiogram
 
 What is a CT coronary angiogram?
-This test lets doctors see your heart's blood vessels. It shows if you have fatty build-ups, called plaques, inside them. These build-ups can block blood flow. This can cause chest pain, called angina, or a heart attack.
+This scan lets the doctor directly see your heart arteries and any fatty buildup (plaques) inside them. Fatty plaques can stop your heart from getting the blood it needs. This can cause chest pain (angina) and heart attacks.
 
-For this test, a special dye with iodine is put into your blood. This dye makes your blood vessels show up clearly on the scan.
+Like a regular angiogram, this test puts an iodine dye into your blood. The dye makes your blood vessels show up clearly.
 
-An older type of test uses a long, thin tube put into your wrist or groin. This CT scan does not use that tube. Because it does not use a tube, you have less chance of bleeding or bruising.
+A regular angiogram puts a thin, bendable tube (catheter) through your wrist or groin and into your heart. A CT coronary angiogram does not put anything inside your heart. Because of this, there is less chance of problems like bleeding or bruising.
 
-You might also get medicine to slow down your heartbeat. A slower heartbeat makes the pictures clearer.
+You may also get medicine to slow down your heartbeat. This makes it easier to take clear pictures.
 
 Why would you have a CT coronary angiogram?
-In the UK, this is the first test doctors use if you go to a clinic for chest pain. It tells your doctor if you have fatty build-ups in your blood vessels. Having more build-ups means you have a higher chance of a heart attack.
+UK guidelines recommend this as the first test for people who go to a clinic with chest pain. It tells your heart doctor if you have fatty plaques in your heart arteries. The more plaques you have, the higher your chance of a future heart attack.
 
-The test also shows if these build-ups are blocking blood flow and causing your chest pain.
+It also shows if these plaques are likely blocking blood flow to your heart muscle and causing your chest pain.
 
-Your doctor might also use this test if you have heart failure and they do not know why. It is also used if your doctor thinks your heart is shaped differently. Finally, it is used if you might need a heart valve procedure called TAVI.
+This scan is also helpful in other ways. Your doctor might use it if you have heart failure and they do not know why. They might use it if they think there is a problem with how your heart is shaped. They also use it if you are being checked for a procedure called transcatheter aortic valve implantation (TAVI).
 
 CT calcium score
 
 What is CT calcium scoring?
-This is a simpler heart scan. It does not give detailed pictures of the heart. Instead, it measures the amount of hard, fatty build-ups in your blood vessels. This gives you a number called a calcium score. A higher score means you have more build-ups and a higher chance of a heart attack. This test does not use any dye.
+This is a simpler CT scan of the heart. It does not make detailed pictures of the heart or heart arteries. Instead, it measures the amount of hardened (calcified) plaques in your heart arteries. Your result is given as a calcium score. This score checks the amount of fatty plaques in your heart arteries. Again, more fatty plaques mean a higher risk of heart attacks.
+
+Unlike a CT angiogram, a calcium score does not use a dye.
 
 Why would you have a CT calcium score?
-Doctors use this test for people who do not have heart symptoms. It helps them see your chance of having a heart attack. It also helps them decide if you need medicines, like aspirin or statins, to protect your heart.
+This scan is sometimes used for people who have no heart symptoms. It helps doctors understand your risk of a heart attack. It also helps show if you need medicines, like aspirin and statins, to lower your risk of heart problems.
 
-If you have no symptoms and a score of zero, your chance of a heart attack is very low. You probably do not need these medicines.
+Usually, doctors make these choices by checking your health risk factors. Sometimes this is hard to judge, and a CT calcium score can help.
 
-If you have no symptoms but a high score, your chance of a heart attack is higher. These medicines could help you. Right now, this test is mostly used in private clinics.
+People with no chest pain and a zero calcium score have a very low risk of a future heart attack. Because of this, they may not need pills like aspirin or statins to prevent heart problems.
 
-Sometimes, this test is used to check other heart problems. For example, it can show how bad a narrowed heart valve is. This narrowing is called aortic stenosis.
+People with no symptoms and a high calcium score have a higher risk of future heart attacks. These medicines may help them. Right now, this scan is mostly used in private clinics as a screening test.
+
+Sometimes this scan is used for other problems, like heart valve disease. In particular, it is used for aortic stenosis, which is a narrowing of your aortic valve. The scan checks how bad the disease is.
 
 Who should not have a CT scan?
-CT scans use radiation. Because of this, pregnant women should not have them.
+Unlike an MRI scan, CT scans expose you to radiation. Because of this, they are not safe for pregnant women.
 
-You should not have the scan with dye if you have bad kidney problems. The dye can make your kidneys worse.
+The CT angiogram may not be safe for people with bad kidney problems. The dye can make kidney problems worse.
 
-You also should not have the dye if you are allergic to it or if you have severe asthma. The dye can make your airways narrow and make it hard to breathe.
+It is also not safe for anyone who is allergic to the dye. People with severe asthma should not have it either, because the dye can cause your airways to narrow.
 
 What are the risks of CT scans?
-Both types of CT scans use a small amount of radiation. It is about the same amount of radiation you get from the natural world in one year. Because there is some radiation, you should only have these scans when you really need them.
+Both types of heart CT scans have low radiation levels. The amount is about the same as the natural background radiation people get from the world around them over one year. Still, because of this radiation, you should only have these scans when truly needed.
 
-To learn more or to help the British Heart Foundation, please visit www.bhf.org.uk. You can talk to a heart nurse by calling 0808 802 1234 for free. The line is open Monday to Friday, from 9 am to 5 pm. For other questions, please call 0300 330 3322, Monday to Friday, from 9 am to 5 pm.
+To find out more, or to support the British Heart Foundation's work, please visit www.bhf.org.uk. You can speak to one of our heart nurses by calling our free helpline on 0808 802 1234, Monday to Friday, 9am to 5pm. For general customer service questions, please call 0300 330 3322, Monday to Friday, 9am to 5pm.
 
-The British Heart Foundation is a registered charity (No. 225971). It is registered as a company in England and Wales (No. 699547). The registered office is at Greater London House, 180 Hampstead Road, London NW1 7AW. It is also registered as a charity in Scotland (No. SC039426).
+British Heart Foundation is a registered Charity No. 225971. Registered as a Company limited by guarantee in England & Wales No. 699547. Registered office at Greater London House, 180 Hampstead Road, London NW1 7AW. Registered as a Charity in Scotland No. SC039426.
