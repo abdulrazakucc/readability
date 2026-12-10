@@ -1,193 +1,83 @@
-Transcatheter Aortic Valve Replacement (TAVR)
-
-Heart and Aortic Valve Treatment
-
-What is transcatheter aortic valve replacement?
-
-Transcatheter aortic valve replacement is also called TAVR. It is a procedure to replace a diseased aortic valve with a man-made valve.
-
-The aortic valve can also be replaced with open-heart surgery. This is called surgical aortic valve replacement, or SAVR.
-
-Your aortic valve controls blood flow from your heart to the rest of your body. If the valve gets stiff, you have a condition called aortic stenosis. Your heart may have to work too hard to push blood through the small valve opening. This can lead to worsening heart failure.
-
-The Food and Drug Administration approved TAVR for many types of patients. This happened after many studies compared TAVR with SAVR.
-
-Whether TAVR or SAVR is better for you depends on many things. An interventional cardiologist and a heart surgeon will talk with you about this.
-
-During TAVR, your doctor puts a thin tube called a catheter into a blood vessel in your leg. The catheter carries the new valve to your heart. The doctor places the new valve inside your heart.
-
-Researchers are still studying how to improve TAVR and the valves used for it.
-
-Why might I need TAVR or SAVR?
-
-You may need your aortic valve replaced if you have worsening heart failure caused by aortic stenosis.
-
-TAVR may be more likely than SAVR if open-heart surgery would be higher risk for you. These risks may include:
-
-Older age.
-
-Frailty.
-
-A weaker heart.
-
-Past heart surgery.
-
-History of stroke.
-
-Chronic obstructive lung disease, or COPD.
-
-Liver disease.
-
-Kidney disease.
-
-Diabetes.
-
-Past radiation treatment to your chest.
-
-Large calcium deposits in the blood vessel that carries blood away from your heart. This blood vessel is called the ascending aorta. This problem is called porcelain aorta.
-
-What are the risks of TAVR?
-
-Johns Hopkins has been doing TAVR for more than 10 years. It has done nearly 2,000 TAVR procedures. But TAVR is still a major procedure. It has risks.
-
-Most TAVR procedures are done with sedation. This helps you relax and feel comfortable. General anesthesia is usually not needed.
-
-The most common risks of TAVR include:
-
-Damage to your blood vessels.
-
-Bleeding.
-
-Less blood flow to your brain, which can cause a stroke.
-
-Heart attack.
-
-Kidney failure.
-
-Fluid around your heart.
-
-Leaking of the new valve.
-
-Severe heart failure.
-
-Death.
-
-You may have other risks based on your health. Talk with your doctor about any concerns before the procedure.
-
-How do I prepare for TAVR?
-
-Before the procedure, your medical and surgery team will check your overall health. You may have X-rays, CT scans, blood tests, and other tests. These tests check your lungs and heart.
-
-You will also have an echocardiogram. This test uses sound waves to make pictures of your heart. It helps check your aortic valve.
-
-Your medical team may also do a cardiac catheterization. This checks the arteries that bring blood to your heart.
-
-You will also need to:
-
-Tell your health care provider about all medicines you take. This includes medicines you buy without a prescription.
-
-Quit smoking if you still smoke. Smoking raises the risk of lung problems related to the procedure.
-
-Stop taking certain medicines if your health care provider tells you to.
-
-Stop eating and drinking, usually at midnight before the procedure.
-
-What happens during TAVR?
-
-Methods may be different based on your health and your doctor’s way of doing the procedure. Ask your doctor what to expect.
-
-In general, TAVR follows these steps:
-
-You will take off jewelry or other items that may get in the way.
-
-You will take off your clothes and put on a hospital gown.
-
-You will empty your bladder before the procedure.
-
-An IV line will be placed in your arm or hand.
-
-More catheters will be placed in your wrist to help guide the procedure. Other places for these catheters may include your neck or groin.
-
-You will lie on your back on the operating table.
-
-The anesthesia doctor will watch your heart rate, blood pressure, breathing, and blood oxygen level during the procedure.
-
-You will be given sedation to help you feel comfortable.
-
-General anesthesia is rarely needed. If it is needed, after you are asleep, a breathing tube will be placed in your throat and windpipe. This gives oxygen to your lungs. You will be connected to a ventilator. The ventilator will breathe for you during the procedure.
-
-The skin over the procedure site in your groin will be cleaned with a germ-killing solution.
-
-The surgeon will place a catheter into the leg artery, called the femoral artery. The surgeon will move it up to your heart and through your aorta to reach your aortic valve.
-
-Your surgeon will place other catheters in your heart. These are used to take measurements and X-ray pictures during the procedure.
-
-Your surgeon will move the new valve through the catheter in your femoral artery. The valve may open on its own or may be opened with a balloon. It will be guided through your old aortic valve.
-
-When the new valve is in the right place, your surgeon will place it to replace the old valve.
-
-Your doctor will take measurements and pictures to make sure the new valve works well before removing the catheters.
-
-Your doctor will close your femoral artery with a stitch device. This does not need a cut.
-
-Then an echocardiogram through the chest is done to check how the new valve works.
-
-What happens after TAVR?
-
-You will be moved to the heart recovery floor in the hospital. Your care team will watch you closely as you recover.
-
-Soon, you will be able to get up and walk. You will also be able to return to a normal diet.
-
-You will stay in the hospital overnight. Most people go home the next day. Most people are allowed to return to normal activities.
-
-When your doctors think you are ready to go home, follow all instructions. These may include instructions for medicines, pain control, diet, activity, and wound care.
-
-Keep all follow-up appointments.
-
-Full recovery from weakness caused by aortic stenosis may take several weeks.
-
-Follow these guidelines as you heal:
-
-Your doctor may give you medicine to take for several months after TAVR.
-
-Walk as much as you can.
-
-Slowly return to normal activities. Do not lift heavy things.
-
-A cardiac rehabilitation program is highly recommended. Your doctors will arrange this for you.
-
-Ask your doctors when you can drive, work, and have sex again.
-
-Watch your groin for swelling, redness, bleeding, or drainage.
-
-Tell your doctor if you have pain, fever, bleeding, or shortness of breath.
-
-Eat a heart-healthy diet and keep a healthy weight.
-
-Do not smoke.
-
-Next steps
-
-Before you agree to the procedure, make sure you know:
-
-The name of the procedure.
-
-Why you are having the procedure.
-
-What results to expect and what they mean.
-
-The risks and benefits of the procedure.
-
-Possible side effects or problems.
-
-When and where you will have the procedure.
-
-Who will do the procedure and that person’s training and experience.
-
-What could happen if you do not have the procedure.
-
-Other procedures you could think about.
-
-Who to call after the procedure if you have questions or problems.
-
-How much you will pay for the procedure.
+Your aortic valve controls blood flow from your heart to the rest of your body. If the valve gets stiff, its opening can become narrow. This is called aortic stenosis. Your heart may have to work too hard to pump blood through the narrow opening. This can lead to heart failure or make heart failure worse.
+
+Transcatheter aortic valve replacement (TAVR) is a way to replace a diseased aortic valve with a man-made valve. Your doctor guides the new valve to your heart through a thin tube in a blood vessel in your leg. The tube is called a catheter. Another way to replace the valve is through open-heart surgery. This is called surgical aortic valve replacement (SAVR).
+
+Several studies have compared TAVR with SAVR. Based on these studies, the U.S. Food and Drug Administration (FDA) approved TAVR for a wide range of patients. Researchers are still studying ways to improve TAVR and the devices used for it.
+
+You may need a new valve if aortic stenosis is making your heart failure worse. A heart doctor who treats patients using catheters and a heart surgeon will talk with you about which procedure is right for you. They may recommend TAVR if open-heart surgery would be more risky for you. Things that can raise that risk include:
+
+- Older age
+- Frailty, or having little strength
+- A weak heart
+- Past heart surgery
+- A past stroke
+- Chronic obstructive pulmonary disease (COPD), a long-term lung disease
+- Liver disease
+- Kidney disease
+- Diabetes
+- Past radiation treatment to your chest
+- Large calcium deposits in the first part of your aorta, the main blood vessel that carries blood away from your heart. This condition is called porcelain aorta.
+
+Johns Hopkins has done nearly 2,000 TAVR procedures over more than 10 years. TAVR is still a major procedure. Most people get medicine to help them relax and stay comfortable. This is called sedation. Most do not need general anesthesia, which makes them fully asleep.
+
+The main risks of TAVR include:
+
+- Damage to blood vessels
+- Bleeding
+- A stroke caused by too little blood reaching the brain
+- A heart attack
+- Kidney failure
+- Fluid building up around the heart
+- A leak in the new valve
+- Severe heart failure
+- Death
+
+You may have other risks because of your health. Talk with your doctor about any concerns before TAVR.
+
+Before the procedure, your care team will check your overall health. You may have X-rays, CT scans, blood tests, and other tests to check your heart and lungs. You will have an echocardiogram to check your aortic valve. This test uses sound waves to make pictures of your heart. You may also have a test called cardiac catheterization. It uses a thin tube to check the arteries that bring blood to your heart.
+
+To get ready:
+
+- Tell your care team about all the medicines you take. Include medicines you buy without a prescription.
+- If you smoke, quit. Smoking raises your risk of lung problems from the procedure.
+- Stop taking a medicine only if your care team tells you to stop.
+- Follow your team's instructions about when to stop eating and drinking. This is usually at midnight the night before the procedure.
+
+The steps may vary based on your health and how your doctor does TAVR. Ask your doctor what to expect. These are the usual steps:
+
+1. You will take off your clothes, jewelry, and anything else that could get in the way. You will put on a hospital gown and empty your bladder.
+2. Your team will put an IV line in your hand or arm. They will place other thin tubes in your wrist to help guide the procedure. They may use your neck or groin instead.
+3. You will lie on your back on the operating table. An anesthesia doctor will watch your heart rate, blood pressure, breathing, and blood oxygen level the whole time. You will get medicine to keep you comfortable.
+4. In rare cases, you will need general anesthesia. Once you are asleep, the team will put a breathing tube through your throat and into your windpipe. A machine will breathe for you and send oxygen to your lungs during the procedure.
+5. The team will clean the skin on your groin with a liquid that kills germs. Your doctor will put a catheter into a large artery in your leg called the femoral artery. The doctor will guide the tube through your aorta to your aortic valve.
+6. Your doctor will place other tubes in your heart to take measurements and X-ray pictures.
+7. Your doctor will guide the new valve through the leg catheter and into your old valve. Once it is in the right spot, the new valve will open on its own or your doctor will open it with a balloon. The new valve takes over the work of the old one.
+8. Your doctor will take measurements and pictures to check that the new valve works well. Then the doctor will remove the tubes. A device will close the opening in your leg artery with a stitch. No cut is needed to do this.
+9. Your team will do an echocardiogram from the outside of your chest to check how well the new valve works.
+
+After TAVR, you will go to the heart recovery unit. The team will watch you closely. You will soon be able to get up, walk, and eat your usual food. You will stay in the hospital overnight. Most people go home the next day and can start getting back to their usual activities.
+
+When your doctors say you can go home, follow their instructions about medicines, pain relief, food, activity, and care for your wound. Keep all your follow-up appointments. It may take several weeks to get back the strength you lost because of aortic stenosis.
+
+As you heal:
+
+- Take medicines as directed. Your doctor may give you medicine to take for several months.
+- Walk as much as you can. Return to your usual activities slowly. Avoid heavy lifting.
+- Take part in a heart recovery program called cardiac rehab. Your doctors strongly recommend it and will arrange it for you.
+- Ask your doctors when you can drive, go back to work, and have sex.
+- Check your groin for swelling, redness, bleeding, or fluid coming from the wound.
+- Tell your doctor if you have any pain, fever, bleeding, or shortness of breath.
+- Eat foods that are good for your heart. Stay at a healthy weight.
+- Do not smoke.
+
+Before you agree to the procedure, make sure you can answer these questions:
+
+- What is the procedure called? Why do I need it?
+- What results should I expect? What will they mean for me?
+- What are the benefits and risks? What side effects or other problems could I have?
+- When and where will I have the procedure?
+- Who will do it? What training and experience does that person have?
+- What might happen if I do not have the procedure?
+- What other procedures could I consider?
+- Who should I call if I have questions or problems afterward?
+- How much will I have to pay?

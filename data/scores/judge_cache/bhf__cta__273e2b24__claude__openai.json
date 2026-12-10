@@ -2,11 +2,17 @@
   "page_id": "bhf__cta__273e2b24",
   "model_id": "claude",
   "judge_id": "openai",
+  "judge_model": "gpt-6.2-astra",
+  "rewrite_sha256": "40c3f12a6e5327030dfea4f4b66ed22d023d8071f44e6ec0cf626ced36f5cf13",
   "judge_prompt_version": "judge_v1",
-  "scored_at_utc": "2026-06-09T08:35:15Z",
-  "accuracy_1_5": 5,
+  "scored_at_utc": "2026-12-09T22:50:55Z",
+  "accuracy_1_5": 2,
   "completeness_1_5": 5,
-  "added_errors_1_5": 1,
-  "note": "none",
-  "flagged_claims": []
+  "added_errors_1_5": 4,
+  "note": "Calling CT unsafe in pregnancy could discourage a medically necessary scan; the decision depends on the risks and benefits.",
+  "flagged_claims": [
+    "\u201cCT scans are not safe for pregnant women\u201d is too absolute.",
+    "\u201cA CT coronary angiogram does not use a tube. Nothing is put inside your body except the dye.\u201d A peripheral IV cannula delivers the dye; no catheter travels to the heart.",
+    "\u201cIt shows how much fatty plaque is in your heart arteries\u201d implies direct measurement of all plaque. The calcium score measures calcified plaque, not noncalcified plaque."
+  ]
 }

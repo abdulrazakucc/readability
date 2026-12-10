@@ -14,7 +14,7 @@ REPO_ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(REPO_ROOT))
 
 from src.config import REWRITES_DIR, SCORES_DIR, ensure_dirs  # noqa: E402
-from src.readability import score  # noqa: E402
+from src.readability import score, strip_markdown_emphasis  # noqa: E402
 
 log = logging.getLogger("score-rewrites")
 
@@ -43,7 +43,9 @@ def main(argv: list[str] | None = None) -> int:
             continue
         # page_id itself contains "__", so split on the *last* separator.
         page_id, _, model_id = stem.rpartition("__")
-        text = rewrite_file.read_text(encoding="utf-8")
+        # Score the words a reader sees: markdown markers are not part of the text
+        # (see strip_markdown_emphasis; logged in docs/stats_deviations.md).
+        text = strip_markdown_emphasis(rewrite_file.read_text(encoding="utf-8"))
         s = score(text)
         rows.append({
             "page_id": page_id,

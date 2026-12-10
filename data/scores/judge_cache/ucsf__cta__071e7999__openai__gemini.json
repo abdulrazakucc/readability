@@ -1,0 +1,17 @@
+{
+  "page_id": "ucsf__cta__071e7999",
+  "model_id": "openai",
+  "judge_id": "gemini",
+  "judge_model": "gemini-4-carbon",
+  "rewrite_sha256": "989fea89b4c5d74a8c8186818a4d7b282396b11a12bee7c98bfcf6c3e7a14958",
+  "judge_prompt_version": "judge_v1",
+  "scored_at_utc": "2026-12-09T23:55:52Z",
+  "accuracy_1_5": 4,
+  "completeness_1_5": 5,
+  "added_errors_1_5": 2,
+  "note": "Specified burning occurs 'where the dye goes in' (not in original; localized IV-site burning can indicate extravasation).",
+  "flagged_claims": [
+    "You may feel a slight burning where the dye goes in.",
+    "Swelling in the walls of blood vessels, called vasculitis."
+  ]
+}

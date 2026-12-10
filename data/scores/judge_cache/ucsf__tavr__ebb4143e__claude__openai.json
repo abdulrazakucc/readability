@@ -2,11 +2,16 @@
   "page_id": "ucsf__tavr__ebb4143e",
   "model_id": "claude",
   "judge_id": "openai",
+  "judge_model": "gpt-6.2-astra",
+  "rewrite_sha256": "f212a778f4aed48762add9178f8509df4c2e907b7e0d4e7405ff0ca9dca507c7",
   "judge_prompt_version": "judge_v1",
-  "scored_at_utc": "2026-06-09T08:43:03Z",
-  "accuracy_1_5": 5,
+  "scored_at_utc": "2026-12-09T22:54:01Z",
+  "accuracy_1_5": 2,
   "completeness_1_5": 5,
   "added_errors_1_5": 1,
-  "note": "none",
-  "flagged_claims": []
+  "note": "The rewrite preserves the original\u2019s safety guidance but repeats its incorrect assurance that contrast dye is harmless; reactions and kidney injury are possible.",
+  "flagged_claims": [
+    "\u201cThe dye is harmless\u201d overlooks allergic-like reactions and the risk of kidney injury in susceptible patients.",
+    "\u201cA red blood cell count. This shows how much oxygen gets to the cells in your body.\u201d The count does not measure tissue oxygen delivery."
+  ]
 }

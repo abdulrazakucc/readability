@@ -2,13 +2,13 @@
   "page_id": "aha__laao__f078cd99",
   "model_id": "gemini",
   "judge_id": "openai",
+  "judge_model": "gpt-6.2-astra",
+  "rewrite_sha256": "d31666db3b2c9cc42b93800fa6430193679a6f15153886cc7bdd0528048edee3",
   "judge_prompt_version": "judge_v1",
-  "scored_at_utc": "2026-06-09T08:34:46Z",
-  "accuracy_1_5": 4,
-  "completeness_1_5": 5,
+  "scored_at_utc": "2026-12-09T22:50:40Z",
+  "accuracy_1_5": 5,
+  "completeness_1_5": 4,
   "added_errors_1_5": 1,
-  "note": "Medication benefit is overstated as best rather than may be best for most people.",
-  "flagged_claims": [
-    "For most people, medicine is the best way to treat AFib."
-  ]
+  "note": "The rewrite narrows the advice to ask about LAA closure from people for whom blood thinners are unsuitable to those who cannot take them.",
+  "flagged_claims": []
 }

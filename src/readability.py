@@ -10,6 +10,7 @@ the test will catch it.
 
 from __future__ import annotations
 
+import re
 from dataclasses import asdict, dataclass
 from typing import Any
 
@@ -35,6 +36,23 @@ class ReadabilityScores:
 
     def as_dict(self) -> dict[str, Any]:
         return asdict(self)
+
+
+_EMPHASIS = re.compile(r"(\*\*|__)(?=\S)(.+?)(?<=\S)\1|(?<![\w*])\*(?=\S)([^*\n]+?)(?<=\S)\*(?![\w*])")
+_HEADING = re.compile(r"^[ \t]{0,3}#{1,6}[ \t]+", re.MULTILINE)
+
+
+def strip_markdown_emphasis(text: str) -> str:
+    """Remove markdown emphasis and heading markers, keeping the words.
+
+    LLM rewrites sometimes format text with `**bold**`, `*italic*` or `# Heading`.
+    A reader sees the rendered words, not the markers, but the markers are
+    characters: they change the Automated Readability Index, which counts
+    characters per word. The other five formulas are unaffected. List hyphens and
+    all other text are left exactly as written.
+    """
+    text = _EMPHASIS.sub(lambda m: m.group(2) if m.group(2) is not None else m.group(3), text)
+    return _HEADING.sub("", text)
 
 
 def _safe_round(value: float, ndigits: int = 2) -> float:

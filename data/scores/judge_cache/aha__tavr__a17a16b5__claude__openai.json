@@ -2,11 +2,15 @@
   "page_id": "aha__tavr__a17a16b5",
   "model_id": "claude",
   "judge_id": "openai",
+  "judge_model": "gpt-6.2-astra",
+  "rewrite_sha256": "361537ae62b90fa20ad76acb55e8c88f78c352d934e1bde9c9be2b7a70f8df8e",
   "judge_prompt_version": "judge_v1",
-  "scored_at_utc": "2026-06-09T08:34:58Z",
-  "accuracy_1_5": 5,
-  "completeness_1_5": 4,
+  "scored_at_utc": "2026-12-09T22:50:45Z",
+  "accuracy_1_5": 3,
+  "completeness_1_5": 5,
   "added_errors_1_5": 1,
-  "note": "Dropped that TAVR is for symptomatic severe aortic stenosis.",
-  "flagged_claims": []
+  "note": "The rewrite repeats the original\u2019s access-route error: transapical access goes through the left ventricular apex, not a large chest vessel.",
+  "flagged_claims": [
+    "Under \u201cTransapical approach\u201d: \u201cThen the doctor goes in through a large blood vessel in the chest.\u201d"
+  ]
 }

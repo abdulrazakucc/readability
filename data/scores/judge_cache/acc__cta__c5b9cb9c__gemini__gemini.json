@@ -2,14 +2,13 @@
   "page_id": "acc__cta__c5b9cb9c",
   "model_id": "gemini",
   "judge_id": "gemini",
+  "judge_model": "gemini-4-carbon",
+  "rewrite_sha256": "f214b4ffa80dc8c378787a23ba274bfe4ae6ec2a4ecfd4fdafae630c57e4e980",
   "judge_prompt_version": "judge_v1",
-  "scored_at_utc": "2026-06-09T08:34:15Z",
-  "accuracy_1_5": 4,
+  "scored_at_utc": "2026-12-09T22:50:26Z",
+  "accuracy_1_5": 5,
   "completeness_1_5": 5,
-  "added_errors_1_5": 2,
-  "note": "Saying blood flow 'slows down' during exercise is slightly inaccurate (it fails to increase adequately). Plaque definition was added.",
-  "flagged_claims": [
-    "But it might slow down when you exercise hard.",
-    "Plaque is a fatty deposit."
-  ]
+  "added_errors_1_5": 1,
+  "note": "none",
+  "flagged_claims": []
 }

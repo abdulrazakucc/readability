@@ -46,6 +46,9 @@ reports/manuscript_validation.csv
 reports/comparison_report.html
 reports/manuscript_change_report.html
 publication/manuscript_revision_audit.csv
+scripts/22_update_manuscript_models.py
+scripts/manuscript_model_values.py
+publication/manuscript_model_update_audit.csv
 
 # Superseded combined instrument. Reviewers were given the balanced A/B/C sets,
 # never this single-file version; build_review_questionnaire.py still emits it, so

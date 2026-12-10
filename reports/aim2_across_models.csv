@@ -1,7 +1,7 @@
 score,test,statistic,p,n_pages,models
-fkre,friedman,39.920000000000016,2.145270897499704e-09,25,"['claude', 'gemini', 'openai']"
-fkgl,friedman,38.0,5.602796437537276e-09,25,"['claude', 'gemini', 'openai']"
-gfi,friedman,39.120000000000005,3.2003681080211303e-09,25,"['claude', 'gemini', 'openai']"
-smog,friedman,40.879999999999995,1.3274580022978815e-09,25,"['claude', 'gemini', 'openai']"
-cli,friedman,38.0,5.602796437537276e-09,25,"['claude', 'gemini', 'openai']"
-ari,friedman,34.56,3.128897618497131e-08,25,"['claude', 'gemini', 'openai']"
+fkre,friedman,19.692307692307736,5.2950457477426634e-05,26,"['claude', 'gemini', 'openai']"
+fkgl,friedman,28.692307692307736,5.882264488150786e-07,26,"['claude', 'gemini', 'openai']"
+gfi,friedman,16.846153846153868,0.00021973749621201794,26,"['claude', 'gemini', 'openai']"
+smog,friedman,12.538461538461547,0.0018936847036330707,26,"['claude', 'gemini', 'openai']"
+cli,friedman,31.475728155339844,1.4626232546965735e-07,26,"['claude', 'gemini', 'openai']"
+ari,friedman,30.89320388349517,1.9571585641227395e-07,26,"['claude', 'gemini', 'openai']"

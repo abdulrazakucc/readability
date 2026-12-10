@@ -2,13 +2,15 @@
   "page_id": "ucsf__tavr__ebb4143e",
   "model_id": "gemini",
   "judge_id": "openai",
+  "judge_model": "gpt-6.2-astra",
+  "rewrite_sha256": "44fd31eed3b5455930044bb5f02c36b5c8f1fcc32d9bcb97a133873c553ca505",
   "judge_prompt_version": "judge_v1",
-  "scored_at_utc": "2026-06-09T08:43:17Z",
+  "scored_at_utc": "2026-12-09T22:54:04Z",
   "accuracy_1_5": 4,
   "completeness_1_5": 5,
-  "added_errors_1_5": 4,
-  "note": "Most important issue: rewrite incorrectly says the new valve pumps blood; valves regulate flow, the heart pumps.",
+  "added_errors_1_5": 1,
+  "note": "The TEE description equates the throat with the esophagus; the probe passes through the throat into the esophagus.",
   "flagged_claims": [
-    "The new valve takes over to pump blood."
+    "A doctor puts an ultrasound tube into your throat (esophagus)."
   ]
 }

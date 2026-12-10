@@ -2,11 +2,16 @@
   "page_id": "mayo__cta__7756ee3c",
   "model_id": "gemini",
   "judge_id": "gemini",
+  "judge_model": "gemini-4-carbon",
+  "rewrite_sha256": "c21e64bf414938b498d13c12e6ea13738b8c390fdc8853bee5f9d72de70cbedf",
   "judge_prompt_version": "judge_v1",
-  "scored_at_utc": "2026-06-09T08:47:41Z",
-  "accuracy_1_5": 5,
+  "scored_at_utc": "2026-12-09T23:50:14Z",
+  "accuracy_1_5": 4,
   "completeness_1_5": 5,
-  "added_errors_1_5": 1,
-  "note": "none",
-  "flagged_claims": []
+  "added_errors_1_5": 2,
+  "note": "Defines arteries generally as vessels bringing blood to the heart, rather than specifically coronary arteries supplying heart muscle.",
+  "flagged_claims": [
+    "Arteries are the blood vessels that bring blood to your heart.",
+    "coronary artery disease, a common type of heart disease"
+  ]
 }

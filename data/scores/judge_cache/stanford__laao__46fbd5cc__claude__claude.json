@@ -2,11 +2,18 @@
   "page_id": "stanford__laao__46fbd5cc",
   "model_id": "claude",
   "judge_id": "claude",
+  "judge_model": "claude-opus-5-5",
+  "rewrite_sha256": "469d1e41168cd0ed071d82803f55c65443678ed10e9e1df0bb970fd76806643d",
   "judge_prompt_version": "judge_v1",
-  "scored_at_utc": "2026-06-09T08:35:41Z",
+  "scored_at_utc": "2026-12-09T22:53:17Z",
   "accuracy_1_5": 5,
   "completeness_1_5": 5,
   "added_errors_1_5": 2,
-  "note": "Added 'AFib is a kind of irregular heartbeat' definition; accurate but not in original.",
-  "flagged_claims": []
+  "note": "The rewrite adds accurate plain-language definitions (AFib, general anesthesia, TEE). 'Promising results' became 'good results,' a slight overstatement.",
+  "flagged_claims": [
+    "Atrial fibrillation, or AFib, is a problem with your heartbeat",
+    "General anesthesia is medicine that puts you fully to sleep",
+    "This is a test that puts a tube down your throat to take pictures of your heart",
+    "good results (original: promising results)"
+  ]
 }

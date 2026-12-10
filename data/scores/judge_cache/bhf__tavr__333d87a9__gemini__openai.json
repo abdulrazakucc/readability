@@ -2,13 +2,15 @@
   "page_id": "bhf__tavr__333d87a9",
   "model_id": "gemini",
   "judge_id": "openai",
+  "judge_model": "gpt-6.2-astra",
+  "rewrite_sha256": "e562a645680fe7528cccc1a22468b90ea87712d091f23e6dd04ac151ded57659",
   "judge_prompt_version": "judge_v1",
-  "scored_at_utc": "2026-06-09T08:35:43Z",
-  "accuracy_1_5": 4,
+  "scored_at_utc": "2026-12-09T22:51:11Z",
+  "accuracy_1_5": 5,
   "completeness_1_5": 5,
-  "added_errors_1_5": 1,
-  "note": "Minor overstatement that medicines stop, rather than reduce risk of, blood clots and strokes.",
+  "added_errors_1_5": 2,
+  "note": "The only addition is an accurate definition of an artery; all key safety points are preserved.",
   "flagged_claims": [
-    "When you go home, you will take medicine to stop blood clots and strokes."
+    "An artery is a blood vessel."
   ]
 }

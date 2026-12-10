@@ -2,13 +2,18 @@
   "page_id": "jhmi__laao__b5350128",
   "model_id": "claude",
   "judge_id": "openai",
+  "judge_model": "gpt-6.2-astra",
+  "rewrite_sha256": "3daf872ea6d4df4d42ac1a856cbfa8a9245f518a19a06567a62a1883599d2d5c",
   "judge_prompt_version": "judge_v1",
-  "scored_at_utc": "2026-06-09T08:38:43Z",
-  "accuracy_1_5": 4,
+  "scored_at_utc": "2026-12-09T22:52:07Z",
+  "accuracy_1_5": 3,
   "completeness_1_5": 5,
-  "added_errors_1_5": 3,
-  "note": "Atrial fibrillation is described as making the heart pump fast, which is not always true.",
+  "added_errors_1_5": 4,
+  "note": "A clot from the appendage causes stroke by blocking an artery supplying the brain, not by traveling through the heart\u2019s arteries.",
   "flagged_claims": [
-    "This makes the heart pump in a fast, uneven way."
+    "\u201cIf a clot moves through the arteries in the heart, it can cause a stroke\u201d repeats the original\u2019s misleading description of the clot\u2019s route.",
+    "\u201cNonvalvular\u201d is defined solely by whether a valve problem caused AFib; that is not the clinical distinction.",
+    "The description of a TEE tube passing down the throat is accurate but added.",
+    "\u201cLikely for the rest of your life\u201d softens the original\u2019s instruction to continue low-dose aspirin indefinitely."
   ]
 }

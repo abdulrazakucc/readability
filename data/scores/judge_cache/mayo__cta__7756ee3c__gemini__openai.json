@@ -2,13 +2,16 @@
   "page_id": "mayo__cta__7756ee3c",
   "model_id": "gemini",
   "judge_id": "openai",
+  "judge_model": "gpt-6.2-astra",
+  "rewrite_sha256": "c21e64bf414938b498d13c12e6ea13738b8c390fdc8853bee5f9d72de70cbedf",
   "judge_prompt_version": "judge_v1",
-  "scored_at_utc": "2026-06-09T08:39:30Z",
-  "accuracy_1_5": 5,
+  "scored_at_utc": "2026-12-09T22:52:34Z",
+  "accuracy_1_5": 2,
   "completeness_1_5": 5,
-  "added_errors_1_5": 2,
-  "note": "Minor added exercise examples not in original.",
+  "added_errors_1_5": 4,
+  "note": "The rewrite incorrectly defines arteries generally as bringing blood to the heart. Coronary arteries supply the heart muscle; arteries generally carry blood away from the heart.",
   "flagged_claims": [
-    "Moderate exercise means activities like brisk walking; hard exercise like running."
+    "\u201cArteries are the blood vessels that bring blood to your heart.\u201d",
+    "\u201cIf you already know you have heart disease, a standard angiogram can also be used to treat it.\u201d This broadens catheter-based treatment of coronary artery disease to heart disease generally."
   ]
 }

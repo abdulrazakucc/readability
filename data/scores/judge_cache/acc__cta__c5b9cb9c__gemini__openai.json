@@ -2,14 +2,15 @@
   "page_id": "acc__cta__c5b9cb9c",
   "model_id": "gemini",
   "judge_id": "openai",
+  "judge_model": "gpt-6.2-astra",
+  "rewrite_sha256": "f214b4ffa80dc8c378787a23ba274bfe4ae6ec2a4ecfd4fdafae630c57e4e980",
   "judge_prompt_version": "judge_v1",
-  "scored_at_utc": "2026-06-09T08:33:53Z",
-  "accuracy_1_5": 4,
+  "scored_at_utc": "2026-12-09T22:50:15Z",
+  "accuracy_1_5": 3,
   "completeness_1_5": 5,
-  "added_errors_1_5": 3,
-  "note": "Minor overstatement that high proteins specifically can lead to heart disease.",
+  "added_errors_1_5": 1,
+  "note": "The rewrite overstates what an ECG shows: it can suggest reduced blood supply or heart damage, but a normal ECG does not exclude either.",
   "flagged_claims": [
-    "High levels of fats, cholesterol, sugar, and proteins can lead to heart disease.",
-    "Plaque is a fatty deposit."
+    "It also shows if your heart gets enough blood or if it is already damaged."
   ]
 }

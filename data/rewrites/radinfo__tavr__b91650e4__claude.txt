@@ -1,29 +1,32 @@
 Last reviewed on April 23, 2024
-Getting Ready for Transcatheter Aortic Valve Replacement
 
-Transcatheter aortic valve replacement (TAVR) is a way to replace a heart valve that is not working right. The aortic valve is one of the valves in your heart. TAVR is not open-heart surgery. It uses smaller cuts, so it is less hard on your body.
+Planning Before a TAVR Procedure
 
-In TAVR, the doctor puts a thin tube called a catheter into a blood vessel. The tube goes in through small cuts in your groin or chest. The doctor then moves the new valve to the right spot. They use special pictures to help guide it.
+TAVR stands for transcatheter aortic valve replacement. The aortic valve is in your heart. Sometimes it does not work the right way. TAVR is a way to replace this valve. It is less invasive than open-heart surgery. This means doctors do not have to open your chest the same way.
 
-Good measurements matter a lot. They help the doctor pick the right size for the new valve. They also help the doctor plan the best path to put the valve in place.
+During TAVR, the doctor makes small cuts in the groin or chest area. Then the doctor puts a thin tube, called a catheter, into a blood vessel. The doctor uses imaging, or pictures of the inside of your body, as a guide. This helps move the new valve to the right place.
 
-Before TAVR, the doctor needs to look at the root of your aorta. The aorta is the big blood vessel that carries blood out of your heart. The root is the part right next to the valve. These tests are usually a good way to check it:
-- An ultrasound of the heart done through the throat (transesophageal echocardiography)
-- An MRI of the heart, done both without and with dye in your vein (IV contrast)
-- A CT of the heart, done with IV contrast
+Before TAVR, your doctors need exact measurements. These help them pick the right size for the new valve. They also help the doctors plan the path the valve will take to get to the right spot.
 
-These tests may also work to check the aortic root:
+Checking the root of the aorta:
+The aorta is a large blood vessel. The root of the aorta is the part that leads out of the valve. To check this area before TAVR, these tests are usually a good choice:
+- An ultrasound of the heart done through the esophagus (the tube that connects your mouth to your stomach). This is called a transesophageal echocardiogram.
+- An MRI of how the heart works and how it is shaped. It is done without and with IV contrast. IV contrast is a special dye given through a vein.
+- A CT scan of how the heart works and how it is shaped, with IV contrast.
+
+These tests may also be a good choice:
 - MR angiography (MRA) of the chest with IV contrast
 - MRA of the chest without and with IV contrast
 - CT angiography (CTA) of the chest with IV contrast
-- CTA of the heart arteries with IV contrast
+- CTA of the coronary arteries (the blood vessels of the heart) with IV contrast
 
-Before TAVR, the doctor also needs to look at two more things. One is the part of the aorta just above the valve. This is the most narrow part. The other is the path through your blood vessels to reach the valve. These tests are usually a good way to check them:
+Checking the area above the valve and the path through the blood vessels:
+The supravalvular aorta is the narrowest part of the aorta. It is just above the valve. Doctors also need to check the blood vessels that lead to the valve. This shows if the catheter can reach the valve. To check these areas before TAVR, these tests are usually a good choice:
 - CTA of the chest with IV contrast
-- CTA of the belly and pelvis with IV contrast
-- CTA of the chest, belly, and pelvis with IV contrast
+- CTA of the abdomen (belly) and pelvis with IV contrast
+- CTA of the chest, abdomen, and pelvis with IV contrast
 
-These tests may also work:
-- MRA of the belly and pelvis without and with IV contrast
-- MRA of the chest, belly, and pelvis with IV contrast
+These tests may also be a good choice:
+- MRA of the abdomen and pelvis without and with IV contrast
+- MRA of the chest, abdomen, and pelvis with IV contrast
 - MRA of the chest without and with IV contrast

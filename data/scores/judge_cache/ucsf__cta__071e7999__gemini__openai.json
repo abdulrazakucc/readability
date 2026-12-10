@@ -2,11 +2,15 @@
   "page_id": "ucsf__cta__071e7999",
   "model_id": "gemini",
   "judge_id": "openai",
+  "judge_model": "gpt-6.2-astra",
+  "rewrite_sha256": "076d8d51cd940b6be6a871d23bf55c343ab4d6d3c2c42938d171b88ba85425bf",
   "judge_prompt_version": "judge_v1",
-  "scored_at_utc": "2026-06-09T08:42:30Z",
-  "accuracy_1_5": 5,
+  "scored_at_utc": "2026-12-09T22:53:40Z",
+  "accuracy_1_5": 3,
   "completeness_1_5": 5,
-  "added_errors_1_5": 2,
-  "note": "none",
-  "flagged_claims": []
+  "added_errors_1_5": 1,
+  "note": "The rewrite repeats the original\u2019s misleading \u201ciodine allergy\u201d claim. The relevant risk factor is a prior reaction to iodinated contrast, not iodine itself.",
+  "flagged_claims": [
+    "If you have an iodine allergy, this dye may cause an upset stomach or throwing up, sneezing, itching, or hives."
+  ]
 }

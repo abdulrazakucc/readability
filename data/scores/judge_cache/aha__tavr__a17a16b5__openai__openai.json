@@ -2,11 +2,15 @@
   "page_id": "aha__tavr__a17a16b5",
   "model_id": "openai",
   "judge_id": "openai",
+  "judge_model": "gpt-6.2-astra",
+  "rewrite_sha256": "338c2eadca1fd894b8b9a24e59c598071ad4dfc86f3eef5ae74920f401b086fe",
   "judge_prompt_version": "judge_v1",
-  "scored_at_utc": "2026-06-09T08:35:10Z",
+  "scored_at_utc": "2026-12-09T22:50:51Z",
   "accuracy_1_5": 5,
   "completeness_1_5": 5,
-  "added_errors_1_5": 1,
-  "note": "none",
-  "flagged_claims": []
+  "added_errors_1_5": 2,
+  "note": "The rewrite adds a brief, accurate definition of a coronary angiogram.",
+  "flagged_claims": [
+    "A coronary angiogram is \u201ca test that looks at the heart\u2019s arteries.\u201d"
+  ]
 }

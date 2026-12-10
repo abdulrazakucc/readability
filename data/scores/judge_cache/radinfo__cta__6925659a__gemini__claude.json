@@ -2,11 +2,13 @@
   "page_id": "radinfo__cta__6925659a",
   "model_id": "gemini",
   "judge_id": "claude",
+  "judge_model": "claude-opus-5-5",
+  "rewrite_sha256": "8d8690edde16188943d21e37a7afbfd58a51f515675ca0fa8f2066026aa03bcc",
   "judge_prompt_version": "judge_v1",
-  "scored_at_utc": "2026-06-09T08:35:22Z",
+  "scored_at_utc": "2026-12-09T22:52:55Z",
   "accuracy_1_5": 5,
-  "completeness_1_5": 4,
+  "completeness_1_5": 5,
   "added_errors_1_5": 1,
-  "note": "Minor omission: kidney disease screening for iodinated contrast not explicitly mentioned; otherwise accurate and complete.",
+  "note": "none",
   "flagged_claims": []
 }

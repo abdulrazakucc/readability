@@ -2,11 +2,16 @@
   "page_id": "jhmi__cta__f15ba785",
   "model_id": "claude",
   "judge_id": "openai",
+  "judge_model": "gpt-6.2-astra",
+  "rewrite_sha256": "98138799051e4311f88efa55d2fe8731b82fade87b3628714ca7e8b8f89796c0",
   "judge_prompt_version": "judge_v1",
-  "scored_at_utc": "2026-06-09T08:38:27Z",
-  "accuracy_1_5": 5,
+  "scored_at_utc": "2026-12-09T22:51:57Z",
+  "accuracy_1_5": 2,
   "completeness_1_5": 5,
-  "added_errors_1_5": 1,
-  "note": "none",
-  "flagged_claims": []
+  "added_errors_1_5": 4,
+  "note": "Saying no tube is needed contradicts the required IV. The claim that CCTA detects every type of heart disease is also too broad.",
+  "flagged_claims": [
+    "The test does not need any cuts or tubes put inside your body.",
+    "A CCTA can also find any type of heart disease."
+  ]
 }

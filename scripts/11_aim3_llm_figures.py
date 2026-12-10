@@ -105,6 +105,7 @@ def main() -> int:
     fig, ax1 = plt.subplots(figsize=(8, 5.5))
     bars = ax1.bar(xs, summ["red_mean"], width=0.55,
                    yerr=summ["red_sd"], capsize=4,
+                   error_kw={"ecolor": "#666666", "elinewidth": 1.0},
                    color=[COLORS[m] for m in order], alpha=0.55,
                    edgecolor="black", linewidth=0.6, zorder=2)
     ax1.set_ylabel("Reading-level reduction\n(FKGL grade levels removed, mean ± SD)", fontsize=10)
@@ -117,12 +118,14 @@ def main() -> int:
                  color="#222222")
 
     ax2 = ax1.twinx()
-    ax2.errorbar(xs, summ["acc_mean"], yerr=summ["acc_sd"], color="black",
+    # Diamonds sit right of bar centre so the two SD whiskers never overlap.
+    xd = xs + 0.16
+    ax2.errorbar(xd, summ["acc_mean"], yerr=summ["acc_sd"], color="black",
                  marker="D", markersize=9, markerfacecolor="white",
                  markeredgewidth=1.6, linewidth=1.8, capsize=4, zorder=5)
     ax2.set_ylabel("Consensus accuracy (1–5), mean ± SD", fontsize=10)
     ax2.set_ylim(min(4.0, float((summ["acc_mean"] - summ["acc_sd"]).min()) - 0.1), 5.15)
-    for xi, v in zip(xs, summ["acc_mean"], strict=True):
+    for xi, v in zip(xd, summ["acc_mean"], strict=True):
         ax2.annotate(f"{v:.2f}", (xi, v), textcoords="offset points",
                      xytext=(10, 6), fontsize=9, fontweight="bold")
 

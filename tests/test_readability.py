@@ -48,3 +48,16 @@ def test_score_on_empty_text_does_not_crash():
 def test_scorer_version_is_recorded():
     s = score("Hello world. Goodbye world.")
     assert s.scorer_version.startswith("textstat-")
+
+
+def test_strip_markdown_emphasis_keeps_words():
+    from src.readability import strip_markdown_emphasis
+    src = "# Your test\n- **Blood tests.** These check *fats* and __sugar__.\nA 5 * 3 grid, file_name_here."
+    out = strip_markdown_emphasis(src)
+    assert out == "Your test\n- Blood tests. These check fats and sugar.\nA 5 * 3 grid, file_name_here."
+
+
+def test_strip_markdown_emphasis_noop_on_plain_text():
+    from src.readability import strip_markdown_emphasis
+    plain = "Your heart has four valves.\n- Rest before the scan.\n"
+    assert strip_markdown_emphasis(plain) == plain

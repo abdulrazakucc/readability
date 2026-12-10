@@ -2,11 +2,15 @@
   "page_id": "jhmi__cta__f15ba785",
   "model_id": "gemini",
   "judge_id": "openai",
+  "judge_model": "gpt-6.2-astra",
+  "rewrite_sha256": "63230ff33fbdb2c6bca3158425e09891c93d4e2340d1d38e4a7e0c9ce305fa4d",
   "judge_prompt_version": "judge_v1",
-  "scored_at_utc": "2026-06-09T08:38:32Z",
-  "accuracy_1_5": 5,
+  "scored_at_utc": "2026-12-09T22:52:01Z",
+  "accuracy_1_5": 3,
   "completeness_1_5": 5,
   "added_errors_1_5": 1,
-  "note": "none",
-  "flagged_claims": []
+  "note": "The rewrite preserves all key preparation and safety points but repeats the original\u2019s overstatement that CCTA can detect every type of heart disease.",
+  "flagged_claims": [
+    "A CCTA can also find any type of heart disease."
+  ]
 }

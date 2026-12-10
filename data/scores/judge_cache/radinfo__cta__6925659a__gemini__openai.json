@@ -2,13 +2,13 @@
   "page_id": "radinfo__cta__6925659a",
   "model_id": "gemini",
   "judge_id": "openai",
+  "judge_model": "gpt-6.2-astra",
+  "rewrite_sha256": "8d8690edde16188943d21e37a7afbfd58a51f515675ca0fa8f2066026aa03bcc",
   "judge_prompt_version": "judge_v1",
-  "scored_at_utc": "2026-06-09T08:40:18Z",
-  "accuracy_1_5": 4,
-  "completeness_1_5": 4,
+  "scored_at_utc": "2026-12-09T22:52:51Z",
+  "accuracy_1_5": 5,
+  "completeness_1_5": 5,
   "added_errors_1_5": 1,
-  "note": "Premedication for contrast allergy reduces risk; it does not guarantee prevention.",
-  "flagged_claims": [
-    "You may need to take medicine starting 13 hours before the test to prevent an allergic reaction."
-  ]
+  "note": "none",
+  "flagged_claims": []
 }

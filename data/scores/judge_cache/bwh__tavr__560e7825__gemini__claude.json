@@ -2,11 +2,16 @@
   "page_id": "bwh__tavr__560e7825",
   "model_id": "gemini",
   "judge_id": "claude",
+  "judge_model": "claude-opus-5-5",
+  "rewrite_sha256": "8df814e2ad41a10c565d7e40c9ef2e030092e008996bb17299c77282d093ad78",
   "judge_prompt_version": "judge_v1",
-  "scored_at_utc": "2026-06-09T08:34:22Z",
-  "accuracy_1_5": 5,
-  "completeness_1_5": 4,
+  "scored_at_utc": "2026-12-09T22:51:23Z",
+  "accuracy_1_5": 4,
+  "completeness_1_5": 5,
   "added_errors_1_5": 1,
-  "note": "Dropped mention of being one of two New England hospitals; minor omission only.",
-  "flagged_claims": []
+  "note": "Imaging equipment is rendered as 'special cameras,' a minor mischaracterization of fluoroscopy and echocardiography that is unlikely to affect patient decisions.",
+  "flagged_claims": [
+    "use special cameras to check your arteries",
+    "Special cameras help doctors make sure the new valve works right"
+  ]
 }

@@ -2,11 +2,13 @@
   "page_id": "stanford__laao__7b2864fb",
   "model_id": "gemini",
   "judge_id": "claude",
+  "judge_model": "claude-opus-5-5",
+  "rewrite_sha256": "0ace26809482746da0e3345ed72ca9aa95535324c24c8733f88e5c5a4a7ef5ad",
   "judge_prompt_version": "judge_v1",
-  "scored_at_utc": "2026-06-09T08:35:50Z",
+  "scored_at_utc": "2026-12-09T22:53:26Z",
   "accuracy_1_5": 5,
   "completeness_1_5": 5,
   "added_errors_1_5": 1,
-  "note": "none",
+  "note": "none; 'promising results' softened to 'good results' is a slight overstatement but not medically consequential",
   "flagged_claims": []
 }

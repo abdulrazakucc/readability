@@ -2,13 +2,13 @@
   "page_id": "ucsf__tavr__ebb4143e",
   "model_id": "gemini",
   "judge_id": "gemini",
+  "judge_model": "gemini-4-carbon",
+  "rewrite_sha256": "44fd31eed3b5455930044bb5f02c36b5c8f1fcc32d9bcb97a133873c553ca505",
   "judge_prompt_version": "judge_v1",
-  "scored_at_utc": "2026-06-09T08:54:24Z",
-  "accuracy_1_5": 3,
+  "scored_at_utc": "2026-12-09T23:56:50Z",
+  "accuracy_1_5": 5,
   "completeness_1_5": 5,
   "added_errors_1_5": 1,
-  "note": "Rewrite incorrectly states the new valve pumps blood, whereas valves only regulate blood flow.",
-  "flagged_claims": [
-    "The new valve takes over to pump blood."
-  ]
+  "note": "none",
+  "flagged_claims": []
 }

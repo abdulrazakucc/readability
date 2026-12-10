@@ -2,11 +2,16 @@
   "page_id": "stanford__cta__80db3ba7",
   "model_id": "claude",
   "judge_id": "claude",
+  "judge_model": "claude-opus-5-5",
+  "rewrite_sha256": "5b48a623fe095964b0877035f66102b0ae9852ab7216c983c60d2f8a98f81c39",
   "judge_prompt_version": "judge_v1",
-  "scored_at_utc": "2026-06-09T08:35:31Z",
-  "accuracy_1_5": 5,
+  "scored_at_utc": "2026-12-09T22:53:11Z",
+  "accuracy_1_5": 4,
   "completeness_1_5": 5,
-  "added_errors_1_5": 1,
-  "note": "none",
-  "flagged_claims": []
+  "added_errors_1_5": 3,
+  "note": "Rewrite says the scan puts nothing inside the body, but CT coronary angiography requires IV contrast injection.",
+  "flagged_claims": [
+    "The scan does not put anything inside your body.",
+    "These scanners give correct results (overstates 'accurate results')"
+  ]
 }

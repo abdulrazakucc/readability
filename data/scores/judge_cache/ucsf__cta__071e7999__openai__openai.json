@@ -1,0 +1,17 @@
+{
+  "page_id": "ucsf__cta__071e7999",
+  "model_id": "openai",
+  "judge_id": "openai",
+  "judge_model": "gpt-6.2-astra",
+  "rewrite_sha256": "989fea89b4c5d74a8c8186818a4d7b282396b11a12bee7c98bfcf6c3e7a14958",
+  "judge_prompt_version": "judge_v1",
+  "scored_at_utc": "2026-12-09T22:53:44Z",
+  "accuracy_1_5": 4,
+  "completeness_1_5": 5,
+  "added_errors_1_5": 2,
+  "note": "Vasculitis means inflammation of blood vessel walls. Swelling can result from inflammation but is not its definition.",
+  "flagged_claims": [
+    "\u201cSwelling in the walls of blood vessels, called vasculitis\u201d is imprecise.",
+    "The description of dialysis as \u201ca treatment that cleans your blood\u201d is accurate but new."
+  ]
+}

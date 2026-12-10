@@ -2,11 +2,16 @@
   "page_id": "stanford__cta__80db3ba7",
   "model_id": "gemini",
   "judge_id": "gemini",
+  "judge_model": "gemini-4-carbon",
+  "rewrite_sha256": "dbf39d3745391fb02848191d9f0673ec74a9a99edc9890766695e155343feb3a",
   "judge_prompt_version": "judge_v1",
-  "scored_at_utc": "2026-06-09T08:50:54Z",
-  "accuracy_1_5": 5,
+  "scored_at_utc": "2026-12-09T23:53:13Z",
+  "accuracy_1_5": 3,
   "completeness_1_5": 5,
-  "added_errors_1_5": 1,
-  "note": "none",
-  "flagged_claims": []
+  "added_errors_1_5": 3,
+  "note": "Saying 'nothing goes inside the body' for a CT coronary angiogram is inaccurate and confusing, as the test requires an IV and contrast dye.",
+  "flagged_claims": [
+    "For some people, a CT scan is a good choice because nothing goes inside the body.",
+    "a test using a thin tube put into a blood vessel (cardiac catheterization)"
+  ]
 }

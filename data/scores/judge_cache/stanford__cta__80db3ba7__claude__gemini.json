@@ -2,13 +2,15 @@
   "page_id": "stanford__cta__80db3ba7",
   "model_id": "claude",
   "judge_id": "gemini",
+  "judge_model": "gemini-4-carbon",
+  "rewrite_sha256": "5b48a623fe095964b0877035f66102b0ae9852ab7216c983c60d2f8a98f81c39",
   "judge_prompt_version": "judge_v1",
-  "scored_at_utc": "2026-06-09T08:50:43Z",
-  "accuracy_1_5": 4,
+  "scored_at_utc": "2026-12-09T23:52:55Z",
+  "accuracy_1_5": 3,
   "completeness_1_5": 5,
-  "added_errors_1_5": 1,
-  "note": "Calling conventional angiograms the 'old way' implies they are obsolete, which is inaccurate.",
+  "added_errors_1_5": 4,
+  "note": "Incorrectly states the scan puts nothing inside the body; CT coronary angiograms require an intravenous (IV) catheter and contrast dye.",
   "flagged_claims": [
-    "The old way to check for blockages used an invasive test."
+    "The scan does not put anything inside your body."
   ]
 }

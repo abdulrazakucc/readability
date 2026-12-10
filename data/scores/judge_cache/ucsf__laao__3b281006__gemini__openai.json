@@ -2,13 +2,15 @@
   "page_id": "ucsf__laao__3b281006",
   "model_id": "gemini",
   "judge_id": "openai",
+  "judge_model": "gpt-6.2-astra",
+  "rewrite_sha256": "3271bf80abfca65fb762939aca123a496ffbe38c52e24883d164a700c2065523",
   "judge_prompt_version": "judge_v1",
-  "scored_at_utc": "2026-06-09T08:42:53Z",
-  "accuracy_1_5": 4,
+  "scored_at_utc": "2026-12-09T22:53:53Z",
+  "accuracy_1_5": 3,
   "completeness_1_5": 5,
-  "added_errors_1_5": 3,
-  "note": "Stroke is inaccurately presented as synonymous with ischemic stroke/CVA.",
+  "added_errors_1_5": 1,
+  "note": "The rewrite repeats the original\u2019s access-route error: both procedures use the femoral vein, not the femoral artery, for the groin approach.",
   "flagged_claims": [
-    "It only lowers your risk of a stroke, which is also called an ischemic stroke or cerebrovascular accident."
+    "The doctor puts a thin tube carrying the device into a blood vessel in the groin (the femoral artery) and guides it through blood vessels to the heart."
   ]
 }

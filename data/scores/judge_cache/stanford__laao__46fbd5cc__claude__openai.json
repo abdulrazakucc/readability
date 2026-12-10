@@ -2,14 +2,18 @@
   "page_id": "stanford__laao__46fbd5cc",
   "model_id": "claude",
   "judge_id": "openai",
+  "judge_model": "gpt-6.2-astra",
+  "rewrite_sha256": "469d1e41168cd0ed071d82803f55c65443678ed10e9e1df0bb970fd76806643d",
   "judge_prompt_version": "judge_v1",
-  "scored_at_utc": "2026-06-09T08:41:14Z",
+  "scored_at_utc": "2026-12-09T22:53:14Z",
   "accuracy_1_5": 4,
   "completeness_1_5": 5,
-  "added_errors_1_5": 3,
-  "note": "Rewrite adds AFib definition and slightly overstates clot prevention mechanism.",
+  "added_errors_1_5": 4,
+  "note": "\u201cGood results\u201d is more definitive than the original\u2019s \u201cpromising results.\u201d The added medical definitions are accurate.",
   "flagged_claims": [
-    "AFib is a kind of irregular heartbeat.",
-    "This helps stop blood clots from forming."
+    "\u201cGood results\u201d overstates the original\u2019s description of device outcomes.",
+    "Added definition: AFib is a problem with your heartbeat.",
+    "Added definition: General anesthesia puts you fully to sleep.",
+    "Added description: A transesophageal echocardiogram uses a tube down your throat to take pictures of your heart."
   ]
 }

@@ -1,163 +1,163 @@
 page_id,model_id,judge_id,accuracy_1_5,completeness_1_5,added_errors_1_5,note,flagged_claims
 acc__cta__c5b9cb9c,claude,claude,5,5,1,none,
 acc__cta__c5b9cb9c,claude,gemini,5,5,1,none,
-acc__cta__c5b9cb9c,claude,openai,4,5,3,"Rewrite overstates that high levels of all listed blood measures, including proteins, are risk factors lowered by lifestyle/medicine.",High levels are risk factors for heart disease. You can lower them by changing how you live. You can also lower them with medicine if you need it.
-acc__cta__c5b9cb9c,gemini,claude,5,5,2,Added benign definition of plaque as 'fatty deposit'; otherwise faithful.,
-acc__cta__c5b9cb9c,gemini,gemini,4,5,2,Saying blood flow 'slows down' during exercise is slightly inaccurate (it fails to increase adequately). Plaque definition was added.,But it might slow down when you exercise hard. | Plaque is a fatty deposit.
-acc__cta__c5b9cb9c,gemini,openai,4,5,3,Minor overstatement that high proteins specifically can lead to heart disease.,"High levels of fats, cholesterol, sugar, and proteins can lead to heart disease. | Plaque is a fatty deposit."
-acc__cta__c5b9cb9c,openai,claude,5,5,1,none,
+acc__cta__c5b9cb9c,claude,openai,3,5,1,"The rewrite preserves the original’s misleading cutoff: 50–69% narrowing is generally considered obstructive CAD, though it may not significantly limit blood flow.",The statement that less than 70% blockage means non-obstructive CAD is too broad.
+acc__cta__c5b9cb9c,gemini,claude,5,5,1,none,
+acc__cta__c5b9cb9c,gemini,gemini,5,5,1,none,
+acc__cta__c5b9cb9c,gemini,openai,3,5,1,"The rewrite overstates what an ECG shows: it can suggest reduced blood supply or heart damage, but a normal ECG does not exclude either.",It also shows if your heart gets enough blood or if it is already damaged.
+acc__cta__c5b9cb9c,openai,claude,5,5,2,"Adds a brief, accurate definition of CAD that is not in the original; otherwise faithful.",This is a disease of the arteries that carry blood to your heart muscle.
 acc__cta__c5b9cb9c,openai,gemini,5,5,1,none,
 acc__cta__c5b9cb9c,openai,openai,5,5,1,none,
-acc__tavr__7c9ba481,claude,claude,5,5,1,none,
-acc__tavr__7c9ba481,claude,gemini,5,5,2,Added a trivial anatomical explanation of the aortic valve's function.,The aortic valve is one of the valves that helps blood move through your heart.
-acc__tavr__7c9ba481,claude,openai,5,5,3,Added explanatory anatomy not in original.,The aortic valve is one of the valves that helps blood move through your heart.
+acc__tavr__7c9ba481,claude,claude,5,5,2,"Faithful rewrite; only minor addition defining symptom management as 'treating how you feel,' which is reasonable but not in the original.",Symptom management. This means treating how you feel.
+acc__tavr__7c9ba481,claude,gemini,5,5,1,none,
+acc__tavr__7c9ba481,claude,openai,5,5,1,none,
 acc__tavr__7c9ba481,gemini,claude,5,5,1,none,
 acc__tavr__7c9ba481,gemini,gemini,5,5,1,none,
 acc__tavr__7c9ba481,gemini,openai,5,5,1,none,
-acc__tavr__7c9ba481,openai,claude,5,5,1,none,
-acc__tavr__7c9ba481,openai,gemini,5,5,1,none,
+acc__tavr__7c9ba481,openai,claude,5,5,1,"none; the 'thin tube' explanation of transcatheter is an accurate lay gloss, not a new claim",
+acc__tavr__7c9ba481,openai,gemini,5,5,2,"Briefly defines transcatheter procedure as using a thin tube, which was not explicitly stated in the original.",One way to replace the valve uses a thin tube.
 acc__tavr__7c9ba481,openai,openai,5,5,1,none,
-aha__cta__665795d9,claude,claude,5,5,1,none,
+aha__cta__665795d9,claude,claude,4,5,2,"Equates coronary angiogram with cardiac catheterization; angiography is performed during catheterization. Minor, unlikely to change patient behavior.",A coronary angiogram is also called cardiac catheterization. | contrast dye may be put into your body with a needle
 aha__cta__665795d9,claude,gemini,5,5,1,none,
-aha__cta__665795d9,claude,openai,5,5,1,none,
+aha__cta__665795d9,claude,openai,2,5,4,"Coronary angiography can be performed during cardiac catheterization, but the two terms are not interchangeable.",“A coronary angiogram is also called cardiac catheterization” incorrectly treats the procedures as synonymous. | “It also uses less radiation” implies MDCT always reduces radiation exposure; the original says it can.
 aha__cta__665795d9,gemini,claude,5,5,1,none,
 aha__cta__665795d9,gemini,gemini,5,5,1,none,
-aha__cta__665795d9,gemini,openai,4,5,1,"Premedication may reduce, not stop, contrast allergic reactions.",You might get medicine before the test to stop an allergic reaction.
-aha__cta__665795d9,openai,claude,5,5,1,none,
+aha__cta__665795d9,gemini,openai,5,5,1,none,
+aha__cta__665795d9,openai,claude,5,5,2,Adds a minor instruction to describe the prior reaction; it is implied by the original and benign.,Tell them what happened the last time you had a reaction.
 aha__cta__665795d9,openai,gemini,5,5,1,none,
 aha__cta__665795d9,openai,openai,5,5,1,none,
-aha__laao__f078cd99,claude,claude,5,4,1,Minor: ICD's defibrillator function omitted from rewrite ('work like a pacemaker' drops defibrillator role).,
+aha__laao__f078cd99,claude,claude,5,5,1,none,
 aha__laao__f078cd99,claude,gemini,5,5,1,none,
-aha__laao__f078cd99,claude,openai,4,4,1,Minor imprecision: blood thinners prevent clot formation rather than simply “stop clots.”,Blood thinners are medicine that stops clots.
+aha__laao__f078cd99,claude,openai,4,5,1,"The clamp closes the base of the appendage, where it joins the atrium; “bottom” is anatomically imprecise.",Clamp the bottom of the LAA to close it off.
 aha__laao__f078cd99,gemini,claude,5,5,1,none,
 aha__laao__f078cd99,gemini,gemini,5,5,1,none,
-aha__laao__f078cd99,gemini,openai,4,5,1,Medication benefit is overstated as best rather than may be best for most people.,"For most people, medicine is the best way to treat AFib."
+aha__laao__f078cd99,gemini,openai,5,4,1,The rewrite narrows the advice to ask about LAA closure from people for whom blood thinners are unsuitable to those who cannot take them.,
 aha__laao__f078cd99,openai,claude,5,5,1,none,
 aha__laao__f078cd99,openai,gemini,5,5,1,none,
 aha__laao__f078cd99,openai,openai,5,5,1,none,
-aha__tavr__a17a16b5,claude,claude,5,5,1,none,
+aha__tavr__a17a16b5,claude,claude,5,5,2,"Adds accurate explanatory glosses (aortic stenosis, angiogram) not in the original. Quality-of-life sentence slightly reframed but not misleading.","Aortic stenosis means the aortic valve is too narrow (added definition, accurate) | Coronary angiogram is a test where doctors look at the heart's blood vessels (added definition, accurate)"
 aha__tavr__a17a16b5,claude,gemini,5,5,1,none,
-aha__tavr__a17a16b5,claude,openai,5,4,1,Dropped that TAVR is for symptomatic severe aortic stenosis.,
+aha__tavr__a17a16b5,claude,openai,3,5,1,"The rewrite repeats the original’s access-route error: transapical access goes through the left ventricular apex, not a large chest vessel.",Under “Transapical approach”: “Then the doctor goes in through a large blood vessel in the chest.”
 aha__tavr__a17a16b5,gemini,claude,5,5,1,none,
 aha__tavr__a17a16b5,gemini,gemini,5,5,1,none,
-aha__tavr__a17a16b5,gemini,openai,5,5,2,none,
-aha__tavr__a17a16b5,openai,claude,5,5,1,none,
+aha__tavr__a17a16b5,gemini,openai,3,5,1,"The rewrite preserves the original’s access-route error: transapical access enters through the ventricular apex, not a chest artery.","There are two ways to do TAVR. | Under the transapical approach: “They enter through a large artery in the chest, or through the tip of the left ventricle (the apex).”"
+aha__tavr__a17a16b5,openai,claude,5,5,1,"Rewrite limits 'transapical' to the LV-apex route; the original applies it to both chest routes. This is medically more precise, not an error.",
 aha__tavr__a17a16b5,openai,gemini,5,5,1,none,
-aha__tavr__a17a16b5,openai,openai,5,5,1,none,
-bhf__cta__273e2b24,claude,claude,5,5,1,none,
-bhf__cta__273e2b24,claude,gemini,5,5,1,none,
-bhf__cta__273e2b24,claude,openai,5,5,1,none,
-bhf__cta__273e2b24,gemini,claude,4,4,1,Rewrite says calcium score uses MRI-free radiation but omits MRI contrast; also drops that risk decisions are usually based on risk factors,
+aha__tavr__a17a16b5,openai,openai,5,5,2,"The rewrite adds a brief, accurate definition of a coronary angiogram.",A coronary angiogram is “a test that looks at the heart’s arteries.”
+bhf__cta__273e2b24,claude,claude,5,5,1,Faithful rewrite; 'not safe for pregnant women' is slightly stronger than the original's 'not suitable' but does not materially mislead.,
+bhf__cta__273e2b24,claude,gemini,4,5,3,Stating nothing enters the body except dye is inaccurate; an IV cannula is used and rate-slowing medicine may be given.,Nothing is put inside your body except the dye.
+bhf__cta__273e2b24,claude,openai,2,5,4,Calling CT unsafe in pregnancy could discourage a medically necessary scan; the decision depends on the risks and benefits.,"“CT scans are not safe for pregnant women” is too absolute. | “A CT coronary angiogram does not use a tube. Nothing is put inside your body except the dye.” A peripheral IV cannula delivers the dye; no catheter travels to the heart. | “It shows how much fatty plaque is in your heart arteries” implies direct measurement of all plaque. The calcium score measures calcified plaque, not noncalcified plaque."
+bhf__cta__273e2b24,gemini,claude,5,5,1,none,
 bhf__cta__273e2b24,gemini,gemini,5,5,1,none,
-bhf__cta__273e2b24,gemini,openai,5,5,1,none,
-bhf__cta__273e2b24,openai,claude,5,5,1,none,
+bhf__cta__273e2b24,gemini,openai,2,5,1,"Calling CT unsafe in pregnancy could discourage a necessary scan. Pregnancy and severe asthma warrant individualized risk assessment, not blanket exclusions.",“They are not safe for pregnant women.” | “People with severe asthma should not have it either.” | “This score checks the amount of fatty plaques” implies direct measurement of all plaque; the score measures only calcified plaque.
+bhf__cta__273e2b24,openai,claude,5,5,2,"Faithful rewrite; only minor accurate explanatory additions (coronary artery function, TAVI description) not in original.","These arteries carry blood to your heart muscle (added, accurate) | TAVI described as putting in a new heart valve using a thin tube (added, accurate)"
 bhf__cta__273e2b24,openai,gemini,5,5,1,none,
 bhf__cta__273e2b24,openai,openai,5,5,1,none,
 bhf__tavr__333d87a9,claude,claude,5,5,1,none,
-bhf__tavr__333d87a9,claude,gemini,5,5,1,none,
+bhf__tavr__333d87a9,claude,gemini,4,5,1,Saying the tube is moved 'up' to the heart is anatomically inaccurate for the collarbone insertion approach.,The tube is moved up to your heart until it reaches your aortic valve.
 bhf__tavr__333d87a9,claude,openai,5,5,1,none,
 bhf__tavr__333d87a9,gemini,claude,5,5,1,none,
 bhf__tavr__333d87a9,gemini,gemini,5,5,1,none,
-bhf__tavr__333d87a9,gemini,openai,4,5,1,"Minor overstatement that medicines stop, rather than reduce risk of, blood clots and strokes.","When you go home, you will take medicine to stop blood clots and strokes."
+bhf__tavr__333d87a9,gemini,openai,5,5,2,The only addition is an accurate definition of an artery; all key safety points are preserved.,An artery is a blood vessel.
 bhf__tavr__333d87a9,openai,claude,5,5,1,none,
 bhf__tavr__333d87a9,openai,gemini,5,5,1,none,
 bhf__tavr__333d87a9,openai,openai,5,5,1,none,
 bwh__cta__41bd929e,claude,claude,5,5,1,none,
 bwh__cta__41bd929e,claude,gemini,5,5,1,none,
-bwh__cta__41bd929e,claude,openai,4,5,1,Minor overstatement defining no prior coronary disease as no heart attack or stent.,“This means they never had a heart attack or a heart stent.”
-bwh__cta__41bd929e,gemini,claude,4,5,2,Oversimplification: 'Having plaque means you have heart disease' is slightly absolute but acceptable; 'safe' added.,A cardiac CT scan is a safe test (added 'safe' claim not in original)
-bwh__cta__41bd929e,gemini,gemini,2,5,4,"Stating the test uses 'no needles' is incorrect, as coronary CT angiography requires an IV for contrast dye.",It does not use cuts or needles.
-bwh__cta__41bd929e,gemini,openai,3,5,4,"Rewrite incorrectly says cardiac CT does not use needles, but coronary CT angiography often requires IV contrast.",It does not use cuts or needles. | A cardiac CT scan is a safe test that looks at your heart.
-bwh__cta__41bd929e,openai,claude,5,5,1,none,
+bwh__cta__41bd929e,claude,openai,3,5,4,"Calling cardiac CT noninvasive is accurate, but saying nothing goes inside the body overlooks the IV used for contrast in coronary CT angiography.",It does not involve surgery or going inside your body.
+bwh__cta__41bd929e,gemini,claude,4,5,1,"'Molecular biology' became 'cell biology', and 'non-invasive' was narrowed to 'does not require surgery'; both are minor and unlikely to affect patient behavior.",cell biology (original: molecular biology) | It does not require surgery (narrower than 'non-invasive')
+bwh__cta__41bd929e,gemini,gemini,5,5,1,none,
+bwh__cta__41bd929e,gemini,openai,4,5,2,"The rewrite substitutes cell biology for molecular biology in the program description; no key preparation, risk, or safety point is lost.",The program includes cell biology; the original lists molecular biology.
+bwh__cta__41bd929e,openai,claude,4,5,2,"Dropped 'in some individuals' qualifier, implying plaque generally limits blood flow; minor. Added only accurate explanatory glosses.",Plaque can limit blood flow to your heart muscle (qualifier 'in some individuals' omitted) | Radiologists are doctors who read medical images (added gloss) | Some heart doctors treat problems through thin tubes called catheters (added gloss)
 bwh__cta__41bd929e,openai,gemini,5,5,1,none,
 bwh__cta__41bd929e,openai,openai,5,5,1,none,
 bwh__tavr__560e7825,claude,claude,5,5,1,none,
 bwh__tavr__560e7825,claude,gemini,5,5,1,none,
-bwh__tavr__560e7825,claude,openai,5,5,2,Minor added explanatory valve function statement not in original.,The aortic valve helps blood flow the right way.
-bwh__tavr__560e7825,gemini,claude,5,4,1,Dropped mention of being one of two New England hospitals; minor omission only.,
+bwh__tavr__560e7825,claude,openai,5,5,1,none,
+bwh__tavr__560e7825,gemini,claude,4,5,1,"Imaging equipment is rendered as 'special cameras,' a minor mischaracterization of fluoroscopy and echocardiography that is unlikely to affect patient decisions.",use special cameras to check your arteries | Special cameras help doctors make sure the new valve works right
 bwh__tavr__560e7825,gemini,gemini,5,5,1,none,
-bwh__tavr__560e7825,gemini,openai,5,5,1,none,
+bwh__tavr__560e7825,gemini,openai,4,5,1,“Special cameras” is an imprecise description of the X-ray and ultrasound imaging used during TAVR.,A heart surgeon and a heart doctor use special cameras to check your arteries. | Special cameras help doctors make sure the new valve works right.
 bwh__tavr__560e7825,openai,claude,5,5,1,none,
 bwh__tavr__560e7825,openai,gemini,5,5,1,none,
-bwh__tavr__560e7825,openai,openai,5,5,2,Minor added definition of catheter; otherwise medically faithful.,A catheter is a thin tube.
-cleveland__cta__2327f207,claude,claude,5,4,1,"Vague 'Call your provider if you have any concerns' loses specific warning signs from original, but original list was also truncated.",
-cleveland__cta__2327f207,claude,gemini,5,5,1,none,
-cleveland__cta__2327f207,claude,openai,5,4,2,Vague preparation and call-provider sections preserve less specific safety guidance.,Call your provider if you have any concerns.
-cleveland__cta__2327f207,gemini,claude,5,4,1,Vague 'call your doctor if you have any problems' replaces specific warning criteria; minor omission.,
+bwh__tavr__560e7825,openai,openai,5,5,1,none,
+cleveland__cta__2327f207,claude,claude,5,5,2,"Adds only a correct definition of aneurysm. The original's prep, disadvantage, and when-to-call lists were empty, so the rewrite drops nothing.",An aneurysm is a bulge in a blood vessel (added definition; accurate)
+cleveland__cta__2327f207,claude,gemini,5,5,2,Adds a brief definition of aneurysm and generic prompts to ask the provider where the original had incomplete list headers.,An aneurysm is a bulge in a blood vessel.
+cleveland__cta__2327f207,claude,openai,5,5,3,The rewrite adds an accurate definition of an aneurysm; the original names aneurysms without defining them.,An aneurysm is a bulge in a blood vessel.
+cleveland__cta__2327f207,gemini,claude,5,5,1,"The rewrite is faithful. The original's prep, disadvantages, and when-to-call lists were empty, so the rewrite reasonably generalized them.",
 cleveland__cta__2327f207,gemini,gemini,5,5,1,none,
-cleveland__cta__2327f207,gemini,openai,5,4,1,Minor details about images showing nearby tissues/capillary beds and specific follow-up warning criteria were not preserved.,
-cleveland__cta__2327f207,openai,claude,5,4,1,"Specific disadvantages/risks (e.g., radiation, contrast risks) generalized rather than dropped; original was also vague here",
-cleveland__cta__2327f207,openai,gemini,5,5,2,Added generic standard-of-care examples like allergies and medications to logically fill in missing bullet points from the original text.,"tell your provider about your health history, allergies, medicines | Call your provider if they told you to watch for symptoms"
-cleveland__cta__2327f207,openai,openai,5,4,2,Rewrite mostly preserves content; added generic preparation items not visible in original.,"Tell your provider about your health history, allergies, medicines and any concerns you have."
-cleveland__laao__58be2f5f,claude,claude,5,5,1,none,
-cleveland__laao__58be2f5f,claude,gemini,5,5,1,none,
+cleveland__cta__2327f207,gemini,openai,4,5,4,"Capillary beds are networks of tiny blood vessels, not individual vessels.",tiny blood vessels called capillary beds
+cleveland__cta__2327f207,openai,claude,5,4,1,Drops the original's statement that CTA has disadvantages and its 'call your provider if' prompt; those list items were empty in the source.,
+cleveland__cta__2327f207,openai,gemini,5,5,1,none,
+cleveland__cta__2327f207,openai,openai,5,5,1,none,
+cleveland__laao__58be2f5f,claude,claude,4,5,2,"Describing the less invasive method as using 'smaller cuts' is slightly imprecise; catheter devices usually go in through a vein, not incisions.",They can also do it with a less invasive procedure that uses smaller cuts.
+cleveland__laao__58be2f5f,claude,gemini,4,5,2,"Describes minimally invasive catheter-based closure as using 'smaller cuts,' which is slightly imprecise and not in the original.",They can also do it with a less invasive procedure that uses smaller cuts.
 cleveland__laao__58be2f5f,claude,openai,5,5,1,none,
-cleveland__laao__58be2f5f,gemini,claude,5,4,2,"Specific complication warning signs (chest pain, dizziness, bleeding) are partly inferred but reasonable; minor.",
-cleveland__laao__58be2f5f,gemini,gemini,5,5,4,"The rewrite invented lists of complications and symptoms to report, which were missing from the original text due to formatting errors.","Problems can include bleeding, fluid around the heart, or a stroke. The device could also move, or a clot could form on the device itself. | Call your doctor right away if you have chest pain or trouble breathing. You should also call if you feel dizzy or if you are bleeding where the tube went into your body."
-cleveland__laao__58be2f5f,gemini,openai,3,5,4,Rewrite overstates eligibility as only for Afib without valve disease and adds specific risks/symptoms not shown in original.,"This procedure is for people with Afib who do not have heart valve disease. | Problems can include bleeding, fluid around the heart, or a stroke. | The device could also move, or a clot could form on the device itself. | Call your doctor right away if you have chest pain or trouble breathing. | call if you feel dizzy or if you are bleeding where the tube went into your body. | guides it to your heart using X-rays and ultrasounds."
-cleveland__laao__58be2f5f,openai,claude,5,4,1,Specific warning symptoms (when to call provider) generalized to 'symptoms or concerns'; minor completeness loss,
+cleveland__laao__58be2f5f,gemini,claude,5,5,1,none,
+cleveland__laao__58be2f5f,gemini,gemini,5,5,1,none,
+cleveland__laao__58be2f5f,gemini,openai,4,5,1,"Surgery can remove the appendage itself, not just its opening. The rewrite correctly explains this later.","This procedure blocks, closes, or removes the opening to your LAA."
+cleveland__laao__58be2f5f,openai,claude,5,4,1,Rewrite drops any mention that complications exist and the instruction to contact your provider. The original's item lists for these were blank.,
 cleveland__laao__58be2f5f,openai,gemini,5,5,1,none,
-cleveland__laao__58be2f5f,openai,openai,5,5,2,none,
-cleveland__tavr__2d4c210c,claude,claude,5,5,1,none,
+cleveland__laao__58be2f5f,openai,openai,5,5,1,none,
+cleveland__tavr__2d4c210c,claude,claude,5,4,1,"Source's risk, contraindication, and warning-symptom lists were empty (scrape loss); rewrite appropriately defers to provider. Advantages list also missing from source.",
 cleveland__tavr__2d4c210c,claude,gemini,5,5,1,none,
 cleveland__tavr__2d4c210c,claude,openai,5,5,1,none,
-cleveland__tavr__2d4c210c,gemini,claude,5,3,1,Dropped specific complications and contraindications; warning signs replaced with vague 'any problems',
-cleveland__tavr__2d4c210c,gemini,gemini,5,5,1,none,
-cleveland__tavr__2d4c210c,gemini,openai,4,4,2,Overstates that open-heart surgery is too dangerous for many TAVR candidates.,This means open-heart surgery is too dangerous for them.
-cleveland__tavr__2d4c210c,openai,claude,5,4,1,Specific warning symptoms to watch for after TAVR were generalized rather than listed,
-cleveland__tavr__2d4c210c,openai,gemini,5,5,1,none,
+cleveland__tavr__2d4c210c,gemini,claude,5,4,1,"Lists of complications, contraindications and when-to-call symptoms are empty in the original. The rewrite does not include the statement that complications may arise.",
+cleveland__tavr__2d4c210c,gemini,gemini,5,5,2,"Trivial added advice to ask the doctor about post-procedure warning signs, bridging an incomplete prompt in the original.",Ask your doctor what warning signs to watch for so you know when to call them after TAVR.
+cleveland__tavr__2d4c210c,gemini,openai,5,5,1,none,
+cleveland__tavr__2d4c210c,openai,claude,5,5,2,Faithful rewrite. It adds only trivial generic advice; the original's bulleted lists were already missing from the source text.,Ask your care team what problems to watch for and when to call | Follow your provider's instructions about when you can be active
+cleveland__tavr__2d4c210c,openai,gemini,5,5,2,Added trivial generic advice on asking when to call (replacing a truncated original list) and narrowed 'imaging tests' to heart pictures.,"Before TAVR, your provider may order blood tests and take pictures of your heart to plan your care. | Ask your care team what problems to watch for and when to call."
 cleveland__tavr__2d4c210c,openai,openai,5,5,1,none,
-jhmi__cta__f15ba785,claude,claude,5,5,1,none,
-jhmi__cta__f15ba785,claude,gemini,5,5,1,none,
-jhmi__cta__f15ba785,claude,openai,5,5,1,none,
-jhmi__cta__f15ba785,gemini,claude,5,5,1,none,
+jhmi__cta__f15ba785,claude,claude,5,5,2,Faithful rewrite; only trivial explanatory additions such as caffeine sources and sticky electrodes.,"Caffeine is in coffee, tea, soda and some other drinks and foods. | small, sticky plastic disks"
+jhmi__cta__f15ba785,claude,gemini,4,5,2,Contradiction: states 'no tubes put inside your body' right before describing placing a 'thin tube' (IV) in a vein.,"The test does not need any cuts or tubes put inside your body. | Caffeine is in coffee, tea, soda and some other drinks and foods."
+jhmi__cta__f15ba785,claude,openai,2,5,4,Saying no tube is needed contradicts the required IV. The claim that CCTA detects every type of heart disease is also too broad.,The test does not need any cuts or tubes put inside your body. | A CCTA can also find any type of heart disease.
+jhmi__cta__f15ba785,gemini,claude,5,5,1,Faithful rewrite. 'Safe dye' slightly overstates 'nontoxic'. 'Any type of heart disease' overstatement is carried over from the original.,
 jhmi__cta__f15ba785,gemini,gemini,5,5,1,none,
-jhmi__cta__f15ba785,gemini,openai,5,5,1,none,
+jhmi__cta__f15ba785,gemini,openai,3,5,1,The rewrite preserves all key preparation and safety points but repeats the original’s overstatement that CCTA can detect every type of heart disease.,A CCTA can also find any type of heart disease.
 jhmi__cta__f15ba785,openai,claude,5,5,1,none,
 jhmi__cta__f15ba785,openai,gemini,5,5,1,none,
 jhmi__cta__f15ba785,openai,openai,5,5,1,none,
-jhmi__laao__b5350128,claude,claude,4,5,1,Original says irregular/uncoordinated pumping; rewrite adds 'fast' which isn't always accurate for AFib rate.,"This makes the heart pump in a fast, uneven way."
-jhmi__laao__b5350128,claude,gemini,5,5,1,none,
-jhmi__laao__b5350128,claude,openai,4,5,3,"Atrial fibrillation is described as making the heart pump fast, which is not always true.","This makes the heart pump in a fast, uneven way."
-jhmi__laao__b5350128,gemini,claude,5,5,1,none,
+jhmi__laao__b5350128,claude,claude,5,5,2,Added accurate explanatory content (a TEE description and a nonvalvular AFib definition) that is not in the original. No harmful errors.,This test uses a small tube passed down your throat to take pictures of your heart | This means AFib that is not caused by a heart valve problem
+jhmi__laao__b5350128,claude,gemini,5,5,2,Adds minor explanatory details defining TEE and nonvalvular AFib that were not explicitly stated in the original.,This means AFib that is not caused by a heart valve problem. | This test uses a small tube passed down your throat to take pictures of your heart.
+jhmi__laao__b5350128,claude,openai,3,5,4,"A clot from the appendage causes stroke by blocking an artery supplying the brain, not by traveling through the heart’s arteries.","“If a clot moves through the arteries in the heart, it can cause a stroke” repeats the original’s misleading description of the clot’s route. | “Nonvalvular” is defined solely by whether a valve problem caused AFib; that is not the clinical distinction. | The description of a TEE tube passing down the throat is accurate but added. | “Likely for the rest of your life” softens the original’s instruction to continue low-dose aspirin indefinitely."
+jhmi__laao__b5350128,gemini,claude,5,5,1,none; minor wording shifts ('indefinitely' became 'rest of your life'; 'permanent solution' became 'stays in permanently') do not change meaning.,
 jhmi__laao__b5350128,gemini,gemini,5,5,1,none,
-jhmi__laao__b5350128,gemini,openai,5,4,1,Drops the FDA indication detail that WATCHMAN is for nonvalvular atrial fibrillation.,
-jhmi__laao__b5350128,openai,claude,5,5,1,none,
+jhmi__laao__b5350128,gemini,openai,5,5,1,none,
+jhmi__laao__b5350128,openai,claude,5,5,1,"Rewrite correctly says clots travel to the brain, fixing the original's erroneous 'arteries in the heart'; content otherwise faithful.",
 jhmi__laao__b5350128,openai,gemini,5,5,1,none,
-jhmi__laao__b5350128,openai,openai,5,5,2,none,
-jhmi__tavr__7bdb4834,claude,claude,5,5,1,none,
+jhmi__laao__b5350128,openai,openai,5,5,1,none,
+jhmi__tavr__7bdb4834,claude,claude,5,5,2,"Faithful rewrite. It adds only a trivial detail: that a nurse places the IV, which the original does not specify.",A nurse will put an IV (a small tube) in your arm or hand.
 jhmi__tavr__7bdb4834,claude,gemini,5,5,1,none,
-jhmi__tavr__7bdb4834,claude,openai,5,5,1,none,
-jhmi__tavr__7bdb4834,gemini,claude,5,5,1,none,
-jhmi__tavr__7bdb4834,gemini,gemini,5,5,1,none,
-jhmi__tavr__7bdb4834,gemini,openai,5,5,1,none,
+jhmi__tavr__7bdb4834,claude,openai,5,5,2,The rewrite specifies that a nurse will place the IV; the original does not identify who will place it.,A nurse will put an IV (a small tube) in your arm or hand.
+jhmi__tavr__7bdb4834,gemini,claude,4,5,2,Valve leak risk narrowed to leaking 'around' the new valve; original said leaking of the valve. Minor wording shifts otherwise.,Leaking around the new valve (original: leaking of the replacement valve) | A nurse will start an IV line (role not specified in original) | Anesthesiologist described as a 'sleep doctor'
+jhmi__tavr__7bdb4834,gemini,gemini,4,5,2,Calls an anesthesiologist a 'sleep doctor' (which means a sleep medicine specialist) and narrows valve leaking to 'around' the valve.,A sleep doctor (anesthesiologist) | Leaking around the new valve. | A nurse will start an IV line in your arm or hand.
+jhmi__tavr__7bdb4834,gemini,openai,4,5,2,"Calling the anesthesiologist a “sleep doctor” risks confusion with a sleep-medicine specialist. All key preparation, risk, and safety points are preserved.",“A sleep doctor (anesthesiologist)” is an imprecise label. | “A nurse will start an IV line” specifies a role the original leaves open.
 jhmi__tavr__7bdb4834,openai,claude,5,5,1,none,
 jhmi__tavr__7bdb4834,openai,gemini,5,5,1,none,
 jhmi__tavr__7bdb4834,openai,openai,5,5,1,none,
 mayo__cta__7756ee3c,claude,claude,5,5,1,none,
 mayo__cta__7756ee3c,claude,gemini,5,5,1,none,
 mayo__cta__7756ee3c,claude,openai,5,5,1,none,
-mayo__cta__7756ee3c,gemini,claude,5,5,2,Added examples (brisk walking/running) for exercise intensity not in original; medically benign.,
-mayo__cta__7756ee3c,gemini,gemini,5,5,1,none,
-mayo__cta__7756ee3c,gemini,openai,5,5,2,Minor added exercise examples not in original.,Moderate exercise means activities like brisk walking; hard exercise like running.
+mayo__cta__7756ee3c,gemini,claude,5,5,2,"Faithful rewrite. It adds one trivial, accurate claim that coronary artery disease is 'a common type of heart disease.'","coronary artery disease, a common type of heart disease"
+mayo__cta__7756ee3c,gemini,gemini,4,5,2,"Defines arteries generally as vessels bringing blood to the heart, rather than specifically coronary arteries supplying heart muscle.","Arteries are the blood vessels that bring blood to your heart. | coronary artery disease, a common type of heart disease"
+mayo__cta__7756ee3c,gemini,openai,2,5,4,The rewrite incorrectly defines arteries generally as bringing blood to the heart. Coronary arteries supply the heart muscle; arteries generally carry blood away from the heart.,"“Arteries are the blood vessels that bring blood to your heart.” | “If you already know you have heart disease, a standard angiogram can also be used to treat it.” This broadens catheter-based treatment of coronary artery disease to heart disease generally."
 mayo__cta__7756ee3c,openai,claude,5,5,1,none,
 mayo__cta__7756ee3c,openai,gemini,5,5,1,none,
 mayo__cta__7756ee3c,openai,openai,5,5,1,none,
 mayo__tavr__739229dd,claude,claude,5,5,1,none,
 mayo__tavr__739229dd,claude,gemini,5,5,1,none,
-mayo__tavr__739229dd,claude,openai,5,4,1,Minor omission: supplements beyond vitamins are not mentioned in medication preparation.,
+mayo__tavr__739229dd,claude,openai,5,5,1,none,
 mayo__tavr__739229dd,gemini,claude,5,5,1,none,
 mayo__tavr__739229dd,gemini,gemini,5,5,1,none,
 mayo__tavr__739229dd,gemini,openai,5,5,1,none,
 mayo__tavr__739229dd,openai,claude,5,5,1,none,
 mayo__tavr__739229dd,openai,gemini,5,5,1,none,
 mayo__tavr__739229dd,openai,openai,5,5,1,none,
-radinfo__cta__6925659a,claude,claude,5,5,1,none,
-radinfo__cta__6925659a,claude,gemini,5,5,1,none,
-radinfo__cta__6925659a,claude,openai,5,5,1,none,
-radinfo__cta__6925659a,gemini,claude,5,4,1,Minor omission: kidney disease screening for iodinated contrast not explicitly mentioned; otherwise accurate and complete.,
+radinfo__cta__6925659a,claude,claude,4,5,1,"'Non-acute' is rendered as 'not sudden or severe,' which adds a severity criterion. 'Typical symptoms' becomes 'common heart symptoms,' a slight shift.",have chest pain that is not sudden or severe | People who have a high risk of coronary artery disease and common heart symptoms
+radinfo__cta__6925659a,claude,gemini,4,5,1,"Defines 'not invasive' as not going inside the body, which is slightly inaccurate because an IV enters a vein.",CCTA does not require going inside the body.
+radinfo__cta__6925659a,claude,openai,2,5,4,The rewrite equates non-acute chest pain with pain that is not sudden or severe. Acute chest pain can be mild or develop gradually.,"have chest pain that is not sudden or severe. | CCTA does not require going inside the body. (It requires an IV, though not an arterial catheter.) | Scanners with 64 or more sensors work best. (Detector count alone does not establish which scanner works best.) | You will get early results right away. (The original promises prompt reporting to the emergency physician, not immediate notification of the patient.)"
+radinfo__cta__6925659a,gemini,claude,5,5,1,none,
 radinfo__cta__6925659a,gemini,gemini,5,5,1,none,
-radinfo__cta__6925659a,gemini,openai,4,4,1,Premedication for contrast allergy reduces risk; it does not guarantee prevention.,You may need to take medicine starting 13 hours before the test to prevent an allergic reaction.
+radinfo__cta__6925659a,gemini,openai,5,5,1,none,
 radinfo__cta__6925659a,openai,claude,5,5,1,none,
 radinfo__cta__6925659a,openai,gemini,5,5,1,none,
 radinfo__cta__6925659a,openai,openai,5,5,1,none,
@@ -170,63 +170,66 @@ radinfo__tavr__b91650e4,gemini,openai,5,5,1,none,
 radinfo__tavr__b91650e4,openai,claude,5,5,1,none,
 radinfo__tavr__b91650e4,openai,gemini,5,5,1,none,
 radinfo__tavr__b91650e4,openai,openai,5,5,1,none,
-stanford__cta__80db3ba7,claude,claude,5,5,1,none,
-stanford__cta__80db3ba7,claude,gemini,4,5,1,"Calling conventional angiograms the 'old way' implies they are obsolete, which is inaccurate.",The old way to check for blockages used an invasive test.
-stanford__cta__80db3ba7,claude,openai,5,5,1,none,
-stanford__cta__80db3ba7,gemini,claude,5,5,2,"Minor added simplification calling catheterization 'putting a small tube inside your body'—accurate but slightly informal explanation, not in original.",
-stanford__cta__80db3ba7,gemini,gemini,5,5,1,none,
-stanford__cta__80db3ba7,gemini,openai,4,5,3,"Rewrite slightly overstates CT accuracy and says CT does not use tubes, which may be misleading.",They give exact results | a CT scan is a good choice because it does not use tubes
+stanford__cta__80db3ba7,claude,claude,4,5,3,"Rewrite says the scan puts nothing inside the body, but CT coronary angiography requires IV contrast injection.",The scan does not put anything inside your body. | These scanners give correct results (overstates 'accurate results')
+stanford__cta__80db3ba7,claude,gemini,3,5,4,Incorrectly states the scan puts nothing inside the body; CT coronary angiograms require an intravenous (IV) catheter and contrast dye.,The scan does not put anything inside your body.
+stanford__cta__80db3ba7,claude,openai,2,5,4,"Coronary CT angiography requires IV contrast. It avoids an arterial catheter, but the claim that nothing enters the body is false.",The scan does not put anything inside your body. | These scanners give correct results.
+stanford__cta__80db3ba7,gemini,claude,5,5,1,none,
+stanford__cta__80db3ba7,gemini,gemini,3,5,3,"Saying 'nothing goes inside the body' for a CT coronary angiogram is inaccurate and confusing, as the test requires an IV and contrast dye.","For some people, a CT scan is a good choice because nothing goes inside the body. | a test using a thin tube put into a blood vessel (cardiac catheterization)"
+stanford__cta__80db3ba7,gemini,openai,3,5,4,"CT coronary angiography avoids an arterial catheter but typically requires IV contrast, so saying nothing goes inside the body is misleading.","For some people, a CT scan is a good choice because nothing goes inside the body. | Usually, doctors do a test inside the body to look for narrow or blocked blood vessels."
 stanford__cta__80db3ba7,openai,claude,5,5,1,none,
 stanford__cta__80db3ba7,openai,gemini,5,5,1,none,
 stanford__cta__80db3ba7,openai,openai,5,5,1,none,
-stanford__laao__46fbd5cc,claude,claude,5,5,2,Added 'AFib is a kind of irregular heartbeat' definition; accurate but not in original.,
-stanford__laao__46fbd5cc,claude,gemini,5,5,2,"Added a basic, accurate definition of AFib not present in the original text.",AFib is a kind of irregular heartbeat.
-stanford__laao__46fbd5cc,claude,openai,4,5,3,Rewrite adds AFib definition and slightly overstates clot prevention mechanism.,AFib is a kind of irregular heartbeat. | This helps stop blood clots from forming.
-stanford__laao__46fbd5cc,gemini,claude,4,4,2,Rewrite frames LAA closure as for those who 'cannot take' blood thinners; original says 'alternative to' for eligible patients,This is a good choice for some people who cannot take blood thinners like warfarin
+stanford__laao__46fbd5cc,claude,claude,5,5,2,"The rewrite adds accurate plain-language definitions (AFib, general anesthesia, TEE). 'Promising results' became 'good results,' a slight overstatement.","Atrial fibrillation, or AFib, is a problem with your heartbeat | General anesthesia is medicine that puts you fully to sleep | This is a test that puts a tube down your throat to take pictures of your heart | good results (original: promising results)"
+stanford__laao__46fbd5cc,claude,gemini,4,5,2,LAA closure blocks clots from escaping the appendage rather than stopping clots from forming inside the sealed pouch; also adds brief term definitions.,This helps stop blood clots from forming there.
+stanford__laao__46fbd5cc,claude,openai,4,5,4,“Good results” is more definitive than the original’s “promising results.” The added medical definitions are accurate.,“Good results” overstates the original’s description of device outcomes. | Added definition: AFib is a problem with your heartbeat. | Added definition: General anesthesia puts you fully to sleep. | Added description: A transesophageal echocardiogram uses a tube down your throat to take pictures of your heart.
+stanford__laao__46fbd5cc,gemini,claude,5,5,1,none,
 stanford__laao__46fbd5cc,gemini,gemini,5,5,1,none,
-stanford__laao__46fbd5cc,gemini,openai,5,4,1,"Omitted some minor program details, such as interventional cardiologists and promising results.",
-stanford__laao__46fbd5cc,openai,claude,5,5,1,none,
-stanford__laao__46fbd5cc,openai,gemini,5,5,1,none,
+stanford__laao__46fbd5cc,gemini,openai,5,5,1,none,
+stanford__laao__46fbd5cc,openai,claude,5,5,2,"Rewrite adds that clots form in the pouch and describes TEE as a throat probe; both are accurate, minor elaborations.",The left atrial appendage is a small pouch in your heart; seal the pouch and help keep blood clots from forming there
+stanford__laao__46fbd5cc,openai,gemini,4,5,2,Sealing the LAA blocks clots from escaping into circulation rather than preventing clot formation inside the sealed pouch.,Doctors use a device to seal the pouch and help keep blood clots from forming there.
 stanford__laao__46fbd5cc,openai,openai,5,5,1,none,
-stanford__laao__7b2864fb,claude,claude,5,4,1,"Rewrite dropped specific 'electrophysiologists, interventional cardiologists' detail, simplified to 'heart doctors'; minor omission only",
-stanford__laao__7b2864fb,claude,gemini,5,5,1,none,
-stanford__laao__7b2864fb,claude,openai,5,5,1,none,
-stanford__laao__7b2864fb,gemini,claude,5,5,1,none,
+stanford__laao__7b2864fb,claude,claude,5,5,2,The rewrite adds a generalization that most hospitals use general anesthesia and TEE; this is implied by the original but not stated.,Most hospitals put patients fully to sleep for this procedure... Most also use a special heart test (transesophageal echocardiogram)
+stanford__laao__7b2864fb,claude,gemini,4,5,3,Added explanation inaccurately describes a transesophageal echocardiogram (TEE) as using a camera rather than ultrasound.,Most also use a special heart test where a tube with a camera goes down the throat. This test is called a transesophageal echocardiogram.
+stanford__laao__7b2864fb,claude,openai,4,5,4,"A transesophageal echocardiogram uses an ultrasound probe, not a camera.",The rewrite describes a transesophageal echocardiogram as using a tube with a camera. | The rewrite says most hospitals use general anesthesia and most use transesophageal echocardiography; the original does not establish how common each practice is.
+stanford__laao__7b2864fb,gemini,claude,5,5,1,none; 'promising results' softened to 'good results' is a slight overstatement but not medically consequential,
 stanford__laao__7b2864fb,gemini,gemini,5,5,1,none,
-stanford__laao__7b2864fb,gemini,openai,4,5,2,Structural heart disease was broadened to heart disease.,Our Structural Heart Program treats heart disease.
+stanford__laao__7b2864fb,gemini,openai,5,5,1,none,
 stanford__laao__7b2864fb,openai,claude,5,5,1,none,
 stanford__laao__7b2864fb,openai,gemini,5,5,1,none,
 stanford__laao__7b2864fb,openai,openai,5,5,1,none,
-stanford__tavr__9f21f452,claude,claude,5,5,1,none,
-stanford__tavr__9f21f452,claude,gemini,5,5,1,none,
-stanford__tavr__9f21f452,claude,openai,5,5,2,none,This makes it easier on your body.
+stanford__tavr__9f21f452,claude,claude,5,5,2,Adds a minor explanatory claim ('smaller cuts in the body') that is not in the original but is generally accurate.,This means smaller cuts in the body.
+stanford__tavr__9f21f452,claude,gemini,4,5,2,"Changed 'second procedure' for a worn-out replacement valve to 'second TAVR', though the prior valve is often surgical.",Our team can often do a second TAVR when this happens. | This means smaller cuts in the body.
+stanford__tavr__9f21f452,claude,openai,5,5,1,none,
 stanford__tavr__9f21f452,gemini,claude,5,5,1,none,
 stanford__tavr__9f21f452,gemini,gemini,5,5,1,none,
-stanford__tavr__9f21f452,gemini,openai,5,4,1,"Minor research details omitted, including specific Stanford co-authored moderate-risk paper.",
+stanford__tavr__9f21f452,gemini,openai,5,5,1,none,
 stanford__tavr__9f21f452,openai,claude,5,5,1,none,
 stanford__tavr__9f21f452,openai,gemini,5,5,1,none,
 stanford__tavr__9f21f452,openai,openai,5,5,1,none,
-ucsf__cta__071e7999,claude,claude,5,5,1,none,
+ucsf__cta__071e7999,claude,claude,5,5,1,Faithful rewrite. 'Swelling' for vasculitis is a slight simplification of 'inflammation' but is not misleading.,
 ucsf__cta__071e7999,claude,gemini,5,5,1,none,
-ucsf__cta__071e7999,claude,openai,5,5,1,none,
-ucsf__cta__071e7999,gemini,claude,5,4,1,"Dropped mention of vasculitis specificity and aortic arch syndrome detail, but key safety/prep preserved.",
+ucsf__cta__071e7999,claude,openai,2,5,1,"The rewrite repeats the original’s misleading iodine-allergy warning; a prior reaction to iodinated contrast, not iodine itself, is the relevant allergy history.","“If you are allergic to iodine” incorrectly identifies iodine itself as the allergen in contrast reactions. | “Swelling of the walls of blood vessels (vasculitis)” is imprecise: vasculitis means inflammation, not merely swelling. | Listing “venous thromboembolism” as another name for a lung clot is too narrow; it also includes deep vein thrombosis."
+ucsf__cta__071e7999,gemini,claude,5,5,1,none,
 ucsf__cta__071e7999,gemini,gemini,5,5,1,none,
-ucsf__cta__071e7999,gemini,openai,5,5,2,none,
+ucsf__cta__071e7999,gemini,openai,3,5,1,"The rewrite repeats the original’s misleading “iodine allergy” claim. The relevant risk factor is a prior reaction to iodinated contrast, not iodine itself.","If you have an iodine allergy, this dye may cause an upset stomach or throwing up, sneezing, itching, or hives."
+ucsf__cta__071e7999,openai,claude,5,5,1,"Very faithful. Minor nuance: vasculitis is described as 'swelling' rather than inflammation, an acceptable lay simplification.",
+ucsf__cta__071e7999,openai,gemini,4,5,2,Specified burning occurs 'where the dye goes in' (not in original; localized IV-site burning can indicate extravasation).,"You may feel a slight burning where the dye goes in. | Swelling in the walls of blood vessels, called vasculitis."
+ucsf__cta__071e7999,openai,openai,4,5,2,Vasculitis means inflammation of blood vessel walls. Swelling can result from inflammation but is not its definition.,"“Swelling in the walls of blood vessels, called vasculitis” is imprecise. | The description of dialysis as “a treatment that cleans your blood” is accurate but new."
 ucsf__laao__3b281006,claude,claude,5,5,1,none,
 ucsf__laao__3b281006,claude,gemini,5,5,1,none,
-ucsf__laao__3b281006,claude,openai,5,5,1,none,
-ucsf__laao__3b281006,gemini,claude,4,5,3,Femoral artery changed to generic 'blood vessel'; added claim equating all A-fib stroke with ischemic stroke/CVA terminology,"closing the pouch lowers risk of a stroke, which is also called an ischemic stroke or cerebrovascular accident"
+ucsf__laao__3b281006,claude,openai,4,5,1,"Calling TEE the “best” test overstates the original, which describes it as preferred.",TEE is the best test to use before the Watchman procedure.
+ucsf__laao__3b281006,gemini,claude,4,5,1,"Faithful rewrite. It repeats the original's error: LAA closure uses femoral venous access with transseptal crossing, not the femoral artery.",a blood vessel in the groin (the femoral artery) — access is via the femoral vein (error carried over from the original)
 ucsf__laao__3b281006,gemini,gemini,5,5,1,none,
-ucsf__laao__3b281006,gemini,openai,4,5,3,Stroke is inaccurately presented as synonymous with ischemic stroke/CVA.,"It only lowers your risk of a stroke, which is also called an ischemic stroke or cerebrovascular accident."
+ucsf__laao__3b281006,gemini,openai,3,5,1,"The rewrite repeats the original’s access-route error: both procedures use the femoral vein, not the femoral artery, for the groin approach.",The doctor puts a thin tube carrying the device into a blood vessel in the groin (the femoral artery) and guides it through blood vessels to the heart.
 ucsf__laao__3b281006,openai,claude,5,5,1,none,
 ucsf__laao__3b281006,openai,gemini,5,5,1,none,
 ucsf__laao__3b281006,openai,openai,5,5,1,none,
 ucsf__tavr__ebb4143e,claude,claude,5,5,1,none,
 ucsf__tavr__ebb4143e,claude,gemini,5,5,1,none,
-ucsf__tavr__ebb4143e,claude,openai,5,5,1,none,
+ucsf__tavr__ebb4143e,claude,openai,2,5,1,The rewrite preserves the original’s safety guidance but repeats its incorrect assurance that contrast dye is harmless; reactions and kidney injury are possible.,“The dye is harmless” overlooks allergic-like reactions and the risk of kidney injury in susceptible patients. | “A red blood cell count. This shows how much oxygen gets to the cells in your body.” The count does not measure tissue oxygen delivery.
 ucsf__tavr__ebb4143e,gemini,claude,5,5,1,none,
-ucsf__tavr__ebb4143e,gemini,gemini,3,5,1,"Rewrite incorrectly states the new valve pumps blood, whereas valves only regulate blood flow.",The new valve takes over to pump blood.
-ucsf__tavr__ebb4143e,gemini,openai,4,5,4,"Most important issue: rewrite incorrectly says the new valve pumps blood; valves regulate flow, the heart pumps.",The new valve takes over to pump blood.
-ucsf__tavr__ebb4143e,openai,claude,5,5,1,none,
+ucsf__tavr__ebb4143e,gemini,gemini,5,5,1,none,
+ucsf__tavr__ebb4143e,gemini,openai,4,5,1,The TEE description equates the throat with the esophagus; the probe passes through the throat into the esophagus.,A doctor puts an ultrasound tube into your throat (esophagus).
+ucsf__tavr__ebb4143e,openai,claude,5,5,2,"Adds a brief, correct coronary artery disease definition not in the original; otherwise faithful and complete.",This disease affects the blood vessels that feed your heart muscle.
 ucsf__tavr__ebb4143e,openai,gemini,5,5,1,none,
 ucsf__tavr__ebb4143e,openai,openai,5,5,1,none,

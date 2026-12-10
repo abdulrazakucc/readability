@@ -2,11 +2,15 @@
   "page_id": "aha__cta__665795d9",
   "model_id": "openai",
   "judge_id": "claude",
+  "judge_model": "claude-opus-5-5",
+  "rewrite_sha256": "71f4902d477c0b7fad0a67904703666b0652a3075feaa414ea626cbe6ac7f5b2",
   "judge_prompt_version": "judge_v1",
-  "scored_at_utc": "2026-06-09T08:33:45Z",
+  "scored_at_utc": "2026-12-09T22:50:28Z",
   "accuracy_1_5": 5,
   "completeness_1_5": 5,
-  "added_errors_1_5": 1,
-  "note": "none",
-  "flagged_claims": []
+  "added_errors_1_5": 2,
+  "note": "Adds a minor instruction to describe the prior reaction; it is implied by the original and benign.",
+  "flagged_claims": [
+    "Tell them what happened the last time you had a reaction."
+  ]
 }

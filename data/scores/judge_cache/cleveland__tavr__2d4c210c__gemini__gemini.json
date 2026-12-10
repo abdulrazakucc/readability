@@ -2,11 +2,15 @@
   "page_id": "cleveland__tavr__2d4c210c",
   "model_id": "gemini",
   "judge_id": "gemini",
+  "judge_model": "gemini-4-carbon",
+  "rewrite_sha256": "2c2b976deb63fbec46b16c2774a1660bcdb7e1ba5d4f53586658f399a65eb649",
   "judge_prompt_version": "judge_v1",
-  "scored_at_utc": "2026-06-09T08:44:55Z",
+  "scored_at_utc": "2026-12-09T23:47:26Z",
   "accuracy_1_5": 5,
   "completeness_1_5": 5,
-  "added_errors_1_5": 1,
-  "note": "none",
-  "flagged_claims": []
+  "added_errors_1_5": 2,
+  "note": "Trivial added advice to ask the doctor about post-procedure warning signs, bridging an incomplete prompt in the original.",
+  "flagged_claims": [
+    "Ask your doctor what warning signs to watch for so you know when to call them after TAVR."
+  ]
 }

@@ -104,10 +104,12 @@ def aggregate() -> int:
     import pandas as pd
 
     df = pd.DataFrame(records)
+    # Full precision: consensus scores feed rank-based tests. Rounding a mean of 3
+    # integer ratings (e.g. 4.667) makes equal differences look unequal (0.333 vs
+    # 0.334) and changes Wilcoxon ranks.
     cons = (
         df.groupby(["page_id", "model_id"])[list(_DIMS)]
         .mean()
-        .round(3)
         .reset_index()
     )
     cons["n_judges"] = df.groupby(["page_id", "model_id"]).size().values

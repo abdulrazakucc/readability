@@ -2,11 +2,13 @@
   "page_id": "aha__laao__f078cd99",
   "model_id": "claude",
   "judge_id": "claude",
+  "judge_model": "claude-opus-5-5",
+  "rewrite_sha256": "abb1dfc0ac024bfde3e044ac0403bfd5c87b50c17c97c09a099329ac84e95f35",
   "judge_prompt_version": "judge_v1",
-  "scored_at_utc": "2026-06-09T08:33:49Z",
+  "scored_at_utc": "2026-12-09T22:50:29Z",
   "accuracy_1_5": 5,
-  "completeness_1_5": 4,
+  "completeness_1_5": 5,
   "added_errors_1_5": 1,
-  "note": "Minor: ICD's defibrillator function omitted from rewrite ('work like a pacemaker' drops defibrillator role).",
+  "note": "none",
   "flagged_claims": []
 }

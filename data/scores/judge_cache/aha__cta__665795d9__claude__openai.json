@@ -2,11 +2,16 @@
   "page_id": "aha__cta__665795d9",
   "model_id": "claude",
   "judge_id": "openai",
+  "judge_model": "gpt-6.2-astra",
+  "rewrite_sha256": "edd210ef8162676113bee3e9006788ba93f78568b41f6f78bb861a46a871b6a6",
   "judge_prompt_version": "judge_v1",
-  "scored_at_utc": "2026-06-09T08:34:15Z",
-  "accuracy_1_5": 5,
+  "scored_at_utc": "2026-12-09T22:50:29Z",
+  "accuracy_1_5": 2,
   "completeness_1_5": 5,
-  "added_errors_1_5": 1,
-  "note": "none",
-  "flagged_claims": []
+  "added_errors_1_5": 4,
+  "note": "Coronary angiography can be performed during cardiac catheterization, but the two terms are not interchangeable.",
+  "flagged_claims": [
+    "\u201cA coronary angiogram is also called cardiac catheterization\u201d incorrectly treats the procedures as synonymous.",
+    "\u201cIt also uses less radiation\u201d implies MDCT always reduces radiation exposure; the original says it can."
+  ]
 }

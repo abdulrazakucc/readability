@@ -2,11 +2,16 @@
   "page_id": "radinfo__cta__6925659a",
   "model_id": "claude",
   "judge_id": "claude",
+  "judge_model": "claude-opus-5-5",
+  "rewrite_sha256": "50bcfbc2f7706678dc0c4243bd5d00743c5e67af830c801e491754e1851718d3",
   "judge_prompt_version": "judge_v1",
-  "scored_at_utc": "2026-06-09T08:35:19Z",
-  "accuracy_1_5": 5,
+  "scored_at_utc": "2026-12-09T22:52:52Z",
+  "accuracy_1_5": 4,
   "completeness_1_5": 5,
   "added_errors_1_5": 1,
-  "note": "none",
-  "flagged_claims": []
+  "note": "'Non-acute' is rendered as 'not sudden or severe,' which adds a severity criterion. 'Typical symptoms' becomes 'common heart symptoms,' a slight shift.",
+  "flagged_claims": [
+    "have chest pain that is not sudden or severe",
+    "People who have a high risk of coronary artery disease and common heart symptoms"
+  ]
 }

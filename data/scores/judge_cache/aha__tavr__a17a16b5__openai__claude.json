@@ -2,11 +2,13 @@
   "page_id": "aha__tavr__a17a16b5",
   "model_id": "openai",
   "judge_id": "claude",
+  "judge_model": "claude-opus-5-5",
+  "rewrite_sha256": "338c2eadca1fd894b8b9a24e59c598071ad4dfc86f3eef5ae74920f401b086fe",
   "judge_prompt_version": "judge_v1",
-  "scored_at_utc": "2026-06-09T08:33:58Z",
+  "scored_at_utc": "2026-12-09T22:50:45Z",
   "accuracy_1_5": 5,
   "completeness_1_5": 5,
   "added_errors_1_5": 1,
-  "note": "none",
+  "note": "Rewrite limits 'transapical' to the LV-apex route; the original applies it to both chest routes. This is medically more precise, not an error.",
   "flagged_claims": []
 }

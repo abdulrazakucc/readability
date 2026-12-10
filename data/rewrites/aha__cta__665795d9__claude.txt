@@ -1,47 +1,51 @@
-Heart CT Scan (CCTA)
+Cardiac CT Angiography (CCTA)
 
 Quick Facts
 - A CCTA scan uses X-rays to take pictures of your heart and blood vessels.
-- The test helps look for narrow arteries and blood vessels.
-- You may get this test when other heart tests do not give enough details.
+- The test helps look for arteries and blood vessels that have gotten narrow.
+- Your doctor might use this test when other heart tests don't give enough details to find out what is wrong.
 
-What is a heart CT scan?
-A heart CT scan (CCTA) uses X-rays to take pictures of your heart and blood vessels. A computer puts the pictures together. This makes a 3D picture of your heart.
+What is a cardiac CT scan?
+A cardiac CT angiography (CCTA) scan uses X-rays to take pictures of your heart and blood vessels. A computer puts the pictures together. This makes a 3D picture of your heart.
 
-A CCTA scan helps doctors see narrow arteries and blood vessels. These vessels carry blood to your heart and other parts of your body.
+A CCTA scan is used to see arteries and blood vessels that have gotten narrow. These are the vessels that carry blood to the heart or to other parts of the body.
 
-One kind of scan is called an MDCT. It is faster than a normal CCTA. It can make better pictures with less radiation.
+There is a type of scan called a multidetector CT (MDCT). It is faster than a regular CCTA. It can make better pictures. It also uses less radiation.
 
 Why do people need a CCTA scan?
-You may need a CCTA scan when other tests do not tell enough about your heart.
+You may need a CCTA scan when other tests don't give enough information about your heart.
 
-The test can help your care team learn more about:
-- How your heart is built
+The test can help your health care team learn more about:
+- The shape and parts of your heart
 - How well your heart pumps blood
-- Scars on your heart muscle from a heart attack
-- Fluid in the sac that covers your heart
-- How much plaque has built up and how narrow your heart arteries are
-- Any problems in the large blood vessels that leave your heart
+- Scars in your heart muscle from a heart attack
+- Fluid in the sac that covers the outside of your heart (the pericardial sac)
+- How much plaque has built up in your heart arteries (coronary arteries) and how narrow they are
+- Anything unusual in the large blood vessels that leave your heart
 - Your chance of having a heart attack
 
 Can a CCTA scan show if I have heart disease?
-During the scan, a dye may be put into your body. This dye can show blockages in your heart arteries. It helps doctors find out if chest pain (angina) comes from blocked arteries that slow blood flow to the heart. If the arteries look normal, your care team can check for other causes of the chest pain.
+During the scan, a special dye called contrast dye may be put into your body with a needle. This dye can show blockages in your heart arteries. This helps your team see if your chest pain (angina) is caused by blocked arteries. Blocked arteries keep enough blood from getting to your heart. If your arteries look normal, your health care team can look for other causes of your chest pain.
 
-With dye, the CCTA scan can also check:
-- If bypass grafts are still open after bypass surgery
-- For heart problems you were born with
-- How well your heart's lower chambers (ventricles) work
+With contrast dye, the CCTA scan can also check:
+- If bypass grafts are still open after bypass surgery. (Bypass grafts are new paths made for blood to flow around blocked heart arteries.)
+- For heart problems you were born with (congenital heart defects)
+- How well the lower chambers of your heart (ventricles) are working
 
 Can I have a CCTA scan instead of a coronary angiogram?
-A CCTA scan does not take the place of a coronary angiogram or cardiac catheterization. A coronary angiogram is the best way to show blockages in the heart arteries. It also tells how well your heart works. Sometimes a CCTA may be done instead. This depends on your health and on what the hospital or clinic can do.
+A CCTA scan does not take the place of a coronary angiogram. A coronary angiogram is also called cardiac catheterization. It is thought to be the best way to show blockages in the heart arteries. It also tells your team how well your heart is working.
 
-What are the risks of a CCTA scan?
-A CCTA scan exposes you to radiation. Talk with your care team about the safety and risks of any test you will have.
+Sometimes, a CCTA may be done instead of a coronary angiogram. This choice depends on your health needs. It also depends on what the hospital or clinic is able to do.
 
-Tell your care team if you are pregnant. If the test is not urgent, ask if you can wait until after your pregnancy. Also tell them if you have kidney problems. If you do, they may not use the dye. They should check how well your kidneys work before the test.
+What are the risks with having a CCTA scan?
+A CCTA scan uses radiation. Talk with your health care team about how safe any test is and what the risks are.
 
-Some people have allergic reactions to the dye used in the test. Before the test, tell your care team if you are allergic to dyes. Based on your past reaction, you may get medicine before the test. This medicine helps lower the chance of an allergic reaction. If you had a severe reaction before, the dye will not be used. Instead, you may get a test that does not need dye.
+Tell your health care team if you are pregnant. If the test does not need to be done right away, ask if you can wait until after your baby is born.
+
+If you have kidney problems, your health care team may not use contrast dye. They should check how well your kidneys are working before the test.
+
+Some people are allergic to the contrast dye used in this test. Before the test, tell your health care team if you are allergic to dyes. You may be given medicine before the test to lower the chance of an allergic reaction. This depends on what kind of reaction you had before. If you had a very bad allergic reaction, contrast dye will not be used. You may get a different test that does not need dye.
 
 What happens after the CCTA scan?
-- Your care team will tell you when you can go back to your normal activities.
-- After your care team gets your test results, they will talk with you about them and the next steps.
+- Your health care team will tell you when you can go back to your normal activities.
+- After your health care team gets your test results, they will talk with you about them. They will also talk with you about what to do next.

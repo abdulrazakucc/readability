@@ -2,11 +2,16 @@
   "page_id": "jhmi__tavr__7bdb4834",
   "model_id": "gemini",
   "judge_id": "openai",
+  "judge_model": "gpt-6.2-astra",
+  "rewrite_sha256": "1a81aefe19836dd4def88cc82caced98e38009b206b8c77fd9eeb7aeb3d891c6",
   "judge_prompt_version": "judge_v1",
-  "scored_at_utc": "2026-06-09T08:39:13Z",
-  "accuracy_1_5": 5,
+  "scored_at_utc": "2026-12-09T22:52:27Z",
+  "accuracy_1_5": 4,
   "completeness_1_5": 5,
-  "added_errors_1_5": 1,
-  "note": "none",
-  "flagged_claims": []
+  "added_errors_1_5": 2,
+  "note": "Calling the anesthesiologist a \u201csleep doctor\u201d risks confusion with a sleep-medicine specialist. All key preparation, risk, and safety points are preserved.",
+  "flagged_claims": [
+    "\u201cA sleep doctor (anesthesiologist)\u201d is an imprecise label.",
+    "\u201cA nurse will start an IV line\u201d specifies a role the original leaves open."
+  ]
 }

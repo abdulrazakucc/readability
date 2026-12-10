@@ -2,11 +2,16 @@
   "page_id": "cleveland__tavr__2d4c210c",
   "model_id": "openai",
   "judge_id": "claude",
+  "judge_model": "claude-opus-5-5",
+  "rewrite_sha256": "fbeae87f17fe75c7cac79baace47ff08a1a27c36092110c69eb301fb502ed1ee",
   "judge_prompt_version": "judge_v1",
-  "scored_at_utc": "2026-06-09T08:34:46Z",
+  "scored_at_utc": "2026-12-09T22:51:58Z",
   "accuracy_1_5": 5,
-  "completeness_1_5": 4,
-  "added_errors_1_5": 1,
-  "note": "Specific warning symptoms to watch for after TAVR were generalized rather than listed",
-  "flagged_claims": []
+  "completeness_1_5": 5,
+  "added_errors_1_5": 2,
+  "note": "Faithful rewrite. It adds only trivial generic advice; the original's bulleted lists were already missing from the source text.",
+  "flagged_claims": [
+    "Ask your care team what problems to watch for and when to call",
+    "Follow your provider's instructions about when you can be active"
+  ]
 }

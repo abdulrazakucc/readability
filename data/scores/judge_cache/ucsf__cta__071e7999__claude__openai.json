@@ -2,11 +2,17 @@
   "page_id": "ucsf__cta__071e7999",
   "model_id": "claude",
   "judge_id": "openai",
+  "judge_model": "gpt-6.2-astra",
+  "rewrite_sha256": "126ddac20884ca4211140b05b107cd8c8c91aeb4b93549ff58eccfb137ac05bd",
   "judge_prompt_version": "judge_v1",
-  "scored_at_utc": "2026-06-09T08:42:20Z",
-  "accuracy_1_5": 5,
+  "scored_at_utc": "2026-12-09T22:53:37Z",
+  "accuracy_1_5": 2,
   "completeness_1_5": 5,
   "added_errors_1_5": 1,
-  "note": "none",
-  "flagged_claims": []
+  "note": "The rewrite repeats the original\u2019s misleading iodine-allergy warning; a prior reaction to iodinated contrast, not iodine itself, is the relevant allergy history.",
+  "flagged_claims": [
+    "\u201cIf you are allergic to iodine\u201d incorrectly identifies iodine itself as the allergen in contrast reactions.",
+    "\u201cSwelling of the walls of blood vessels (vasculitis)\u201d is imprecise: vasculitis means inflammation, not merely swelling.",
+    "Listing \u201cvenous thromboembolism\u201d as another name for a lung clot is too narrow; it also includes deep vein thrombosis."
+  ]
 }

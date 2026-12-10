@@ -2,11 +2,18 @@
   "page_id": "radinfo__cta__6925659a",
   "model_id": "claude",
   "judge_id": "openai",
+  "judge_model": "gpt-6.2-astra",
+  "rewrite_sha256": "50bcfbc2f7706678dc0c4243bd5d00743c5e67af830c801e491754e1851718d3",
   "judge_prompt_version": "judge_v1",
-  "scored_at_utc": "2026-06-09T08:40:06Z",
-  "accuracy_1_5": 5,
+  "scored_at_utc": "2026-12-09T22:52:49Z",
+  "accuracy_1_5": 2,
   "completeness_1_5": 5,
-  "added_errors_1_5": 1,
-  "note": "none",
-  "flagged_claims": []
+  "added_errors_1_5": 4,
+  "note": "The rewrite equates non-acute chest pain with pain that is not sudden or severe. Acute chest pain can be mild or develop gradually.",
+  "flagged_claims": [
+    "have chest pain that is not sudden or severe.",
+    "CCTA does not require going inside the body. (It requires an IV, though not an arterial catheter.)",
+    "Scanners with 64 or more sensors work best. (Detector count alone does not establish which scanner works best.)",
+    "You will get early results right away. (The original promises prompt reporting to the emergency physician, not immediate notification of the patient.)"
+  ]
 }

@@ -2,11 +2,15 @@
   "page_id": "bhf__tavr__333d87a9",
   "model_id": "claude",
   "judge_id": "gemini",
+  "judge_model": "gemini-4-carbon",
+  "rewrite_sha256": "a29525d1cd46f53908bf0c045f60b87fc09d50bc2eb10406edbeadb5a9a78149",
   "judge_prompt_version": "judge_v1",
-  "scored_at_utc": "2026-06-09T08:38:23Z",
-  "accuracy_1_5": 5,
+  "scored_at_utc": "2026-12-09T22:53:33Z",
+  "accuracy_1_5": 4,
   "completeness_1_5": 5,
   "added_errors_1_5": 1,
-  "note": "none",
-  "flagged_claims": []
+  "note": "Saying the tube is moved 'up' to the heart is anatomically inaccurate for the collarbone insertion approach.",
+  "flagged_claims": [
+    "The tube is moved up to your heart until it reaches your aortic valve."
+  ]
 }

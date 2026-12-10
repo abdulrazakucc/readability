@@ -2,11 +2,13 @@
   "page_id": "cleveland__tavr__2d4c210c",
   "model_id": "gemini",
   "judge_id": "claude",
+  "judge_model": "claude-opus-5-5",
+  "rewrite_sha256": "2c2b976deb63fbec46b16c2774a1660bcdb7e1ba5d4f53586658f399a65eb649",
   "judge_prompt_version": "judge_v1",
-  "scored_at_utc": "2026-06-09T08:34:43Z",
+  "scored_at_utc": "2026-12-09T22:51:53Z",
   "accuracy_1_5": 5,
-  "completeness_1_5": 3,
+  "completeness_1_5": 4,
   "added_errors_1_5": 1,
-  "note": "Dropped specific complications and contraindications; warning signs replaced with vague 'any problems'",
+  "note": "Lists of complications, contraindications and when-to-call symptoms are empty in the original. The rewrite does not include the statement that complications may arise.",
   "flagged_claims": []
 }

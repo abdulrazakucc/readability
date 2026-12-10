@@ -2,11 +2,15 @@
   "page_id": "jhmi__tavr__7bdb4834",
   "model_id": "claude",
   "judge_id": "openai",
+  "judge_model": "gpt-6.2-astra",
+  "rewrite_sha256": "6427e21aea2c6704186feb522a2c1cb009766640956ae2dad6686e73d0def2b8",
   "judge_prompt_version": "judge_v1",
-  "scored_at_utc": "2026-06-09T08:39:06Z",
+  "scored_at_utc": "2026-12-09T22:52:23Z",
   "accuracy_1_5": 5,
   "completeness_1_5": 5,
-  "added_errors_1_5": 1,
-  "note": "none",
-  "flagged_claims": []
+  "added_errors_1_5": 2,
+  "note": "The rewrite specifies that a nurse will place the IV; the original does not identify who will place it.",
+  "flagged_claims": [
+    "A nurse will put an IV (a small tube) in your arm or hand."
+  ]
 }

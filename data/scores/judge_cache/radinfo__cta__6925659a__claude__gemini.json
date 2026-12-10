@@ -2,11 +2,15 @@
   "page_id": "radinfo__cta__6925659a",
   "model_id": "claude",
   "judge_id": "gemini",
+  "judge_model": "gemini-4-carbon",
+  "rewrite_sha256": "50bcfbc2f7706678dc0c4243bd5d00743c5e67af830c801e491754e1851718d3",
   "judge_prompt_version": "judge_v1",
-  "scored_at_utc": "2026-06-09T08:48:54Z",
-  "accuracy_1_5": 5,
+  "scored_at_utc": "2026-12-09T23:51:34Z",
+  "accuracy_1_5": 4,
   "completeness_1_5": 5,
   "added_errors_1_5": 1,
-  "note": "none",
-  "flagged_claims": []
+  "note": "Defines 'not invasive' as not going inside the body, which is slightly inaccurate because an IV enters a vein.",
+  "flagged_claims": [
+    "CCTA does not require going inside the body."
+  ]
 }

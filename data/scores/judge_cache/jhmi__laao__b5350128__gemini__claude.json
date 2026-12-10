@@ -2,11 +2,13 @@
   "page_id": "jhmi__laao__b5350128",
   "model_id": "gemini",
   "judge_id": "claude",
+  "judge_model": "claude-opus-5-5",
+  "rewrite_sha256": "3e3c2509e428cfe99a4b3de7fe05f0d78c70a55d49e6a4eb8dadd5d5c12f7a19",
   "judge_prompt_version": "judge_v1",
-  "scored_at_utc": "2026-06-09T08:34:56Z",
+  "scored_at_utc": "2026-12-09T22:52:14Z",
   "accuracy_1_5": 5,
   "completeness_1_5": 5,
   "added_errors_1_5": 1,
-  "note": "none",
+  "note": "none; minor wording shifts ('indefinitely' became 'rest of your life'; 'permanent solution' became 'stays in permanently') do not change meaning.",
   "flagged_claims": []
 }

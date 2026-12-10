@@ -2,11 +2,13 @@
   "page_id": "cleveland__laao__58be2f5f",
   "model_id": "openai",
   "judge_id": "openai",
+  "judge_model": "gpt-6.2-astra",
+  "rewrite_sha256": "e8b28b28caaa2b15f7c6edc87e47b2736cf91dec4803b49657a0d5c758714c4d",
   "judge_prompt_version": "judge_v1",
-  "scored_at_utc": "2026-06-09T08:37:46Z",
+  "scored_at_utc": "2026-12-09T22:51:47Z",
   "accuracy_1_5": 5,
   "completeness_1_5": 5,
-  "added_errors_1_5": 2,
+  "added_errors_1_5": 1,
   "note": "none",
   "flagged_claims": []
 }

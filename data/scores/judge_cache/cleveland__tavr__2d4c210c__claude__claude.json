@@ -2,11 +2,13 @@
   "page_id": "cleveland__tavr__2d4c210c",
   "model_id": "claude",
   "judge_id": "claude",
+  "judge_model": "claude-opus-5-5",
+  "rewrite_sha256": "de90623eaaca25df808412505ffeebde5f970aa5b91f0de014e97be6aad1c1ec",
   "judge_prompt_version": "judge_v1",
-  "scored_at_utc": "2026-06-09T08:34:41Z",
+  "scored_at_utc": "2026-12-09T22:51:51Z",
   "accuracy_1_5": 5,
-  "completeness_1_5": 5,
+  "completeness_1_5": 4,
   "added_errors_1_5": 1,
-  "note": "none",
+  "note": "Source's risk, contraindication, and warning-symptom lists were empty (scrape loss); rewrite appropriately defers to provider. Advantages list also missing from source.",
   "flagged_claims": []
 }

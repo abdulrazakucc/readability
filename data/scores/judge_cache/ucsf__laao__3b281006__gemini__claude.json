@@ -2,13 +2,15 @@
   "page_id": "ucsf__laao__3b281006",
   "model_id": "gemini",
   "judge_id": "claude",
+  "judge_model": "claude-opus-5-5",
+  "rewrite_sha256": "3271bf80abfca65fb762939aca123a496ffbe38c52e24883d164a700c2065523",
   "judge_prompt_version": "judge_v1",
-  "scored_at_utc": "2026-06-09T08:36:07Z",
+  "scored_at_utc": "2026-12-09T22:53:54Z",
   "accuracy_1_5": 4,
   "completeness_1_5": 5,
-  "added_errors_1_5": 3,
-  "note": "Femoral artery changed to generic 'blood vessel'; added claim equating all A-fib stroke with ischemic stroke/CVA terminology",
+  "added_errors_1_5": 1,
+  "note": "Faithful rewrite. It repeats the original's error: LAA closure uses femoral venous access with transseptal crossing, not the femoral artery.",
   "flagged_claims": [
-    "closing the pouch lowers risk of a stroke, which is also called an ischemic stroke or cerebrovascular accident"
+    "a blood vessel in the groin (the femoral artery) \u2014 access is via the femoral vein (error carried over from the original)"
   ]
 }

@@ -2,13 +2,13 @@
   "page_id": "bwh__tavr__560e7825",
   "model_id": "claude",
   "judge_id": "openai",
+  "judge_model": "gpt-6.2-astra",
+  "rewrite_sha256": "08e0f95b5a04f187ac0f7df0932338e795a9da55683e77ded60d6fe295f2c021",
   "judge_prompt_version": "judge_v1",
-  "scored_at_utc": "2026-06-09T08:36:18Z",
+  "scored_at_utc": "2026-12-09T22:51:24Z",
   "accuracy_1_5": 5,
   "completeness_1_5": 5,
-  "added_errors_1_5": 2,
-  "note": "Minor added explanatory valve function statement not in original.",
-  "flagged_claims": [
-    "The aortic valve helps blood flow the right way."
-  ]
+  "added_errors_1_5": 1,
+  "note": "none",
+  "flagged_claims": []
 }

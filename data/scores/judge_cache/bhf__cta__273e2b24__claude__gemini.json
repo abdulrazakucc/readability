@@ -2,11 +2,15 @@
   "page_id": "bhf__cta__273e2b24",
   "model_id": "claude",
   "judge_id": "gemini",
+  "judge_model": "gemini-4-carbon",
+  "rewrite_sha256": "40c3f12a6e5327030dfea4f4b66ed22d023d8071f44e6ec0cf626ced36f5cf13",
   "judge_prompt_version": "judge_v1",
-  "scored_at_utc": "2026-06-09T08:37:27Z",
-  "accuracy_1_5": 5,
+  "scored_at_utc": "2026-12-09T22:52:35Z",
+  "accuracy_1_5": 4,
   "completeness_1_5": 5,
-  "added_errors_1_5": 1,
-  "note": "none",
-  "flagged_claims": []
+  "added_errors_1_5": 3,
+  "note": "Stating nothing enters the body except dye is inaccurate; an IV cannula is used and rate-slowing medicine may be given.",
+  "flagged_claims": [
+    "Nothing is put inside your body except the dye."
+  ]
 }

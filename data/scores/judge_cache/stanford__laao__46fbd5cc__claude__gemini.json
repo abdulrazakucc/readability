@@ -2,13 +2,15 @@
   "page_id": "stanford__laao__46fbd5cc",
   "model_id": "claude",
   "judge_id": "gemini",
+  "judge_model": "gemini-4-carbon",
+  "rewrite_sha256": "469d1e41168cd0ed071d82803f55c65443678ed10e9e1df0bb970fd76806643d",
   "judge_prompt_version": "judge_v1",
-  "scored_at_utc": "2026-06-09T08:51:13Z",
-  "accuracy_1_5": 5,
+  "scored_at_utc": "2026-12-09T23:53:33Z",
+  "accuracy_1_5": 4,
   "completeness_1_5": 5,
   "added_errors_1_5": 2,
-  "note": "Added a basic, accurate definition of AFib not present in the original text.",
+  "note": "LAA closure blocks clots from escaping the appendage rather than stopping clots from forming inside the sealed pouch; also adds brief term definitions.",
   "flagged_claims": [
-    "AFib is a kind of irregular heartbeat."
+    "This helps stop blood clots from forming there."
   ]
 }

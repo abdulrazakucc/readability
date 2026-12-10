@@ -2,11 +2,17 @@
   "page_id": "bhf__cta__273e2b24",
   "model_id": "gemini",
   "judge_id": "openai",
+  "judge_model": "gpt-6.2-astra",
+  "rewrite_sha256": "2c814aed35a2d16a65f7e469abbd94681d0af26a1ea87c6c89d78c2caae45994",
   "judge_prompt_version": "judge_v1",
-  "scored_at_utc": "2026-06-09T08:35:25Z",
-  "accuracy_1_5": 5,
+  "scored_at_utc": "2026-12-09T22:50:59Z",
+  "accuracy_1_5": 2,
   "completeness_1_5": 5,
   "added_errors_1_5": 1,
-  "note": "none",
-  "flagged_claims": []
+  "note": "Calling CT unsafe in pregnancy could discourage a necessary scan. Pregnancy and severe asthma warrant individualized risk assessment, not blanket exclusions.",
+  "flagged_claims": [
+    "\u201cThey are not safe for pregnant women.\u201d",
+    "\u201cPeople with severe asthma should not have it either.\u201d",
+    "\u201cThis score checks the amount of fatty plaques\u201d implies direct measurement of all plaque; the score measures only calcified plaque."
+  ]
 }

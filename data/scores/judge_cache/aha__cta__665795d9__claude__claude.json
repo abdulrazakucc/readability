@@ -2,11 +2,16 @@
   "page_id": "aha__cta__665795d9",
   "model_id": "claude",
   "judge_id": "claude",
+  "judge_model": "claude-opus-5-5",
+  "rewrite_sha256": "edd210ef8162676113bee3e9006788ba93f78568b41f6f78bb861a46a871b6a6",
   "judge_prompt_version": "judge_v1",
-  "scored_at_utc": "2026-06-09T08:33:42Z",
-  "accuracy_1_5": 5,
+  "scored_at_utc": "2026-12-09T22:50:23Z",
+  "accuracy_1_5": 4,
   "completeness_1_5": 5,
-  "added_errors_1_5": 1,
-  "note": "none",
-  "flagged_claims": []
+  "added_errors_1_5": 2,
+  "note": "Equates coronary angiogram with cardiac catheterization; angiography is performed during catheterization. Minor, unlikely to change patient behavior.",
+  "flagged_claims": [
+    "A coronary angiogram is also called cardiac catheterization.",
+    "contrast dye may be put into your body with a needle"
+  ]
 }

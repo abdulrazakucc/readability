@@ -2,11 +2,16 @@
   "page_id": "aha__tavr__a17a16b5",
   "model_id": "gemini",
   "judge_id": "openai",
+  "judge_model": "gpt-6.2-astra",
+  "rewrite_sha256": "58dfb0b9c99284ef0cb7cf39aece6928fa22d742a455b854ff8a32279c5c052c",
   "judge_prompt_version": "judge_v1",
-  "scored_at_utc": "2026-06-09T08:35:07Z",
-  "accuracy_1_5": 5,
+  "scored_at_utc": "2026-12-09T22:50:48Z",
+  "accuracy_1_5": 3,
   "completeness_1_5": 5,
-  "added_errors_1_5": 2,
-  "note": "none",
-  "flagged_claims": []
+  "added_errors_1_5": 1,
+  "note": "The rewrite preserves the original\u2019s access-route error: transapical access enters through the ventricular apex, not a chest artery.",
+  "flagged_claims": [
+    "There are two ways to do TAVR.",
+    "Under the transapical approach: \u201cThey enter through a large artery in the chest, or through the tip of the left ventricle (the apex).\u201d"
+  ]
 }

@@ -1,91 +1,29 @@
-A CT scan uses X-rays to take detailed pictures of the heart and the heart arteries. The doctor can see these pictures on a computer screen. The pictures are taken using detectors.
+A CT scan uses X-rays to make detailed pictures of your heart and its arteries. These arteries carry blood to your heart muscle. Parts of the scanner called detectors pick up the X-rays. Your doctor can see the pictures on a computer screen. More detectors give a clearer picture. This helps your doctor work out what is wrong. The type of scanner used most often in the UK has 64 detectors.
 
-More detectors can make the picture clearer. In the UK, the most common type has 64 detectors. Clearer pictures can help the doctor make a diagnosis.
+There are two ways to use a CT scan to check your heart. One is a CT coronary angiogram. The other is a CT calcium score.
 
-There are two main CT scans used for the heart:
+A CT coronary angiogram shows your heart arteries. It also shows fatty patches, called plaques, that can build up inside them. Plaques can stop your heart muscle from getting enough blood. This can cause chest pain, called angina, or a heart attack.
 
-CT coronary angiogram
+For a CT coronary angiogram, you get an injection of a dye that contains iodine. The dye makes your blood vessels easier to see. A standard coronary angiogram also uses dye. For the standard test, a doctor passes a thin, flexible tube through your wrist or groin to your heart. The CT test does not need a tube to go to your heart. This means there is less chance of bleeding or bruising. You may get medicine to slow your heartbeat. This makes it easier to take the pictures.
 
-CT calcium score
+UK guidelines recommend a CT coronary angiogram as the first test for people seen for chest pain at an outpatient heart clinic or a chest pain clinic. The test shows your heart doctor whether you have plaques in your heart arteries. The more plaque you have, the higher your risk of a future heart attack. The test also shows whether plaque is likely to be blocking blood flow to your heart muscle and causing your chest pain.
 
-CT coronary angiogram
+This test may also help if you have heart failure and your doctor does not know why. Your doctor may use it to check for a problem with the way your heart is formed. It can also help if your doctor is considering a procedure to put in a new heart valve using a thin tube. This procedure is called transcatheter aortic valve implantation (TAVI).
 
-What is a CT coronary angiogram?
+A CT calcium score comes from a simpler heart scan. It does not use dye or give detailed pictures of your heart or its arteries. Instead, it measures how much hardened plaque is in your heart arteries. The result is called your calcium score. It helps your doctor estimate how much plaque you have. More plaque means a higher risk of a heart attack.
 
-A CT coronary angiogram is used to look closely at the heart arteries. It can show fatty deposits, called plaques, inside the arteries. These plaques can reduce blood flow to the heart. This can cause chest pain, called angina, and heart attacks.
+Even if you have no heart symptoms, your doctor may want to check your risk of a heart attack. This helps you and your doctor decide if you need medicine, such as aspirin or a statin, to lower your risk of heart problems. Doctors usually look at your risk factors to make this decision. If the decision is not clear, a CT calcium score may help.
 
-For this test, an iodine-based dye is injected into your blood. The dye helps show your blood vessels.
+If you have no chest pain and your calcium score is zero, your risk of a future heart attack is very low. Your doctor may decide you do not need aspirin or a statin to lower that risk. If you have no symptoms but your score is high, your risk of a future heart attack is higher. These medicines may help you. At present, this scan is mainly used in private clinics to check people who have no symptoms.
 
-This is similar to a standard coronary angiogram. But a standard angiogram uses a catheter. A catheter is a thin, flexible tube. It is put into the body through the wrist or groin and guided to the heart.
+Doctors may also use CT calcium scoring to check how severe heart valve disease is. One example is aortic stenosis. This means your aortic valve has become narrow.
 
-A CT coronary angiogram does not use a catheter. This means it is non-invasive. It may have fewer problems, such as bleeding or bruising.
+Unlike MRI scans, CT scans expose you to radiation. These heart CT scans are not suitable if you are pregnant.
 
-You may also be given medicine to slow your heartbeat. This helps the scan take clearer pictures.
+If you have severe kidney problems, a CT coronary angiogram may not be right for you. The dye can make your kidneys work less well. This test is not suitable if you are allergic to the dye. It is also not suitable if you have severe asthma because the dye can make your airways narrower.
 
-Why would you have a CT coronary angiogram?
+Both types of heart CT scan use a low dose of radiation. The dose is about the same as the background radiation you are exposed to in everyday life over one year. Because of the radiation, you should only have these scans when they are really needed.
 
-A CT coronary angiogram is the first test recommended by UK guidelines for people who have chest pain and are seen in outpatient heart clinics or chest pain clinics.
+To learn more or support the work of the British Heart Foundation, visit www.bhf.org.uk. To speak to a heart nurse, call the free helpline on 0808 802 1234. For general customer service questions, call 0300 330 3322. Both lines are open Monday to Friday, 9am to 5pm.
 
-It can show your heart doctor if you have fatty plaques in your coronary arteries. The more plaques you have, the more likely you may be to have a heart attack in the future.
-
-It can also show if these plaques may be blocking blood flow to the heart muscle and causing your chest pain.
-
-A CT coronary angiogram may also be useful if:
-
-you have heart failure and your doctor does not know why
-
-your doctor thinks you may have a problem with the structure of your heart
-
-you are being considered for transcatheter aortic valve implantation, called TAVI
-
-CT calcium score
-
-What is CT calcium scoring?
-
-This is a simpler CT scan of the heart. It does not give detailed pictures of the heart or heart arteries.
-
-Instead, it measures the amount of hardened, or calcified, plaques in the heart arteries. This is called a calcium score. It helps show how many fatty plaques are in the heart arteries.
-
-The more fatty plaques you have, the higher your risk of a heart attack.
-
-A CT calcium score does not use dye.
-
-Why would you have a CT calcium score?
-
-CT calcium scoring is sometimes used for people who do not have heart symptoms. It can help doctors better understand their risk of having a heart attack.
-
-It can also help doctors decide if they need preventive medicines. These may include aspirin and statins. These medicines can lower the risk of heart problems.
-
-Usually, doctors make these decisions by looking at a person’s risk factors. Sometimes this is not clear. A CT calcium score can help.
-
-People with no chest pain and a calcium score of zero have a very low risk of a future heart attack. They may not need preventive tablets such as aspirin or statins.
-
-People with no symptoms but a high calcium score have a higher risk of heart attacks in the future. They may benefit from these preventive medicines.
-
-At the moment, this test is mainly used in private practice as a screening test.
-
-Sometimes CT calcium scoring can be used for other conditions, such as heart valve disease. This includes aortic stenosis, which is narrowing of the aortic valve. The test can help show how severe the disease is.
-
-Who should not have a CT scan?
-
-CT scans expose you to radiation. MRI scans do not. Because of this, CT scans are not suitable for pregnant women.
-
-A CT angiogram may not be suitable for people with advanced kidney problems. This is because the dye can make kidney function worse.
-
-It is also not suitable for anyone who is allergic to the dye.
-
-It is not suitable for anyone with severe asthma, because the dye can cause the airways to narrow.
-
-What are the risks of CT scans?
-
-The amount of radiation from both CT coronary angiography and CT calcium scoring is low. It is similar to the background radiation people are exposed to over one year.
-
-But because CT scans use radiation, they should only be done when they are really needed.
-
-To find out more, or to support British Heart Foundation’s work, visit www.bhf.org.uk.
-
-You can speak to one of our cardiac nurses by calling our helpline on 0808 802 1234. This is a freephone number. The helpline is open Monday to Friday, 9am to 5pm.
-
-For general customer service questions, call 0300 330 3322. This line is open Monday to Friday, 9am to 5pm.
-
-British Heart Foundation is a registered Charity No. 225971. Registered as a Company limited by guarantee in England & Wales No. 699547. Registered office at Greater London House, 180 Hampstead Road, London NW1 7AW. Registered as a Charity in Scotland No. SC039426.
+The British Heart Foundation is a registered charity (No. 225971). Its Scottish charity number is SC039426. It is registered as a company limited by guarantee in England and Wales (No. 699547). Its registered office is at Greater London House, 180 Hampstead Road, London NW1 7AW.

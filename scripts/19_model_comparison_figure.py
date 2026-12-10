@@ -119,7 +119,8 @@ def main() -> int:
     ax.bar(x, means, 0.62, yerr=sds, capsize=4, color=[COLOR[m] for m in MODELS],
            edgecolor="white", linewidth=0.8, error_kw={"elinewidth": 1, "ecolor": "#98a6b2"})
     ax.axhline(6.0, color="#d1495b", lw=1.5, ls=(0, (4, 3)), zorder=1)
-    ax.text(2.46, 6.16, "6th-grade target", ha="right", fontsize=8.6, color="#d1495b")
+    # Left edge, above the line: clear of any bar whose mean or SD crosses the target.
+    ax.text(-0.44, 6.16, "6th-grade target", ha="left", fontsize=8.6, color="#d1495b")
     for i, v in enumerate(means):
         ax.text(i, 0.3, f"{v:.2f}", ha="center", fontsize=10, fontweight="bold", color="white")
     pairs = [(0, 1, lookup(ph2, "claude", "openai")), (1, 2, lookup(ph2, "openai", "gemini")),

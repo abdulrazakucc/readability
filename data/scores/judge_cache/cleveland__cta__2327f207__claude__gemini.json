@@ -2,11 +2,15 @@
   "page_id": "cleveland__cta__2327f207",
   "model_id": "claude",
   "judge_id": "gemini",
+  "judge_model": "gemini-4-carbon",
+  "rewrite_sha256": "a89df783c35e48a271a6b6fb189bd47ea1f501f78b791f6ebc1c0208531c9c21",
   "judge_prompt_version": "judge_v1",
-  "scored_at_utc": "2026-06-09T08:42:02Z",
+  "scored_at_utc": "2026-12-09T23:45:25Z",
   "accuracy_1_5": 5,
   "completeness_1_5": 5,
-  "added_errors_1_5": 1,
-  "note": "none",
-  "flagged_claims": []
+  "added_errors_1_5": 2,
+  "note": "Adds a brief definition of aneurysm and generic prompts to ask the provider where the original had incomplete list headers.",
+  "flagged_claims": [
+    "An aneurysm is a bulge in a blood vessel."
+  ]
 }

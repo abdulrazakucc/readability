@@ -2,11 +2,17 @@
   "page_id": "jhmi__tavr__7bdb4834",
   "model_id": "gemini",
   "judge_id": "gemini",
+  "judge_model": "gemini-4-carbon",
+  "rewrite_sha256": "1a81aefe19836dd4def88cc82caced98e38009b206b8c77fd9eeb7aeb3d891c6",
   "judge_prompt_version": "judge_v1",
-  "scored_at_utc": "2026-06-09T08:46:54Z",
-  "accuracy_1_5": 5,
+  "scored_at_utc": "2026-12-09T23:49:29Z",
+  "accuracy_1_5": 4,
   "completeness_1_5": 5,
-  "added_errors_1_5": 1,
-  "note": "none",
-  "flagged_claims": []
+  "added_errors_1_5": 2,
+  "note": "Calls an anesthesiologist a 'sleep doctor' (which means a sleep medicine specialist) and narrows valve leaking to 'around' the valve.",
+  "flagged_claims": [
+    "A sleep doctor (anesthesiologist)",
+    "Leaking around the new valve.",
+    "A nurse will start an IV line in your arm or hand."
+  ]
 }

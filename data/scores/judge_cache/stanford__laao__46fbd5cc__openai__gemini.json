@@ -2,11 +2,15 @@
   "page_id": "stanford__laao__46fbd5cc",
   "model_id": "openai",
   "judge_id": "gemini",
+  "judge_model": "gemini-4-carbon",
+  "rewrite_sha256": "8a21d1493b13afdbc336915dd14e5cfc5c5375674424403d487122e4f916c577",
   "judge_prompt_version": "judge_v1",
-  "scored_at_utc": "2026-06-09T08:51:29Z",
-  "accuracy_1_5": 5,
+  "scored_at_utc": "2026-12-09T23:53:51Z",
+  "accuracy_1_5": 4,
   "completeness_1_5": 5,
-  "added_errors_1_5": 1,
-  "note": "none",
-  "flagged_claims": []
+  "added_errors_1_5": 2,
+  "note": "Sealing the LAA blocks clots from escaping into circulation rather than preventing clot formation inside the sealed pouch.",
+  "flagged_claims": [
+    "Doctors use a device to seal the pouch and help keep blood clots from forming there."
+  ]
 }

@@ -2,11 +2,16 @@
   "page_id": "bwh__tavr__560e7825",
   "model_id": "gemini",
   "judge_id": "openai",
+  "judge_model": "gpt-6.2-astra",
+  "rewrite_sha256": "8df814e2ad41a10c565d7e40c9ef2e030092e008996bb17299c77282d093ad78",
   "judge_prompt_version": "judge_v1",
-  "scored_at_utc": "2026-06-09T08:36:28Z",
-  "accuracy_1_5": 5,
+  "scored_at_utc": "2026-12-09T22:51:27Z",
+  "accuracy_1_5": 4,
   "completeness_1_5": 5,
   "added_errors_1_5": 1,
-  "note": "none",
-  "flagged_claims": []
+  "note": "\u201cSpecial cameras\u201d is an imprecise description of the X-ray and ultrasound imaging used during TAVR.",
+  "flagged_claims": [
+    "A heart surgeon and a heart doctor use special cameras to check your arteries.",
+    "Special cameras help doctors make sure the new valve works right."
+  ]
 }

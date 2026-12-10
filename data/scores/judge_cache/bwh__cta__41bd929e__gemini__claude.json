@@ -2,13 +2,16 @@
   "page_id": "bwh__cta__41bd929e",
   "model_id": "gemini",
   "judge_id": "claude",
+  "judge_model": "claude-opus-5-5",
+  "rewrite_sha256": "dbf30869a856ffed8581806165343b255ae28480a80b9cf52d1cea0aacb84da4",
   "judge_prompt_version": "judge_v1",
-  "scored_at_utc": "2026-06-09T08:34:15Z",
+  "scored_at_utc": "2026-12-09T22:51:09Z",
   "accuracy_1_5": 4,
   "completeness_1_5": 5,
-  "added_errors_1_5": 2,
-  "note": "Oversimplification: 'Having plaque means you have heart disease' is slightly absolute but acceptable; 'safe' added.",
+  "added_errors_1_5": 1,
+  "note": "'Molecular biology' became 'cell biology', and 'non-invasive' was narrowed to 'does not require surgery'; both are minor and unlikely to affect patient behavior.",
   "flagged_claims": [
-    "A cardiac CT scan is a safe test (added 'safe' claim not in original)"
+    "cell biology (original: molecular biology)",
+    "It does not require surgery (narrower than 'non-invasive')"
   ]
 }

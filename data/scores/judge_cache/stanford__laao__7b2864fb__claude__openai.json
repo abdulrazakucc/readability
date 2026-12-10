@@ -2,11 +2,16 @@
   "page_id": "stanford__laao__7b2864fb",
   "model_id": "claude",
   "judge_id": "openai",
+  "judge_model": "gpt-6.2-astra",
+  "rewrite_sha256": "ecf6f9f39b581b46f9d018ec6a22009bb785eedd6d2e9823cd94db342b757466",
   "judge_prompt_version": "judge_v1",
-  "scored_at_utc": "2026-06-09T08:41:34Z",
-  "accuracy_1_5": 5,
+  "scored_at_utc": "2026-12-09T22:53:21Z",
+  "accuracy_1_5": 4,
   "completeness_1_5": 5,
-  "added_errors_1_5": 1,
-  "note": "none",
-  "flagged_claims": []
+  "added_errors_1_5": 4,
+  "note": "A transesophageal echocardiogram uses an ultrasound probe, not a camera.",
+  "flagged_claims": [
+    "The rewrite describes a transesophageal echocardiogram as using a tube with a camera.",
+    "The rewrite says most hospitals use general anesthesia and most use transesophageal echocardiography; the original does not establish how common each practice is."
+  ]
 }

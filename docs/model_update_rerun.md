@@ -145,7 +145,9 @@ Do **not** run on this branch:
 - Refusals, truncations and content filters: read `finish_reason` and
   `refusal_flag` in every `data/rewrites/*.provenance.json`. In June, GPT-5.5
   hit a content filter on `ucsf__cta__071e7999`. The new model may or may not do
-  the same; the old `.excluded_content_filter` file stays as a record. Claude
+  the same. (Result: GPT-6.2 Astra completed that page. The June
+  `.excluded_content_filter` marker is kept in `data/archive/panel_2026_06/rewrites/`
+  as the record and removed from the live rewrite folder.) Claude
   refusals now come back as `finish_reason = "refusal"` and are flagged. No
   automatic fallback to another model is enabled, on purpose: a fallback would
   answer with a different model and break the comparison.

@@ -2,11 +2,15 @@
   "page_id": "cleveland__cta__2327f207",
   "model_id": "claude",
   "judge_id": "claude",
+  "judge_model": "claude-opus-5-5",
+  "rewrite_sha256": "a89df783c35e48a271a6b6fb189bd47ea1f501f78b791f6ebc1c0208531c9c21",
   "judge_prompt_version": "judge_v1",
-  "scored_at_utc": "2026-06-09T08:34:27Z",
+  "scored_at_utc": "2026-12-09T22:51:31Z",
   "accuracy_1_5": 5,
-  "completeness_1_5": 4,
-  "added_errors_1_5": 1,
-  "note": "Vague 'Call your provider if you have any concerns' loses specific warning signs from original, but original list was also truncated.",
-  "flagged_claims": []
+  "completeness_1_5": 5,
+  "added_errors_1_5": 2,
+  "note": "Adds only a correct definition of aneurysm. The original's prep, disadvantage, and when-to-call lists were empty, so the rewrite drops nothing.",
+  "flagged_claims": [
+    "An aneurysm is a bulge in a blood vessel (added definition; accurate)"
+  ]
 }

@@ -2,11 +2,13 @@
   "page_id": "mayo__tavr__739229dd",
   "model_id": "claude",
   "judge_id": "openai",
+  "judge_model": "gpt-6.2-astra",
+  "rewrite_sha256": "c4569fe44c23323d33509224663d316a4f6ef3c41b2785f65acc24f60646fc3f",
   "judge_prompt_version": "judge_v1",
-  "scored_at_utc": "2026-06-09T08:39:43Z",
+  "scored_at_utc": "2026-12-09T22:52:39Z",
   "accuracy_1_5": 5,
-  "completeness_1_5": 4,
+  "completeness_1_5": 5,
   "added_errors_1_5": 1,
-  "note": "Minor omission: supplements beyond vitamins are not mentioned in medication preparation.",
+  "note": "none",
   "flagged_claims": []
 }

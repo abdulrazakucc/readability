@@ -1,0 +1,14 @@
+{
+  "page_id": "ucsf__cta__071e7999",
+  "model_id": "openai",
+  "judge_id": "claude",
+  "judge_model": "claude-opus-5-5",
+  "rewrite_sha256": "989fea89b4c5d74a8c8186818a4d7b282396b11a12bee7c98bfcf6c3e7a14958",
+  "judge_prompt_version": "judge_v1",
+  "scored_at_utc": "2026-12-09T22:53:45Z",
+  "accuracy_1_5": 5,
+  "completeness_1_5": 5,
+  "added_errors_1_5": 1,
+  "note": "Very faithful. Minor nuance: vasculitis is described as 'swelling' rather than inflammation, an acceptable lay simplification.",
+  "flagged_claims": []
+}

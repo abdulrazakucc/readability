@@ -2,11 +2,13 @@
   "page_id": "cleveland__cta__2327f207",
   "model_id": "gemini",
   "judge_id": "claude",
+  "judge_model": "claude-opus-5-5",
+  "rewrite_sha256": "126a496c4647b6a4fc21544117feafe9cde232cff1d4c11fef57c72b4fc7ff23",
   "judge_prompt_version": "judge_v1",
-  "scored_at_utc": "2026-06-09T08:34:29Z",
+  "scored_at_utc": "2026-12-09T22:51:34Z",
   "accuracy_1_5": 5,
-  "completeness_1_5": 4,
+  "completeness_1_5": 5,
   "added_errors_1_5": 1,
-  "note": "Vague 'call your doctor if you have any problems' replaces specific warning criteria; minor omission.",
+  "note": "The rewrite is faithful. The original's prep, disadvantages, and when-to-call lists were empty, so the rewrite reasonably generalized them.",
   "flagged_claims": []
 }

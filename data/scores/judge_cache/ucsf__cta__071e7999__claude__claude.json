@@ -2,11 +2,13 @@
   "page_id": "ucsf__cta__071e7999",
   "model_id": "claude",
   "judge_id": "claude",
+  "judge_model": "claude-opus-5-5",
+  "rewrite_sha256": "126ddac20884ca4211140b05b107cd8c8c91aeb4b93549ff58eccfb137ac05bd",
   "judge_prompt_version": "judge_v1",
-  "scored_at_utc": "2026-06-09T08:35:59Z",
+  "scored_at_utc": "2026-12-09T22:53:39Z",
   "accuracy_1_5": 5,
   "completeness_1_5": 5,
   "added_errors_1_5": 1,
-  "note": "none",
+  "note": "Faithful rewrite. 'Swelling' for vasculitis is a slight simplification of 'inflammation' but is not misleading.",
   "flagged_claims": []
 }

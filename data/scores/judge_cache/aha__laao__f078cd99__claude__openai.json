@@ -2,13 +2,15 @@
   "page_id": "aha__laao__f078cd99",
   "model_id": "claude",
   "judge_id": "openai",
+  "judge_model": "gpt-6.2-astra",
+  "rewrite_sha256": "abb1dfc0ac024bfde3e044ac0403bfd5c87b50c17c97c09a099329ac84e95f35",
   "judge_prompt_version": "judge_v1",
-  "scored_at_utc": "2026-06-09T08:34:35Z",
+  "scored_at_utc": "2026-12-09T22:50:36Z",
   "accuracy_1_5": 4,
-  "completeness_1_5": 4,
+  "completeness_1_5": 5,
   "added_errors_1_5": 1,
-  "note": "Minor imprecision: blood thinners prevent clot formation rather than simply \u201cstop clots.\u201d",
+  "note": "The clamp closes the base of the appendage, where it joins the atrium; \u201cbottom\u201d is anatomically imprecise.",
   "flagged_claims": [
-    "Blood thinners are medicine that stops clots."
+    "Clamp the bottom of the LAA to close it off."
   ]
 }

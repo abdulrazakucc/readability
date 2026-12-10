@@ -2,13 +2,13 @@
   "page_id": "bwh__tavr__560e7825",
   "model_id": "openai",
   "judge_id": "openai",
+  "judge_model": "gpt-6.2-astra",
+  "rewrite_sha256": "867bdb518a493173c9974752f17c52834a25572bf4c8abd3433c2df8023c74ee",
   "judge_prompt_version": "judge_v1",
-  "scored_at_utc": "2026-06-09T08:36:37Z",
+  "scored_at_utc": "2026-12-09T22:51:30Z",
   "accuracy_1_5": 5,
   "completeness_1_5": 5,
-  "added_errors_1_5": 2,
-  "note": "Minor added definition of catheter; otherwise medically faithful.",
-  "flagged_claims": [
-    "A catheter is a thin tube."
-  ]
+  "added_errors_1_5": 1,
+  "note": "none",
+  "flagged_claims": []
 }

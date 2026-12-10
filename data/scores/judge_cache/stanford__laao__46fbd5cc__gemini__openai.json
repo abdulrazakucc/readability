@@ -2,11 +2,13 @@
   "page_id": "stanford__laao__46fbd5cc",
   "model_id": "gemini",
   "judge_id": "openai",
+  "judge_model": "gpt-6.2-astra",
+  "rewrite_sha256": "977a658a478a9448d8a9f0fd78821d79830325c69f9919c1e257f417d4866bb9",
   "judge_prompt_version": "judge_v1",
-  "scored_at_utc": "2026-06-09T08:41:24Z",
+  "scored_at_utc": "2026-12-09T22:53:16Z",
   "accuracy_1_5": 5,
-  "completeness_1_5": 4,
+  "completeness_1_5": 5,
   "added_errors_1_5": 1,
-  "note": "Omitted some minor program details, such as interventional cardiologists and promising results.",
+  "note": "none",
   "flagged_claims": []
 }
